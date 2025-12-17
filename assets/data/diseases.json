@@ -1,0 +1,2987 @@
+[
+  {
+    "name_ar": "الالتهابات والحمّى",
+    "name_en": "Inflammation and Fever",
+    "description_ar": "حالات تشمل ارتفاع الحرارة أو التهابات خفيفة إلى متوسطة مصحوبة بسعال أحيانًا.",
+    "description_en": "Conditions that involve fever or mild to moderate inflammation, sometimes accompanied by cough.",
+    "herbs": [
+      {
+        "name_ar": "جذر الخراج",
+        "name_en": "Abscess root",
+        "scientific": "Polemonium reptans",
+        "image_file": "abscess_root.png",
+        "uses_ar": "يُستخدم لتقليل الحمى والالتهابات والسعال.",
+        "uses_en": "Used to reduce fever, inflammation, and cough.",
+        "dose_ar": "",
+        "dose_en": "",
+        "warnings_ar": "",
+        "warnings_en": ""
+      }
+    ]
+  },
+  {
+    "name_ar": "فوائد غير مثبتة علميًا",
+    "name_en": "Unproven Health Benefits",
+    "description_ar": "بعض النباتات أو الثمار يستخدمها الناس كمكملات غذائية ولكن لا توجد أدلة طبية قوية تثبت فعاليتها لعلاج أمراض محددة.",
+    "description_en": "Certain plants or fruits are used as dietary supplements, but there is no strong medical evidence supporting their effectiveness for treating specific diseases.",
+    "herbs": [
+      {
+        "name_ar": "الأساي",
+        "name_en": "Acai",
+        "scientific": "Euterpe oleracea",
+        "image_file": "acai.png",
+        "uses_ar": "لا توجد أدلة تثبت فعالية ثمار الأساي لأي غرض علاجي، وتُستخدم فقط كمصدر غذائي تقليدي عند سكان الأمازون.",
+        "uses_en": "There is no evidence supporting the effectiveness of acai berries for any medicinal purpose; traditionally used only as a food source by indigenous Amazon communities.",
+        "dose_ar": "",
+        "dose_en": "",
+        "warnings_ar": "",
+        "warnings_en": ""
+      }
+    ]
+  },
+  {
+    "name_ar": "الإمساك",
+    "name_en": "Constipation",
+    "description_ar": "حالة شائعة يحدث فيها صعوبة في الإخراج أو قلة حركة الأمعاء.",
+    "description_en": "A common condition characterized by difficulty passing stool or infrequent bowel movements.",
+    "herbs": [
+      {
+        "name_ar": "نبات النبق الألدر",
+        "name_en": "Alder Buckthorn",
+        "scientific": "Frangula alnus",
+        "image_file": "alder_buckthorn.png",
+        "uses_ar": "يُستخدم لحالات الإمساك بسبب احتوائه على مركبات الأنثراكينون بنسبة 3–7٪ التي تحفّز حركة الأمعاء.",
+        "uses_en": "Used for constipation due to its 3–7% anthraquinone content, which stimulates bowel movement.",
+        "dose_ar": "يُستخدم لحاء النبات بعد تجفيفه وتخزينه لمدة سنة. الجرعة الشائعة: 2–4 غرام من مسحوق اللحاء المنقوع في ماء ساخن مرة واحدة قبل النوم.",
+        "dose_en": "Use only bark dried and stored for at least one year. Typical dose: 2–4 grams of dried bark infused in hot water once before bedtime.",
+        "warnings_ar": "يُمنع استخدام اللحاء الطازج لأنه يسبب إسهالًا شديدًا. حتى اللحاء المجفف قد يكون خطيرًا عند الإفراط. يُمنع استخدامه لدى النساء الحوامل والمرضعات ومرضى القولون الالتهابي.",
+        "warnings_en": "Fresh bark is strongly purgative and unsafe. Even dried bark can be dangerous in excess. Contraindicated in pregnancy, breastfeeding, and inflammatory bowel diseases."
+      }
+    ]
+  },
+  {
+    "name_ar": "ارتفاع الكوليسترول",
+    "name_en": "High Cholesterol",
+    "description_ar": "حالة يحدث فيها ارتفاع في مستوى الكوليسترول الضار في الدم مما يزيد خطر أمراض القلب.",
+    "description_en": "A condition characterized by elevated levels of harmful cholesterol in the blood, increasing the risk of heart disease.",
+    "herbs": [
+
+      {
+        "name_ar": "البرسيم الحجازي",
+        "name_en": "Alfalfa",
+        "scientific": "Medicago sativa",
+        "image_file": "alfalfa.png",
+        "uses_ar": "تُستخدم الأوراق لخفض الكوليسترول ودعم صحة الكلى والمسالك البولية، لكن الأدلة العلمية على فعاليتها غير كافية.",
+        "uses_en": "The leaves are used to help lower cholesterol and support kidney and urinary tract health, although scientific evidence is insufficient.",
+        "dose_ar": "الجرعة الشائعة: 5–10 غرام من الأوراق المجففة تُنقع في كوب ماء ساخن وتُشرب مرة أو مرتين يوميًا.",
+        "dose_en": "Typical dose: 5–10 grams of dried leaves infused in hot water, taken once or twice daily.",
+        "warnings_ar": "قد تسبب زيادة نشاط المناعة؛ يُمنع استخدامها لمرضى المناعة الذاتية. قد تتفاعل مع مميعات الدم، ويجب تجنبها أثناء الحمل.",
+        "warnings_en": "May stimulate the immune system; avoid in autoimmune diseases. May interact with blood thinners. Not recommended during pregnancy."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل الجلد والحروق",
+    "name_en": "Skin Problems and Burns",
+    "description_ar": "حالة تشمل الالتهابات الجلدية أو الحروق أو الجروح التي تتطلب تهدئة وتسريع التئام الجلد.",
+    "description_en": "A condition involving skin inflammation, burns, or wounds that require soothing and faster healing.",
+    "herbs": [
+      {
+        "name_ar": "الصبار",
+        "name_en": "Aloe Vera",
+        "scientific": "Aloe vera",
+        "image_file": "aloe_vera.png",
+        "uses_ar": "تُستخدم أوراق الصبار على نطاق واسع لعلاج الحروق والجروح وتهدئة التهابات الجلد.",
+        "uses_en": "The leaves are widely used to heal burns, wounds, and soothe various skin ailments.",
+        "dose_ar": "يُوضع الجل الطازج المستخرج من الورقة مباشرة على الجلد 2–3 مرات يوميًا.",
+        "dose_en": "Apply fresh gel from the leaf directly to the skin 2–3 times daily.",
+        "warnings_ar": "يجب تجنب تناوله فمويًا دون استشارة طبية؛ قد يسبب الإسهال. قد يسبب حساسية عند بعض الأشخاص عند وضعه موضعيًا.",
+        "warnings_en": "Avoid oral consumption without medical supervision; it may cause diarrhea. Some people may experience skin irritation or allergic reactions."
+      }
+    ]
+  },
+  {
+    "name_ar": "الوردية",
+    "name_en": "Rosacea",
+    "description_ar": "مرض جلدي مزمن يسبب احمرار الوجه وظهور نتوءات وقد يزداد مع الالتهاب.",
+    "description_en": "A chronic skin condition causing facial redness and bumps, often worsened by inflammation.",
+    "herbs": [
+      {
+        "name_ar": "خشب المر أو الكواشيا",
+        "name_en": "Amargo (Bitter-wood)",
+        "scientific": "Quassia amara",
+        "image_file": "quassia_amara.png",
+        "uses_ar": "أظهرت دراسة عام 2012 أن جل موضعي يحتوي على 4% من مستخلص الكواشيا كان علاجًا فعالًا وآمنًا للوردية.",
+        "uses_en": "A 2012 study found that a topical gel containing 4% Quassia extract was a safe and effective treatment for rosacea.",
+        "dose_ar": "يستخدم جل يحتوي على 4% من مستخلص الكواشيا ويوضع على المناطق المصابة مرتين يوميًا.",
+        "dose_en": "Apply a gel containing 4% Quassia extract to affected areas twice daily.",
+        "warnings_ar": "يُستخدم خارجيًا فقط. قد يسبب تهيجًا جلديًا خفيفًا لدى البعض. يجب تجنب ملامسة العينين.",
+        "warnings_en": "For external use only. May cause mild skin irritation in some individuals. Avoid contact with the eyes."
+      }
+    ]
+  },
+  {
+    "name_ar": "التهاب المفاصل والالتهابات الموضعية",
+    "name_en": "Osteoarthritis and Local Inflammation",
+    "description_ar": "حالة تشمل آلام المفاصل أو الالتهابات الموضعية التي تحتاج إلى تخفيف التورم والألم.",
+    "description_en": "A condition involving joint pain or localized inflammation requiring swelling and pain relief.",
+    "herbs": [
+      {
+        "name_ar": "أرنيكا",
+        "name_en": "Arnica",
+        "scientific": "Arnica montana",
+        "image_file": "arnica.png",
+        "uses_ar": "تُستخدم خارجيًا كمضاد للالتهاب ولتخفيف ألم التهاب المفاصل وهشاشة العظام.",
+        "uses_en": "Used externally as an anti-inflammatory and for relieving osteoarthritis pain.",
+        "dose_ar": "تُستخدم مراهم أو جِل يحتوي على أرنيكا بنسبة 20–25% وتُطبّق على المنطقة المصابة 2–3 مرات يوميًا. يمنع استخدامه على الجروح المفتوحة.",
+        "dose_en": "Apply creams or gels containing 20–25% Arnica extract to affected areas 2–3 times daily. Do not apply on broken skin.",
+        "warnings_ar": "صنّفت إدارة الغذاء والدواء الأمريكية الأرنيكا كعشبة غير آمنة بسبب سميتها. يمنع تناولها فمويًا أو وضعها على الجلد المتشقق أو الجروح. قد تسبب تهيجًا جلديًا لدى بعض الأشخاص.",
+        "warnings_en": "The FDA has classified Arnica montana as unsafe due to its toxicity. It should not be taken orally or applied to broken skin. It may cause skin irritation in some individuals."
+      }
+    ]
+  },
+  {
+    "name_ar": "القولون العصبي وارتفاع الكوليسترول ومشاكل التنفس",
+    "name_en": "IBS, High Cholesterol, and Breathing Problems",
+    "description_ar": "مشاكل تشمل اضطرابات الهضم مثل القولون العصبي، ارتفاع الدهون في الدم، أو صعوبات التنفس.",
+    "description_en": "Conditions involving digestive issues such as IBS, high cholesterol, or breathing difficulties.",
+    "herbs": [
+      {
+        "name_ar": "الحلتيت",
+        "name_en": "Asafoetida",
+        "scientific": "Ferula assa-foetida",
+        "image_file": "asafoetida.png",
+        "uses_ar": "قد يكون مفيدًا لمتلازمة القولون العصبي، وخفض الكوليسترول، ومشاكل التنفس مثل الربو الخفيف.",
+        "uses_en": "Might be useful for IBS, lowering cholesterol, and improving breathing problems.",
+        "dose_ar": "يُستخدم بكميات صغيرة جدًا: من 50 إلى 100 ملغ يوميًا، غالبًا يذاب في الماء أو يضاف للطعام.",
+        "dose_en": "Use in very small amounts: typically 50–100 mg per day, dissolved in water or added to food.",
+        "warnings_ar": "يجب تجنبه لدى مرضى ضغط الدم المنخفض، والحوامل، والأشخاص الذين لديهم اضطرابات نزيف. قد يسبب اضطرابات هضمية إذا استُخدم بكثرة.",
+        "warnings_en": "Avoid in individuals with low blood pressure, pregnant women, and those with bleeding disorders. High doses may cause digestive discomfort."
+      }
+    ]
+  },
+
+   {
+    "name_ar": "اضطرابات النساء والتورّم",
+    "name_en": "Gynecological Disorders and Swelling",
+    "description_ar": "حالات تتعلق بصحة الجهاز التناسلي الأنثوي أو تورّم الأنسجة الذي يحتاج إلى تخفيف.",
+    "description_en": "Conditions involving female reproductive health or tissue swelling that requires relief.",
+    "herbs": [
+      {
+        "name_ar": "شجرة الأشوكا",
+        "name_en": "Ashoka Tree",
+        "scientific": "Saraca indica",
+        "image_file": "ashoka_tree.png",
+        "uses_ar": "تُستخدم في الطب الأيورفيدي لعلاج بعض اضطرابات النساء، كما تُستخدم قشرتها لتخفيف التورّم.",
+        "uses_en": "Used in Ayurvedic traditions to treat gynecological disorders. The bark is also used to reduce oedema or swelling.",
+        "dose_ar": "يُستخدم عادة كمغلي للقشرة بجرعات صغيرة تحت إشراف مختص، بمعدل مرة إلى مرتين يوميًا.",
+        "dose_en": "Commonly used as a bark decoction in small doses, typically once or twice daily under professional supervision.",
+        "warnings_ar": "لا يُنصح باستخدامها دون استشارة مختص خصوصًا للحوامل أو المصابات بمشاكل هرمونية. قد تتفاعل مع بعض الأدوية الخاصة بالهرمونات.",
+        "warnings_en": "Should not be used without professional guidance, especially by pregnant women or those with hormonal issues. It may interact with hormone-related medications."
+      }
+    ]
+  },
+    {
+    "name_ar": "مشاكل التوتر والالتهابات",
+    "name_en": "Stress and Inflammatory Conditions",
+    "description_ar": "حالات ترتبط بارتفاع التوتر أو وجود التهابات أو كتل جلدية تحتاج إلى تهدئة.",
+    "description_en": "Conditions related to elevated stress, inflammation, or external lesions requiring soothing.",
+    "herbs": [
+      {
+        "name_ar": "الأشواجندا",
+        "name_en": "Ashwagandha",
+        "scientific": "Withania somnifera",
+        "image_file": "ashwagandha.png",
+        "uses_ar": "تُستخدم جذورها في الطب التقليدي لتقليل التوتر والالتهابات. في الأيورفيدا تُستخدم التوت والأوراق خارجيًا على الأورام، الغدد التدرنية، الدمل، والقروح.",
+        "uses_en": "Its roots are used in traditional medicine for stress reduction and anti-inflammatory purposes. In Ayurveda, the berries and leaves are applied externally to tumors, tubercular glands, carbuncles, and ulcers.",
+        "dose_ar": "يُستخدم مسحوق الجذر بمقدار نصف ملعقة صغيرة ممزوجة بالماء الدافئ أو الحليب مرة يوميًا، أو حسب توجيهات مختص.",
+        "dose_en": "Root powder is commonly taken at 1/2 teaspoon mixed with warm water or milk once daily, or as advised by a practitioner.",
+        "warnings_ar": "يُستخدم بحذر لمرضى الغدة الدرقية أو الحوامل. قد يتفاعل مع أدوية المناعة والتهدئة.",
+        "warnings_en": "Use cautiously in thyroid patients or pregnant women. May interact with immunomodulating or sedative medications."
+      }
+    ]
+  },
+    {
+    "name_ar": "الربو والتشنجات التنفسية",
+    "name_en": "Bronchitic Asthma and Respiratory Spasms",
+    "description_ar": "تستخدم النباتات لعلاج الربو التشنجي والتهابات الشعب الهوائية، وأيضًا لعلاج الحمى الناجمة عن حمى الضنك في بعض المناطق.",
+    "description_en": "Traditionally used to treat bronchitic asthma, laryngeal spasm, and in some regions for dengue fever.",
+    "herbs": [
+      {
+        "name_ar": "11نبات الربو",
+        "name_en": "Asthma-plant",
+        "scientific": "Euphorbia hirta",
+        "image_file": "euphorbia_hirta.png",
+        "uses_ar": "يُستخدم تقليديًا لعلاج الربو التشنجي، تشنج الحنجرة، وأعراض حمى الضنك في الفلبين.",
+        "uses_en": "Traditionally used for bronchitic asthma, laryngeal spasm, and dengue fever symptoms in the Philippines.",
+        "dose_ar": "كوب من مغلي النبات 1–2 مرات يوميًا، أو حسب وصفة مختص بالأعشاب.",
+        "dose_en": "One cup of infusion 1–2 times daily, or as directed by a herbalist.",
+        "warnings_ar": "يُستخدم بحذر لمرضى القلب أو الذين لديهم مشاكل في الكبد أو الكلى. قد يسبب حساسية جلدية عند البعض.",
+        "warnings_en": "Use cautiously in patients with heart, liver, or kidney problems. May cause skin irritation in sensitive individuals."
+      }
+    ]
+  },
+
+    {
+    "disease_ar": "التهاب الكبد",
+    "disease_en": "Hepatitis",
+    "herbs": [
+      {
+        "name_ar": "عشب الأستراجالوس",
+        "name_en": "Astragalus",
+        "scientific": "Astragalus propinquus",
+        "image_file": "astragalus.png",
+        "uses_ar": "يدعم وظائف الكبد ويُستخدم تقليديًا للمساعدة في حالات التهاب الكبد.",
+        "uses_en": "Supports liver function and traditionally used to help with hepatitis.",
+        "dose_ar": "يُستخدم كمغلي أو كمكمل غذائي 1–2 مرات يوميًا حسب تعليمات المختص.",
+        "dose_en": "Used as an infusion or supplement 1–2 times daily as directed.",
+        "warnings_ar": "يجب استشارة الطبيب قبل الاستخدام، خاصة عند أخذ أدوية للكبد.",
+        "warnings_en": "Consult a doctor before use, especially if taking liver medications."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "السكري",
+    "disease_en": "Diabetes",
+    "herbs": [
+      {
+        "name_ar": "أفارام سينا",
+        "name_en": "Avaram senna",
+        "scientific": "Senna auriculata",
+        "image_file": "avaram_senna.png",
+        "uses_ar": "تُستخدم الأزهار المجففة كبديل للشاي لمرضى السكري، ويُساهم النبات في خفض مستويات السكر في الدم ودعم وظائف الجسم.",
+        "uses_en": "Dried flowers are used as a tea substitute for diabetes patients; helps reduce blood sugar levels and support body functions.",
+        "dose_ar": "يُستخدم المغلي أو مسحوق النبات حسب الحاجة، مع استشارة مختص للجرعة الدقيقة.",
+        "dose_en": "Used as a decoction or powder as needed; consult a specialist for exact dosage.",
+        "warnings_ar": "قد تسبب الجرعات العالية من الأوراق أو البذور آثارًا ملينة قوية، ويجب استشارة الطبيب خصوصًا لمرضى السكري الذين يتناولون أدوية خافضة للسكر.",
+        "warnings_en": "High doses of leaves or seeds may cause strong laxative effects; diabetes patients taking hypoglycemic medications should consult a doctor."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "اضطرابات الجهاز الهضمي",
+    "disease_en": "Gastrointestinal Disorders",
+    "herbs": [
+      {
+        "name_ar": "الباربيري",
+        "name_en": "Barberry",
+        "scientific": "Berberis vulgaris",
+        "image_file": "barberry.png",
+        "uses_ar": "يُستخدم لدعم صحة الجهاز الهضمي والمساعدة في مشاكل المعدة والأمعاء.",
+        "uses_en": "Used to support digestive health and help with stomach and intestinal issues.",
+        "dose_ar": "يُستخدم المستخلص أو الشاي حسب الحاجة، مع استشارة مختص للجرعة المناسبة.",
+        "dose_en": "Used as extract or tea as needed; consult a specialist for suitable dosage.",
+        "warnings_ar": "يُمنع استخدامه أثناء الحمل والرضاعة، ويُفضّل تجنب الجرعات العالية لفترة طويلة.",
+        "warnings_en": "Avoid during pregnancy and breastfeeding; prolonged high doses should be avoided."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "الروماتيزم والتهاب المفاصل",
+    "disease_en": "Rheumatism and Arthritis",
+    "herbs": [
+      {
+        "name_ar": "غار",
+        "name_en": "Bay Laurel",
+        "scientific": "Laurus nobilis",
+        "image_file": "bay_laurel.png",
+        "uses_ar": "يُستخدم زيت الغار في التدليك لتخفيف آلام المفاصل والروماتيزم بفضل خصائصه المهدئة.",
+        "uses_en": "Bay laurel oil is used in massage therapy to ease arthritis and rheumatic pain due to its soothing properties.",
+        "dose_ar": "يُستخدم زيت الغار خارجيًا عند الحاجة، مع استشارة مختص لتحديد الكمية المناسبة.",
+        "dose_en": "Used externally as needed; dosage should be guided by a specialist.",
+        "warnings_ar": "تجنب الإفراط في استخدام الزيت العطري، ولا يُستخدم للأطفال أو الحوامل دون استشارة مختص.",
+        "warnings_en": "Avoid excessive essential oil use; not recommended for children or pregnant women without specialist guidance."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "التشنجات العضلية (بمشتقات دوائية آمنة فقط)",
+    "disease_en": "Muscle Spasms (with safe pharmaceutical derivatives only)",
+    "herbs": [
+      {
+        "name_ar": "البلادونا",
+        "name_en": "Belladonna",
+        "scientific": "Atropa belladonna",
+        "image_file": "belladonna.png",
+        "uses_ar": "تاريخيًا استُخدمت لأغراض طبية مثل تهدئة التشنجات، لكن استخدامها مباشرةً كعشبة يُعد خطيرًا بسبب سمّيتها العالية. الطب الحديث يعتمد فقط على مشتقات دوائية مصنعة بجرعات دقيقة.",
+        "uses_en": "Historically used for medical purposes such as reducing spasms, but direct herbal use is dangerous due to extreme toxicity. Modern medicine uses only safe, controlled pharmaceutical derivatives.",
+        "dose_ar": "لا توجد جرعة آمنة من العشبة نفسها؛ المشتقات الدوائية فقط تُستخدم طبيًا وتحت إشراف مختص.",
+        "dose_en": "No safe herbal dosage exists; only pharmaceutical derivatives are medically used under specialist supervision.",
+        "warnings_ar": "البلادونا شديدة السمية وقد تسبب تسممًا خطيرًا جدًا. يمنع منعًا باتًا استخدامها منزليًا أو تناولها بأي شكل.",
+        "warnings_en": "Belladonna is extremely toxic and can cause severe poisoning. Absolutely not for home or self-use."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "الإسهال",
+    "disease_en": "Diarrhea",
+    "herbs": [
+      {
+        "name_ar": "التوت الأزرق",
+        "name_en": "Bilberry",
+        "scientific": "Vaccinium myrtillus",
+        "image_file": "bilberry.png",
+        "uses_ar": "يُستخدم للمساعدة في تخفيف الإسهال بفضل خصائصه القابضة والداعمة لصحة الجهاز الهضمي.",
+        "uses_en": "Used to help relieve diarrhea due to its astringent properties that support digestive health.",
+        "dose_ar": "يُؤخذ عادةً كمستخلص أو كبسولات حسب تعليمات المختص أو التعليمات الموجودة على المنتج.",
+        "dose_en": "Typically taken as an extract or capsules according to specialist or product instructions.",
+        "warnings_ar": "تجنب الإفراط في الاستخدام، ويُفضّل استشارة الطبيب إذا كانت الحالة مزمنة أو عند الحمل.",
+        "warnings_en": "Avoid excessive use; consult a doctor if the condition is chronic or during pregnancy."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "الزحار",
+    "disease_en": "Dysentery",
+    "herbs": [
+      {
+        "name_ar": "ورقة مُرة",
+        "name_en": "Bitter leaf",
+        "scientific": "Vernonia amygdalina",
+        "image_file": "bitter_leaf.png",
+        "uses_ar": "تُستخدم للمساعدة في علاج الزحار وأمراض الأمعاء بفضل خصائصها الداعمة للهضم ومكافحة العدوى.",
+        "uses_en": "Used to help treat dysentery and intestinal ailments due to its digestive-supporting and antimicrobial properties.",
+        "dose_ar": "يُشرب مغلي الأوراق عادةً بكمية 1–2 كوب يوميًا حسب الحاجة وتوجيه المختص.",
+        "dose_en": "Brewed leaves are typically taken 1–2 cups daily as needed under specialist guidance.",
+        "warnings_ar": "يُفضَّل عدم الإفراط في الاستخدام، واستشارة الطبيب في حالات الحمل أو الأمراض المزمنة.",
+        "warnings_en": "Avoid excessive use; consult a doctor if pregnant or having chronic conditions."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "السكري",
+    "disease_en": "Diabetes",
+    "herbs": [
+      {
+        "name_ar": "القرع المر",
+        "name_en": "Bitter melon",
+        "scientific": "Momordica charantia",
+        "image_file": "bitter_melon.png",
+        "uses_ar": "يساعد على خفض مستوى السكر في الدم وقد يدعم وظائف البنكرياس.",
+        "uses_en": "Helps reduce blood glucose levels and may support pancreatic function.",
+        "dose_ar": "يُستخدم عادة كعصير أو مغلي للأوراق 1–2 مرة يوميًا بعد الطعام وفق إرشادات المختص.",
+        "dose_en": "Usually taken as juice or leaf decoction 1–2 times daily after meals under specialist guidance.",
+        "warnings_ar": "يجب الحذر عند استخدامه لدى الأشخاص الذين يعانون من انخفاض السكر. استشر الطبيب عند الحمل أو الرضاعة.",
+        "warnings_en": "Use with caution in individuals prone to low blood sugar. Consult a doctor during pregnancy or breastfeeding."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "عسر الهضم",
+    "disease_en": "Indigestion",
+    "herbs": [
+      {
+        "name_ar": "البرتقال المر",
+        "name_en": "Bitter orange",
+        "scientific": "Citrus × aurantium",
+        "image_file": "bitter_orange.png",
+        "uses_ar": "يُستخدم لتهدئة اضطرابات المعدة وتحسين الهضم وتخفيف عسر الهضم.",
+        "uses_en": "Used to soothe stomach discomfort, improve digestion, and relieve indigestion.",
+        "dose_ar": "يمكن تناول مغلي القشور أو المستخلص 1–2 مرة يوميًا بعد الطعام حسب توجيهات مختص.",
+        "dose_en": "Decoction of the peel or extract can be taken 1–2 times daily after meals under specialist guidance.",
+        "warnings_ar": "يجب الحذر لدى مرضى ارتفاع ضغط الدم وأمراض القلب، ويُنصح باستشارة الطبيب قبل الاستخدام.",
+        "warnings_en": "Use with caution in people with high blood pressure or heart conditions; consult a doctor before use."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "أعراض سن اليأس",
+    "disease_en": "Menopause Symptoms",
+    "herbs": [
+      {
+        "name_ar": "القنفذية السوداء",
+        "name_en": "Black cohosh",
+        "scientific": "Actaea racemosa",
+        "image_file": "black_cohosh.png",
+        "uses_ar": "تُستخدم لتخفيف أعراض سن اليأس مثل الهبات الساخنة وتقلب المزاج، كما تساعد في تخفيف آلام العضلات والمفاصل ودعم التوازن الهرموني.",
+        "uses_en": "Used to relieve menopause symptoms such as hot flashes and mood changes; also helps reduce muscle and joint pain and supports hormonal balance.",
+        "dose_ar": "الجرعة الشائعة هي 20–40 ملغ يوميًا من مستخلص الجذر وفقًا لتوجيهات الطبيب أو تعليمات المنتج.",
+        "dose_en": "Common dosage is 20–40 mg of root extract daily, following physician or product guidance.",
+        "warnings_ar": "يُمنع استخدامه أثناء الحمل والرضاعة، ويُحذر استخدامه لدى مرضى الكبد. يجب استشارة الطبيب قبل الاستخدام.",
+        "warnings_en": "Not recommended during pregnancy or breastfeeding and should be avoided by individuals with liver disease. Consultation with a doctor is advised."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "فقدان الشهية",
+    "disease_en": "Loss of Appetite",
+    "herbs": [
+      {
+        "name_ar": "الشوك المبارك",
+        "name_en": "Blessed thistle",
+        "scientific": "Cnicus benedictus",
+        "image_file": "blessed_thistle.png",
+        "uses_ar": "يُستخدم لتعزيز الشهية، وتحسين عملية الهضم، وقد يدعم وظائف الكبد والمعدة.",
+        "uses_en": "Used to enhance appetite, improve digestion, and may support liver and stomach functions.",
+        "dose_ar": "كوب واحد من مغلي الشوك المبارك 1–2 مرة يوميًا حسب الحاجة.",
+        "dose_en": "One cup of blessed thistle infusion 1–2 times daily as needed.",
+        "warnings_ar": "يُمنع أثناء الحمل والرضاعة، وقد يسبب تحسسًا لدى بعض الأشخاص؛ استشر الطبيب عند الحاجة.",
+        "warnings_en": "Not recommended during pregnancy or breastfeeding; may cause allergic reactions in some individuals; consult a doctor if needed."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "الملاريا",
+    "disease_en": "Malaria",
+    "herbs": [
+      {
+        "name_ar": "الحية الزرقاء",
+        "name_en": "Blue snakeweed",
+        "scientific": "Stachytarpheta cayennensis",
+        "image_file": "blue_snakeweed.png",
+        "uses_ar": "تُستخدم لتخفيف أعراض الملاريا والحمى، وتدعم الصحة العامة أثناء المرض بفضل خصائصها المضادة للالتهاب.",
+        "uses_en": "Used to ease malaria symptoms and fever, supporting overall health due to its anti-inflammatory properties.",
+        "dose_ar": "كوب واحد من شاي الأوراق أو النبات المغلي 1–2 مرة يوميًا حسب الحاجة وتوجيه المختص.",
+        "dose_en": "One cup of leaf or whole plant infusion 1–2 times daily as needed under specialist guidance.",
+        "warnings_ar": "يُستخدم بحذر أثناء الحمل والرضاعة، ويُمنع الإفراط لأنه قد يسبب اضطرابات معدية.",
+        "warnings_en": "Use with caution during pregnancy and breastfeeding; excessive use may cause stomach upset."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "أمراض الجهاز البولي",
+    "disease_en": "Urinary Tract Ailments",
+    "herbs": [
+      {
+        "name_ar": "التوت الأزرق",
+        "name_en": "Blueberries",
+        "scientific": "Vaccinium spec.",
+        "image_file": "blueberries.png",
+        "uses_ar": "مضاد للأكسدة ويساعد في دعم صحة الجهاز البولي والوقاية من الالتهابات البسيطة.",
+        "uses_en": "Antioxidant and helps support urinary tract health and prevent mild infections.",
+        "dose_ar": "حفنة من التوت الأزرق الطازج أو كوب من عصيره يوميًا حسب الحاجة.",
+        "dose_en": "A handful of fresh blueberries or one cup of juice daily as needed.",
+        "warnings_ar": "الإفراط في الاستخدام قد يسبب اضطرابات بسيطة في المعدة.",
+        "warnings_en": "Excessive consumption may cause minor stomach upset."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "اضطرابات الجهاز الهضمي",
+    "disease_en": "Gastrointestinal Disorders",
+    "herbs": [
+      {
+        "name_ar": "البوراج",
+        "name_en": "Borage",
+        "scientific": "Borago officinalis",
+        "image_file": "borage.png",
+        "uses_ar": "يُستخدم لعلاج المغص، التقلصات، والإسهال، ويساعد في دعم صحة الجهاز الهضمي بشكل عام.",
+        "uses_en": "Used for colic, cramps, and diarrhea; helps support overall digestive health.",
+        "dose_ar": "كوب من مغلي أوراق البوراج مرة أو مرتين يوميًا حسب الحاجة.",
+        "dose_en": "One cup of borage infusion once or twice daily as needed.",
+        "warnings_ar": "يُتجنب الإفراط في الاستخدام بسبب مركبات قد تؤثر على الكبد.",
+        "warnings_en": "Avoid excessive use due to compounds that may affect the liver."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "ارتفاع السكر في الدم",
+    "disease_en": "High Blood Sugar / Diabetes",
+    "herbs": [
+      {
+        "name_ar": "البردقوش",
+        "name_en": "Burdock",
+        "scientific": "Arctium lappa",
+        "image_file": "burdock.png",
+        "uses_ar": "يُستخدم كخافض لمستوى السكر في الدم، كما يُستعمل تقليديًا لعلاج التهاب الحلق وأعراض البرد ودعم الصحة العامة.",
+        "uses_en": "Used to lower blood sugar levels; traditionally also used for sore throat, cold symptoms, and general health support.",
+        "dose_ar": "كوب من مغلي الجذور مرة أو مرتين يوميًا حسب الحاجة.",
+        "dose_en": "One cup of burdock root infusion once or twice daily as needed.",
+        "warnings_ar": "يُتجنب الاستخدام إذا كان الشخص لديه حساسية من نباتات عائلة النجميّات.",
+        "warnings_en": "Avoid use in individuals allergic to Asteraceae family plants."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "القلق والتوتر",
+    "disease_en": "Anxiety / Stress",
+    "herbs": [
+      {
+        "name_ar": "خشخاش كاليفورنيا",
+        "name_en": "Californian poppy",
+        "scientific": "Eschscholzia californica",
+        "image_file": "californian_poppy.png",
+        "uses_ar": "يُستخدم كمهدئ لتخفيف القلق والتوتر ودعم الاسترخاء والنوم.",
+        "uses_en": "Used as a sedative to relieve anxiety and stress, and to support relaxation and sleep.",
+        "dose_ar": "كوب من مستخلص النبات المائي مرة يوميًا حسب الحاجة وتوجيه المختص.",
+        "dose_en": "One cup of the plant's aqueous extract once daily as needed under specialist guidance.",
+        "warnings_ar": "يُستخدم بحذر لدى مرضى انخفاض ضغط الدم أو عند تناول أدوية مهدئة أخرى.",
+        "warnings_en": "Use with caution in patients with low blood pressure or those taking other sedatives."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "الألم المزمن",
+    "disease_en": "Chronic Pain",
+    "herbs": [
+      {
+        "name_ar": "القنب",
+        "name_en": "Cannabis",
+        "scientific": "Cannabis",
+        "image_file": "cannabis.png",
+        "uses_ar": "يُستخدم لتخفيف الألم المزمن، الالتهابات، ويدعم الاسترخاء العضلي وتحسين جودة الحياة لدى المصابين بالألم المستمر.",
+        "uses_en": "Used to relieve chronic pain and inflammation, supports muscle relaxation, and improves quality of life in individuals with persistent pain.",
+        "dose_ar": "يُستخدم تحت إشراف طبي وبجرعات محددة حسب حالة المريض وتوصية المختص.",
+        "dose_en": "Used under medical supervision with doses tailored to the patient's condition as recommended by a specialist.",
+        "warnings_ar": "قد يسبب آثارًا نفسية وعصبية؛ يمنع أثناء الحمل والأطفال؛ يُستخدم بحذر مع الأمراض النفسية أو مع أدوية أخرى.",
+        "warnings_en": "May cause psychoactive effects; contraindicated in pregnancy and children; use caution in psychiatric conditions or with other medications."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "ضعف المناعة / الوقاية من الأمراض",
+    "disease_en": "Immune Support / Disease Prevention",
+    "herbs": [
+      {
+        "name_ar": "مخلب القط",
+        "name_en": "Cat's Claw",
+        "scientific": "Uncaria tomentosa",
+        "image_file": "cats_claw.png",
+        "uses_ar": "يُستخدم لتعزيز الجهاز المناعي، ودعم الوقاية من الأمراض وعلاجها.",
+        "uses_en": "Used to boost the immune system and support disease prevention and treatment.",
+        "dose_ar": "يُستخدم على شكل مستخلص أو شاي حسب إرشادات الطبيب أو المختص.",
+        "dose_en": "Used as extract or tea according to physician or specialist guidance.",
+        "warnings_ar": "قد يتداخل مع أدوية سيولة الدم أو الأدوية المثبطة للمناعة؛ استشر الطبيب قبل الاستخدام.",
+        "warnings_en": "May interact with anticoagulants or immunosuppressants; consult a doctor before use."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "الألم والالتهاب",
+    "disease_en": "Pain & Inflammation",
+    "herbs": [
+      {
+        "name_ar": "فلفل كايين",
+        "name_en": "Cayenne",
+        "scientific": "Capsicum annuum",
+        "image_file": "cayenne.png",
+        "uses_ar": "يُستخدم لتقليل الألم والتورم ودعم الصحة العامة بفضل خصائصه المضادة للالتهاب.",
+        "uses_en": "Used to reduce pain and swelling, and support overall health due to its anti-inflammatory properties.",
+        "dose_ar": "يمكن استخدامه كتوابل في الطعام أو على شكل مستخلص مع مراعاة عدم الإفراط.",
+        "dose_en": "Used as a spice in food or as an extract, with moderation.",
+        "warnings_ar": "قد يسبب حرقة أو تهيج في المعدة؛ الحذر عند مرضى قرحة المعدة أو القولون الحساس.",
+        "warnings_en": "May cause stomach burning or irritation; caution in patients with ulcers or sensitive intestines."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "احتباس السوائل / مشاكل الكلى",
+    "disease_en": "Fluid Retention / Kidney Issues",
+    "herbs": [
+      {
+        "name_ar": "الكرفس",
+        "name_en": "Celery",
+        "scientific": "Apium graveolens",
+        "image_file": "celery.png",
+        "uses_ar": "يُستخدم كمدر للبول لدعم صحة الكلى وتقليل احتباس السوائل في الجسم.",
+        "uses_en": "Used as a diuretic to support kidney health and reduce fluid retention in the body.",
+        "dose_ar": "يمكن استخدام مستخلص بذور الكرفس أو إضافتها للطعام مع مراعاة الجرعة المعتدلة.",
+        "dose_en": "Celery seed extract or seeds can be used in food, with moderate dosage.",
+        "warnings_ar": "قد يسبب حساسية لبعض الأشخاص؛ الحذر لدى مرضى الكلى أو من يتناول أدوية مدرة للبول.",
+        "warnings_en": "May cause allergic reactions in some people; caution in patients with kidney issues or on diuretics."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "الأرق واضطرابات النوم",
+    "disease_en": "Insomnia / Sleep Disorders",
+    "herbs": [
+      {
+        "name_ar": "البابونج",
+        "name_en": "Chamomile",
+        "scientific": "Matricaria recutita and Anthemis nobilis",
+        "image_file": "chamomile.png",
+        "uses_ar": "يساعد على الاسترخاء وتحسين جودة النوم، ويخفف القلق واضطرابات المعدة البسيطة.",
+        "uses_en": "Helps relaxation and improves sleep quality; reduces anxiety and mild digestive discomfort.",
+        "dose_ar": "كوب مغلي من البابونج 1–2 مرات يوميًا أو حسب الحاجة.",
+        "dose_en": "One cup of chamomile infusion 1–2 times daily or as needed.",
+        "warnings_ar": "تجنب الاستخدام إذا كان لديك حساسية من نباتات عائلة الأقحوان (Asteraceae).",
+        "warnings_en": "Avoid use in individuals allergic to the Asteraceae/Compositae family."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "التهاب المفاصل",
+    "disease_en": "Arthritis",
+    "herbs": [
+      {
+        "name_ar": "شابارال",
+        "name_en": "Chaparral",
+        "scientific": "Larrea tridentata",
+        "image_file": "chaparral.png",
+        "uses_ar": "استُخدم تاريخيًا لعلاج التهاب المفاصل وبعض الحالات الأخرى، لكن الفعالية غير مثبتة علميًا.",
+        "uses_en": "Historically used for arthritis and other conditions, but efficacy is unproven.",
+        "dose_ar": "غير موصى به للاستخدام بسبب السمية العالية للكبد والكلى.",
+        "dose_en": "Not recommended for use due to high liver and kidney toxicity.",
+        "warnings_ar": "قد يسبب فشل الكبد والكلى؛ لا يُنصح باستخدامه من قبل الجهات الطبية الرسمية.",
+        "warnings_en": "May cause liver and kidney failure; not recommended by official medical authorities."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "السعال وأمراض الجهاز التنفسي",
+    "disease_en": "Cough & Respiratory Disorders",
+    "herbs": [
+      {
+        "name_ar": "شجرة الفحم",
+        "name_en": "Charcoal-tree",
+        "scientific": "Trema orientalis",
+        "image_file": "charcoal-tree.png",
+        "uses_ar": "يُستخدم لعلاج السعال، التهاب الحلق، الربو، والتهابات الشعب الهوائية، مع دعم صحة الجهاز التنفسي.",
+        "uses_en": "Used for coughs, sore throats, asthma, and bronchitis; supports respiratory health.",
+        "dose_ar": "يعتمد على تحضير مغلي الأوراق أو اللحاء؛ استشر خبير أعشاب لتحديد الجرعة.",
+        "dose_en": "Depends on preparation of leaf or bark decoction; consult an herbalist for proper dosage.",
+        "warnings_ar": "يجب الحذر عند الاستخدام، ولا يُنصح بالاعتماد عليه كعلاج وحيد دون إشراف طبي.",
+        "warnings_en": "Use with caution; not recommended as a sole treatment without medical supervision."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "اضطرابات الدورة الشهرية",
+    "disease_en": "Menstrual Disorders",
+    "herbs": [
+      {
+        "name_ar": "توت العفة",
+        "name_en": "Chasteberry",
+        "scientific": "Vitex agnus-castus",
+        "image_file": "chasteberry.png",
+        "uses_ar": "يُستخدم لعلاج اضطرابات الدورة الشهرية وتحفيز إنتاج الحليب لدى المرضعات.",
+        "uses_en": "Used for menstrual problems and to stimulate lactation.",
+        "dose_ar": "عادةً 20–40 ملغ من مستخلص التوت يوميًا؛ استشر مختص أعشاب لتحديد الجرعة الدقيقة.",
+        "dose_en": "Typically 20–40 mg of extract daily; consult an herbalist for exact dosage.",
+        "warnings_ar": "يجب استشارة الطبيب عند وجود أمراض هرمونية أو أثناء الحمل.",
+        "warnings_en": "Consult a doctor if there are hormonal disorders or during pregnancy."
+      }
+    ]
+  },
+
+    {
+    "disease_ar": "تخفيف الألم",
+    "disease_en": "Pain Relief",
+    "herbs": [
+      {
+        "name_ar": "الفلفل الحار",
+        "name_en": "Chilli",
+        "scientific": "Capsicum frutescens",
+        "image_file": "chilli.png",
+        "uses_ar": "يُستخدم موضعيًا لتخفيف الألم وقد يساهم في تحسين الدورة الدموية وتقليل جلطات الدم.",
+        "uses_en": "Used topically for pain relief and may help improve circulation and reduce blood clots.",
+        "dose_ar": "توضع الكريمات أو المراهم المحتوية على الكابسيسين على موضع الألم حسب الحاجة؛ استشر مختص قبل الاستخدام الداخلي.",
+        "dose_en": "Capsaicin creams or ointments are applied to affected areas as needed; consult a professional before internal use.",
+        "warnings_ar": "يجب الحذر عند تطبيقه على الجلد الحساس أو على الجروح المفتوحة، وتجنب ملامسة العينين.",
+        "warnings_en": "Use caution on sensitive skin or open wounds; avoid contact with eyes."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "الملاريا والحمى",
+    "disease_en": "Malaria & Fever",
+    "herbs": [
+      {
+        "name_ar": "الكينشونا",
+        "name_en": "Cinchona",
+        "scientific": "Cinchona spec.",
+        "image_file": "cinchona.png",
+        "uses_ar": "يُستخدم لحاء الكينشونا لتخفيض الحمى وعلاج الملاريا.",
+        "uses_en": "Cinchona bark is used to reduce fever and treat malaria.",
+        "dose_ar": "يُستخدم مستخلص الكينين حسب توجيه الطبيب، عادةً كبسولات أو شراب بجرعات محددة.",
+        "dose_en": "Quinine extract is used under medical guidance, typically in capsules or syrup at prescribed doses.",
+        "warnings_ar": "يجب استشارة الطبيب قبل الاستخدام، ويُمنع في حالات الحساسية للكُينين، مع مراقبة الآثار الجانبية مثل اضطراب المعدة أو عدم انتظام ضربات القلب.",
+        "warnings_en": "Consult a doctor before use; avoid in cases of quinine allergy and monitor for side effects like stomach upset or irregular heartbeat."
+      }
+    ]
+  },
+
+   {
+    "disease_ar": "نزلات البرد وتقوية المناعة",
+    "disease_en": "Cold & Immunity Boost",
+    "herbs": [
+      {
+        "name_ar": "ورد القرفة",
+        "name_en": "Cinnamon rose",
+        "scientific": "Rosa majalis",
+        "image_file": "cinnamon_rose.png",
+        "uses_ar": "يُستخدم لعلاج نزلات البرد، تعزيز المناعة، وتحضير شراب غني بفيتامين C.",
+        "uses_en": "Used to treat colds, boost immunity, and prepare vitamin C-rich syrup.",
+        "dose_ar": "يمكن تناول 1-2 ملاعق كبيرة من شراب ورد الهيب يوميًا أو استخدام الثمار في تحضير المشروبات.",
+        "dose_en": "Consume 1–2 tablespoons of rose hip syrup daily, or use the fruits in beverages.",
+        "warnings_ar": "عادة آمنة، مع مراعاة حساسية بعض الأشخاص للفواكه.",
+        "warnings_en": "Generally safe; caution for people with fruit allergies."
+      }
+    ]
+  },
+
+  {
+    "disease_ar": "اضطرابات المعدة، طرد البلغم، ألم الأسنان",
+    "disease_en": "Stomach upset, Expectorant, Toothache",
+    "herbs": [
+      {
+        "name_ar": "القرنفل",
+        "name_en": "Clove",
+        "scientific": "Syzygium aromaticum",
+        "image_file": "clove.png",
+        "uses_ar": "يُستخدم لتخفيف اضطرابات المعدة، طرد البلغم، وتسكين ألم الأسنان عند وضع الزيت موضعيًا.",
+        "uses_en": "Used to relieve stomach upset, act as an expectorant, and relieve toothache when applied as oil.",
+        "dose_ar": "يمكن مضغ 1-2 حبات قرنفل يوميًا أو استخدام 1-2 قطرات من الزيت موضعيًا لتسكين ألم الأسنان.",
+        "dose_en": "Chew 1–2 cloves daily, or apply 1–2 drops of clove oil topically for toothache relief.",
+        "warnings_ar": "تجنب الإفراط في الزيت لأنه قد يسبب تهيج الجلد أو الأغشية المخاطية.",
+        "warnings_en": "Avoid excessive use of the oil as it may irritate skin or mucous membranes."
+      }
+    ]
+  },
+
+  {
+    "disease_ar": "اضطرابات الكبد، الديدان المعوية، طفيليات، ضعف المناعة، الالتهابات",
+    "disease_en": "Liver disorders, intestinal worms, parasites, immune system weakness, infections",
+    "herbs": [
+      {
+        "name_ar": "قهوة السينا",
+        "name_en": "Coffee senna",
+        "scientific": "Cassia occidentalis",
+        "image_file": "coffee_senna.png",
+        "uses_ar": "تُستخدم كمضاد ميكروبي داخلي وخارجي، لعلاج اضطرابات الكبد، الديدان المعوية والطفيليات، وتنشيط الجهاز المناعي.",
+        "uses_en": "Used as an internal and external antimicrobial, for liver disorders, intestinal worms and other parasites, and as an immune system stimulant.",
+        "dose_ar": "يُستعمل عادةً مغلي الأوراق أو بذور العشبة مرة إلى مرتين يوميًا، حسب الحالة.",
+        "dose_en": "Typically used as a decoction of the leaves or seeds once or twice daily, depending on condition.",
+        "warnings_ar": "يجب الحذر مع الجرعات العالية لأنها قد تسبب تسمم الكبد أو الإسهال.",
+        "warnings_en": "High doses may cause liver toxicity or diarrhea; use with caution."
+      }
+    ]
+  },
+
+  {
+    "disease_ar": "الجروح، الالتهابات الموضعية",
+    "disease_en": "Wounds, topical inflammation",
+    "herbs": [
+      {
+        "name_ar": "الحزازة",
+        "name_en": "Comfrey",
+        "scientific": "Symphytum officinale",
+        "image_file": "comfrey.png",
+        "uses_ar": "تُستخدم لعلاج الجروح وتقليل الالتهابات، وكانت تُستخدم داخليًا لعلاج اضطرابات المعدة وأمراض أخرى.",
+        "uses_en": "Used to heal wounds and reduce inflammation; historically used internally for stomach and other ailments.",
+        "dose_ar": "يُستخدم خارجيًا على شكل مرهم أو كمادات؛ الاستخدام الداخلي غير مستحب بسبب السمية.",
+        "dose_en": "Applied externally as an ointment or poultice; internal use is not recommended due to toxicity.",
+        "warnings_ar": "لا يُستخدم داخليًا بسبب خطر السمية الكبديّة، ويُحذر من الإفراط في الاستخدام الخارجي.",
+        "warnings_en": "Do not use internally due to risk of liver toxicity; avoid excessive external use."
+      }
+    ]
+  },
+
+  {
+    "disease_ar": "الحكة الجلدية، أمراض الرئة، فقر الدم الناتج عن نقص الحديد، الربو، آلام المفاصل والروماتيزم، ألم الدورة الشهرية",
+    "disease_en": "Itchy skin, pulmonary diseases, iron-deficiency anemia, bronchitis, rheumatic pains, arthritis, period pain",
+    "herbs": [
+      {
+        "name_ar": "الحلبة الشائعة",
+        "name_en": "Common chickweed",
+        "scientific": "Stellaria media",
+        "image_file": "common_chickweed.png",
+        "uses_ar": "تُستخدم لعلاج الحكة الجلدية، أمراض الرئة، فقر الدم الناتج عن نقص الحديد، الربو، آلام المفاصل والروماتيزم، وألم الدورة الشهرية.",
+        "uses_en": "Used for itchy skin, pulmonary diseases, iron-deficiency anemia, bronchitis, rheumatic pains, arthritis, and period pain.",
+        "dose_ar": "يمكن تناولها على شكل شاي أو كمرهم موضعي على الجلد حسب الحاجة.",
+        "dose_en": "Can be taken as a tea or applied topically as needed.",
+        "warnings_ar": "عادةً آمنة عند الاستخدام الخارجي أو كمشروب معتدل، ويُحذر الإفراط في الاستخدام الداخلي.",
+        "warnings_en": "Generally safe when used externally or as a moderate tea; avoid excessive internal use."
+      }
+    ]
+  },
+
+  {
+    "disease_ar": "أمراض الكبد، حب الشباب، الربو، النقرس",
+    "disease_en": "Liver diseases, pimples, bronchitis, gout",
+    "herbs": [
+      {
+        "name_ar": "الكبدية الشائعة",
+        "name_en": "Common hepatica",
+        "scientific": "Anemone hepatica",
+        "image_file": "common_hepatica.png",
+        "uses_ar": "تُستخدم لعلاج أمراض الكبد، حب الشباب، الربو، والنقرس.",
+        "uses_en": "Used for liver diseases, pimples, bronchitis, and gout.",
+        "dose_ar": "يمكن استخدامها كشاي أو مستخلص حسب توجيه المعالج بالأعشاب.",
+        "dose_en": "Can be used as a tea or extract according to herbalist guidance.",
+        "warnings_ar": "يُستخدم بحذر في حالات الحمل والرضاعة، وتجنب الإفراط في الاستخدام الداخلي.",
+        "warnings_en": "Use with caution during pregnancy and lactation; avoid excessive internal use."
+      }
+    ]
+  },
+
+  {
+    "disease_ar": "الالتهابات، التبول الليلي، نزيف اللثة",
+    "disease_en": "Inflammation, bedwetting, bleeding gums",
+    "herbs": [
+      {
+        "name_ar": "الخَشَّخاش الشائع",
+        "name_en": "Common hollyhock",
+        "scientific": "Alcea rosea",
+        "image_file": "common_hollyhock.png",
+        "uses_ar": "يُستخدم للسيطرة على الالتهابات، منع التبول الليلي، وغسول الفم في حالات نزيف اللثة.",
+        "uses_en": "Used to control inflammation, stop bedwetting, and as a mouthwash for bleeding gums.",
+        "dose_ar": "يُحضّر كشاي من الأوراق أو الزهور حسب الحاجة، أو يستخدم موضعيًا كغسول.",
+        "dose_en": "Prepared as a tea from leaves or flowers as needed, or used topically as a mouthwash.",
+        "warnings_ar": "يُستخدم بحذر عند الأطفال ويُتجنب الإفراط في الاستخدام.",
+        "warnings_en": "Use with caution in children; avoid excessive use."
+      }
+    ]
+  },
+
+  {
+    "disease_ar": "العدوى البكتيرية، نشاط محتمل ضد الأورام",
+    "disease_en": "Bacterial infections, potential anti-tumoral activity",
+    "herbs": [
+      {
+        "name_ar": "الحنظل الشائع",
+        "name_en": "Common mullein",
+        "scientific": "Verbascum thapsus",
+        "image_file": "common_mullein.png",
+        "uses_ar": "يُستخدم كمضاد للبكتيريا وقد يكون له نشاط مضاد للأورام، خصوصًا في الأزهار.",
+        "uses_en": "Used for its bactericidal properties and potential anti-tumoral action, especially in the flowers.",
+        "dose_ar": "يمكن تحضير شاي من الأزهار أو استخدام مستخلص مركز حسب الحاجة.",
+        "dose_en": "Tea can be made from the flowers or a concentrated extract can be used as needed.",
+        "warnings_ar": "يُتجنب الاستخدام المفرط وقد يسبب تحسس الجلد عند بعض الأشخاص.",
+        "warnings_en": "Avoid excessive use; may cause skin irritation in some individuals."
+      }
+    ]
+  },
+
+  {
+    "disease_ar": "اضطرابات الكلى والجهاز البولي، الجهاز الهضمي، الجلد، الروماتيزم والنقرس، أمراض القلب والأوعية الدموية، الإنفلونزا",
+    "disease_en": "Kidney and urinary tract disorders, gastrointestinal issues, skin problems, rheumatism and gout, cardiovascular conditions, influenza",
+    "herbs": [
+      {
+        "name_ar": "القراص",
+        "name_en": "Stinging nettle",
+        "scientific": "Urtica dioica",
+        "image_file": "stinging_nettle.png",
+        "uses_ar": "يُستخدم لعلاج اضطرابات الكلى والجهاز البولي، الهضمي، الجلد، الروماتيزم والنقرس، وأمراض القلب والأوعية الدموية، والإنفلونزا.",
+        "uses_en": "Used for kidney and urinary tract disorders, gastrointestinal issues, skin problems, rheumatism and gout, cardiovascular conditions, and influenza.",
+        "dose_ar": "كوب شاي من الأوراق الطازجة أو المجففة مرتين يوميًا، حسب الحاجة.",
+        "dose_en": "One cup of tea from fresh or dried leaves twice daily, as needed.",
+        "warnings_ar": "قد يسبب تهيج الجلد عند لمسه، ويُحذر مرضى اضطرابات الدم أو أخذ أدوية مميعة للدم.",
+        "warnings_en": "May cause skin irritation on contact; caution in patients with blood disorders or those taking anticoagulant medications."
+      }
+    ]
+  },
+
+  {
+    "name_ar": "النقرس",
+    "name_en": "Gout",
+    "description_ar": "حالة ناتجة عن تراكم بلورات حمض اليوريك في المفاصل مما يسبب ألمًا حادًا واحمرارًا وتورمًا.",
+    "description_en": "A condition caused by the accumulation of uric acid crystals in the joints, leading to severe pain, redness, and swelling.",
+    "herbs": [
+      {
+        "name_ar": "القراص",
+        "name_en": "Stinging Nettle",
+        "scientific": "Urtica dioica",
+        "image_file": "stinging_nettle.png",
+        "uses_ar": "يُستخدم لتقليل الالتهابات ودعم تخفيف أعراض النقرس والروماتيزم.",
+        "uses_en": "Used to reduce inflammation and help relieve symptoms of gout and rheumatism.",
+        "dose_ar": "كوب من مغلي أوراق القراص مرة إلى مرتين يوميًا.",
+        "dose_en": "One cup of nettle leaf infusion once or twice daily.",
+        "warnings_ar": "قد يزيد إدرار البول وقد لا يناسب مرضى أمراض الكلى الحادة.",
+        "warnings_en": "May increase urination and may not be suitable for patients with severe kidney conditions."
+      }
+    ]
+  },
+
+  {
+    "name_ar": "البواسير",
+    "name_en": "Hemorrhoids",
+    "description_ar": "انتفاخ أوردة الشرج والمستقيم مما يسبب ألمًا وحكة ونزيفًا في بعض الحالات.",
+    "description_en": "Swelling of veins in the rectum and anus, causing pain, itching, and sometimes bleeding.",
+    "herbs": [
+      {
+        "name_ar": "الهاماميليس",
+        "name_en": "Witch Hazel",
+        "scientific": "Hamamelis virginiana",
+        "image_file": "witch_hazel.png",
+        "uses_ar": "تُستخدم لتقليل الالتهاب وتهدئة الأوعية الدموية المتوسعة وتقليل الحكة والنزيف.",
+        "uses_en": "Used to reduce inflammation, soothe dilated blood vessels, and relieve itching and bleeding.",
+        "dose_ar": "تطبيق مستحضر موضعي من الهاماميليس على المنطقة المصابة مرتين يوميًا أو حسب الحاجة.",
+        "dose_en": "Apply a topical witch hazel preparation to the affected area twice daily or as needed.",
+        "warnings_ar": "قد يسبب تهيجًا خفيفًا للجلد عند بعض الأشخاص، ويجب اختبار الحساسية أولًا.",
+        "warnings_en": "May cause mild skin irritation in some individuals; a patch test is recommended."
+      }
+    ]
+  },
+   {
+    "name_ar": "عسر الهضم",
+    "name_en": "Indigestion",
+    "description_ar": "اضطراب في الجهاز الهضمي يسبب شعورًا بالامتلاء، الغازات، الغثيان أو حموضة المعدة بعد الطعام.",
+    "description_en": "A digestive disorder causing a feeling of fullness, gas, nausea, or heartburn after meals.",
+    "herbs": [
+      {
+        "name_ar": "الأقحوان",
+        "name_en": "Yarrow",
+        "scientific": "Achillea millefolium",
+        "image_file": "yarrow.png",
+        "uses_ar": "يُستخدم لتحفيز الهضم، تخفيف الانتفاخ، وتهدئة المعدة، كما يُساعد على التعرق وتقليل الحمى الخفيفة.",
+        "uses_en": "Used to stimulate digestion, relieve bloating, soothe the stomach, and promote sweating to reduce mild fever.",
+        "dose_ar": "كوب من شاي الأقحوان بعد الوجبات أو حسب الحاجة.",
+        "dose_en": "One cup of yarrow tea after meals or as needed.",
+        "warnings_ar": "قد يسبب حساسية لدى بعض الأشخاص، ويُستخدم بحذر مع الحوامل.",
+        "warnings_en": "May cause allergic reactions in some individuals; use with caution during pregnancy."
+      }
+    ]
+  },
+   {
+    "name_ar": "التهاب الملتحمة",
+    "name_en": "Conjunctivitis",
+    "description_ar": "التهاب الغشاء المخاطي الذي يغطي بياض العين من الخارج وجفن العين من الداخل، يسبب احمرارًا وحكة ودموعًا.",
+    "description_en": "Inflammation of the mucous membrane covering the white of the eye and the inner eyelid, causing redness, itching, and tearing.",
+    "herbs": [
+      {
+        "name_ar": "الزرقاء",
+        "name_en": "Cornflower",
+        "scientific": "Centaurea cyanus",
+        "image_file": "cornflower.png",
+        "uses_ar": "يُستخدم كغسول للعين لتخفيف الالتهاب والتهيج والإرهاق البصري.",
+        "uses_en": "Used as an eye wash to relieve inflammation, irritation, and eye fatigue.",
+        "dose_ar": "غلي الزهور وتحويلها إلى محلول للتطبيق على العين مرتين يوميًا حسب الحاجة.",
+        "dose_en": "Boil the flowers and use the decoction as an eye wash twice daily as needed.",
+        "warnings_ar": "يجب التأكد من نظافة المحلول لتجنب العدوى، وتجنب ملامسة العين مباشرة إذا كان هناك جرح.",
+        "warnings_en": "Ensure the solution is sterile to avoid infection, and avoid direct contact if there is an eye injury."
+      }
+    ]
+  },
+   {
+    "name_ar": "الديدان المعوية",
+    "name_en": "Intestinal Worms",
+    "description_ar": "عدوى تحدث نتيجة تواجد الطفيليات في الأمعاء، مسببة أعراضًا مثل آلام البطن، الحكة حول فتحة الشرج، واضطرابات الهضم.",
+    "description_en": "An infection caused by the presence of parasites in the intestines, leading to symptoms such as abdominal pain, anal itching, and digestive disturbances.",
+    "herbs": [
+      {
+        "name_ar": "القطنية",
+        "name_en": "Cotton Lavender",
+        "scientific": "Santolina chamaecyparissus",
+        "image_file": "cotton_lavender.png",
+        "uses_ar": "تُستخدم لطرد الطفيليات المعوية وتخفيف الأعراض المرتبطة بها.",
+        "uses_en": "Used to expel intestinal parasites and relieve associated symptoms.",
+        "dose_ar": "كوب من مغلي الزهور والأوراق مرة يوميًا لمدة قصيرة حسب الحاجة.",
+        "dose_en": "One cup of decoction made from flowers and leaves once daily for a short period as needed.",
+        "warnings_ar": "يُستخدم بحذر للأطفال والحوامل، وعدم الإفراط لتجنب تهيج المعدة.",
+        "warnings_en": "Use with caution in children and pregnant women; avoid excessive intake to prevent stomach irritation."
+      }
+    ]
+  },
+   {
+    "name_ar": "التهاب المسالك البولية",
+    "name_en": "Urinary Tract Infection",
+    "description_ar": "عدوى بكتيرية تصيب أجزاء من الجهاز البولي مثل المثانة أو الإحليل، مسببة حرقة عند التبول، تكرار الحاجة للتبول، وأحيانًا ألم في أسفل البطن.",
+    "description_en": "A bacterial infection affecting parts of the urinary system such as the bladder or urethra, causing burning during urination, frequent urination, and sometimes lower abdominal pain.",
+    "herbs": [
+      {
+        "name_ar": "التوت البري",
+        "name_en": "Cranberry",
+        "scientific": "Vaccinium macrocarpon",
+        "image_file": "cranberry.png",
+        "uses_ar": "يُستخدم للوقاية ودعم علاج التهابات المسالك البولية من خلال منع التصاق البكتيريا بجدران المثانة.",
+        "uses_en": "Used to prevent and support treatment of urinary tract infections by inhibiting bacterial adhesion to the bladder walls.",
+        "dose_ar": "كوب من عصير التوت البري الطازج أو مغلي الثمار مرة إلى مرتين يوميًا.",
+        "dose_en": "One cup of fresh cranberry juice or decoction of the berries once or twice daily.",
+        "warnings_ar": "يُستخدم بحذر مع مرضى حصى الكلى أو أولئك الذين يتناولون أدوية مميعة للدم.",
+        "warnings_en": "Use with caution in patients with kidney stones or those taking blood-thinning medications."
+      }
+    ]
+  },
+   {
+    "name_ar": "فقر الدم",
+    "name_en": "Anemia",
+    "description_ar": "حالة تحدث نتيجة نقص كمية الهيموغلوبين أو خلايا الدم الحمراء، مسببة إرهاقًا وضعفًا وشحوبًا.",
+    "description_en": "A condition resulting from a deficiency of hemoglobin or red blood cells, causing fatigue, weakness, and paleness.",
+    "herbs": [
+      {
+        "name_ar": "السلق المجعد",
+        "name_en": "Curly Dock",
+        "scientific": "Rumex crispus",
+        "image_file": "curly_dock.png",
+        "uses_ar": "يُستخدم لتعويض نقص الحديد ودعم إنتاج خلايا الدم الحمراء، كما يساعد في بعض مشاكل الجلد عند استخدامه داخليًا أو خارجيًا.",
+        "uses_en": "Used to replenish iron levels and support red blood cell production; also helps with certain skin conditions when used internally or externally.",
+        "dose_ar": "كوب من مغلي جذور السلق المجعد مرة إلى مرتين يوميًا، حسب الحاجة.",
+        "dose_en": "One cup of decoction made from curly dock roots once or twice daily as needed.",
+        "warnings_ar": "قد يسبب اضطرابات هضمية في بعض الحالات، ويُستخدم بحذر عند مرضى حصى الكلى.",
+        "warnings_en": "May cause digestive upset in some cases; use with caution in patients with kidney stones."
+      }
+    ]
+  },
+
+   {
+    "name_ar": "عسر الهضم",
+    "name_en": "Indigestion",
+    "description_ar": "اضطراب في الجهاز الهضمي يسبب شعورًا بالامتلاء، الغازات، الغثيان أو حموضة المعدة بعد الطعام.",
+    "description_en": "A digestive disorder causing a feeling of fullness, gas, nausea, or heartburn after meals.",
+    "herbs": [
+      {
+        "name_ar": "الأقحوان البري",
+        "name_en": "Daisy",
+        "scientific": "Bellis perennis",
+        "image_file": "daisy.png",
+        "uses_ar": "يُستخدم لتحفيز الهضم وتخفيف الانتفاخ وتهدئة الجهاز الهضمي، كما يمكن أن يساعد في بعض مشاكل الجهاز التنفسي الخفيفة.",
+        "uses_en": "Used to stimulate digestion, relieve bloating, soothe the digestive tract, and may help with mild respiratory issues.",
+        "dose_ar": "كوب من شاي الزهور أو أوراقها بعد الوجبات حسب الحاجة.",
+        "dose_en": "One cup of tea made from the flowers or leaves after meals as needed.",
+        "warnings_ar": "قد يسبب حساسية لدى بعض الأشخاص، ويُستخدم بحذر مع الحوامل.",
+        "warnings_en": "May cause allergic reactions in some individuals; use with caution during pregnancy."
+      }
+    ]
+  },
+
+   {
+    "name_ar": "مشاكل الكبد",
+    "name_en": "Liver Disorders",
+    "description_ar": "اضطرابات تؤثر على وظائف الكبد وقد تسبب تعبًا، فقدان شهية، واضطرابات هضمية خفيفة.",
+    "description_en": "Disorders affecting liver function, which may cause fatigue, loss of appetite, and mild digestive disturbances.",
+    "herbs": [
+      {
+        "name_ar": "الهندباء",
+        "name_en": "Dandelion",
+        "scientific": "Taraxacum officinale",
+        "image_file": "dandelion.png",
+        "uses_ar": "تُستخدم لدعم وظائف الكبد والكلى، وتحفيز إفراز الصفراء وتحسين عملية الهضم.",
+        "uses_en": "Used to support liver and kidney function, stimulate bile secretion, and improve digestion.",
+        "dose_ar": "كوب من شاي جذور أو أوراق الهندباء مرة إلى مرتين يوميًا بعد الوجبات.",
+        "dose_en": "One cup of tea made from dandelion roots or leaves once or twice daily after meals.",
+        "warnings_ar": "قد يسبب زيادة إفراز الصفراء واضطرابات هضمية خفيفة، ويُستخدم بحذر عند مرضى حصى المرارة.",
+        "warnings_en": "May increase bile secretion and cause mild digestive upset; use with caution in patients with gallstones."
+      }
+    ]
+  },
+   {
+    "name_ar": "أمراض القلب",
+    "name_en": "Heart Disease",
+    "description_ar": "اضطرابات تؤثر على وظيفة القلب، بما في ذلك ضعف ضخ الدم أو اضطرابات النظم القلبي، مسببة تعبًا، ضيق نفس، وخفقان.",
+    "description_en": "Disorders affecting heart function, including reduced pumping efficiency or cardiac arrhythmias, causing fatigue, shortness of breath, and palpitations.",
+    "herbs": [
+      {
+        "name_ar": "الديجيتاليس",
+        "name_en": "Foxglove",
+        "scientific": "Digitalis lanata",
+        "image_file": "foxglove.png",
+        "uses_ar": "تم استخدامه تاريخيًا لدعم القلب وتنظيم ضرباته، لكنه عشبة سامة ويجب التعامل معها بحذر شديد.",
+        "uses_en": "Historically used to support heart function and regulate heartbeat, but it is highly toxic and must be handled with extreme caution.",
+        "dose_ar": "لا يُستخدم إلا تحت إشراف طبي متخصص بسبب السمية العالية للعشبة.",
+        "dose_en": "Not to be used except under specialized medical supervision due to high toxicity.",
+        "warnings_ar": "عشبة شديدة السمية، يمكن أن تسبب وفاة أو اضطرابات قلبية خطيرة عند سوء الاستخدام.",
+        "warnings_en": "Highly toxic; can cause death or severe cardiac disturbances if misused."
+      }
+    ]
+  },
+
+   {
+    "name_ar": "اضطرابات الدورة الشهرية",
+    "name_en": "Menstrual Disorders",
+    "description_ar": "مشاكل مرتبطة بالدورة الشهرية تشمل ألم البطن، عدم انتظام الدورة، أو اضطرابات أخرى في الطمث.",
+    "description_en": "Problems related to the menstrual cycle, including abdominal pain, irregular periods, or other menstrual disturbances.",
+    "herbs": [
+      {
+        "name_ar": "دونغ كواي",
+        "name_en": "Dong Quai",
+        "scientific": "Angelica sinensis",
+        "image_file": "dong_quai.png",
+        "uses_ar": "تُستخدم لدعم صحة النساء وتنظيم الدورة الشهرية وتخفيف آلام الطمث.",
+        "uses_en": "Used to support women's health, regulate the menstrual cycle, and relieve menstrual pain.",
+        "dose_ar": "كوب من مغلي الجذر مرة إلى مرتين يوميًا حسب الحاجة.",
+        "dose_en": "One cup of decoction made from the root once or twice daily as needed.",
+        "warnings_ar": "يُستخدم بحذر أثناء الحمل أو مع أدوية مميعة للدم.",
+        "warnings_en": "Use with caution during pregnancy or when taking blood-thinning medications."
+      }
+    ]
+  },
+
+  {
+    "name_ar": "سوء التغذية",
+    "name_en": "Malnutrition",
+    "description_ar": "حالة ناتجة عن نقص العناصر الغذائية الأساسية في الجسم، مسببة ضعفًا، تعبًا، وفقدان الوزن.",
+    "description_en": "A condition resulting from deficiency of essential nutrients in the body, causing weakness, fatigue, and weight loss.",
+    "herbs": [
+      {
+        "name_ar": "شجرة المورينجا",
+        "name_en": "Drumstick Tree",
+        "scientific": "Moringa oleifera",
+        "image_file": "moringa.png",
+        "uses_ar": "تُستخدم كمصدر غني بالفيتامينات والمعادن لدعم التغذية والصحة العامة.",
+        "uses_en": "Used as a nutrient-rich source of vitamins and minerals to support nutrition and overall health.",
+        "dose_ar": "يمكن تناول الأوراق مطهوة أو على شكل مسحوق مرة إلى مرتين يوميًا حسب الحاجة.",
+        "dose_en": "Leaves can be eaten cooked or as powder once or twice daily as needed.",
+        "warnings_ar": "يُستخدم بحذر في حالات اضطرابات الغدة الدرقية أو انخفاض ضغط الدم.",
+        "warnings_en": "Use with caution in cases of thyroid disorders or low blood pressure."
+      }
+    ]
+  },
+  {
+    "name_ar": "نزلات البرد والإنفلونزا",
+    "name_en": "Common Cold and Influenza",
+    "description_ar": "عدوى فيروسية تسبب أعراضًا مثل السعال، احتقان الأنف، الحمى، وألم الجسم.",
+    "description_en": "A viral infection causing symptoms such as cough, nasal congestion, fever, and body aches.",
+    "herbs": [
+      {
+        "name_ar": "البلسان",
+        "name_en": "Elderberry",
+        "scientific": "Sambucus nigra",
+        "image_file": "elderberry.png",
+        "uses_ar": "تُستخدم لتخفيف أعراض البرد والإنفلونزا، دعم جهاز المناعة وتقليل الالتهابات.",
+        "uses_en": "Used to relieve cold and flu symptoms, support the immune system, and reduce inflammation.",
+        "dose_ar": "كوب من مغلي الثمار أو عصير البلسان مرتين يوميًا أثناء المرض.",
+        "dose_en": "One cup of elderberry decoction or juice twice daily during illness.",
+        "warnings_ar": "يُستخدم بحذر، ويجب طهي الثمار جيدًا قبل الاستعمال لتجنب السمية.",
+        "warnings_en": "Use with caution; berries must be properly cooked before use to avoid toxicity."
+      }
+    ]
+  },
+  {
+    "name_ar": "السعال الرطب واحتقان الجهاز التنفسي",
+    "name_en": "Wet Cough and Respiratory Congestion",
+    "description_ar": "حالة تتميز بوجود مخاط في الجهاز التنفسي مصحوبة بالسعال، ضيق تنفس، وأحيانًا احتقان الصدر.",
+    "description_en": "A condition characterized by mucus in the respiratory tract accompanied by coughing, shortness of breath, and sometimes chest congestion.",
+    "herbs": [
+      {
+        "name_ar": "الإلكامبان",
+        "name_en": "Elecampane",
+        "scientific": "Inula helenium",
+        "image_file": "elecampane.png",
+        "uses_ar": "تُستخدم لطرد البلغم، تخفيف السعال الرطب، ودعم وظائف الجهاز التنفسي.",
+        "uses_en": "Used to expel mucus, relieve wet cough, and support respiratory function.",
+        "dose_ar": "كوب من مغلي الجذور مرة إلى مرتين يوميًا حسب الحاجة.",
+        "dose_en": "One cup of decoction made from the roots once or twice daily as needed.",
+        "warnings_ar": "يُستخدم بحذر مع مرضى الحساسية للنباتات المزهرة ويجب عدم الإفراط في الجرعة.",
+        "warnings_en": "Use with caution in individuals allergic to flowering plants; avoid excessive dosage."
+      }
+    ]
+  },
+  {
+    "name_ar": "نزلات البرد والحمى",
+    "name_en": "Fever and Cold",
+    "description_ar": "عدوى فيروسية أو بكتيرية تسبب ارتفاع درجة الحرارة، سعال، احتقان الأنف، وألم الجسم.",
+    "description_en": "A viral or bacterial infection causing elevated body temperature, cough, nasal congestion, and body aches.",
+    "herbs": [
+      {
+        "name_ar": "الكينا",
+        "name_en": "Eucalyptus",
+        "scientific": "Eucalyptus globulus",
+        "image_file": "eucalyptus.png",
+        "uses_ar": "تُستخدم لتخفيف السعال، خفض الحمى، وتسهيل التنفس أثناء نزلات البرد.",
+        "uses_en": "Used to relieve cough, reduce fever, and facilitate breathing during colds.",
+        "dose_ar": "يمكن استخدام مغلي الأوراق مرة إلى مرتين يوميًا أو استنشاق البخار، حسب الحاجة.",
+        "dose_en": "Leaf decoction can be taken once or twice daily, or inhaled as steam, as needed.",
+        "warnings_ar": "يُستخدم بحذر عند الأطفال الصغار ومرضى الربو، ويجب تجنب الزيت المركز عن طريق الفم.",
+        "warnings_en": "Use with caution in young children and asthma patients; avoid concentrated oil orally."
+      }
+    ]
+  },
+
+  {
+    "name_ar": "الصداع النصفي",
+    "name_en": "Migraine",
+    "description_ar": "نوع من الصداع المتكرر، غالبًا ما يكون نابضًا ومصحوبًا بحساسية للضوء والصوت وغثيان.",
+    "description_en": "A type of recurring headache, often pulsating, accompanied by sensitivity to light and sound, and nausea.",
+    "herbs": [
+      {
+        "name_ar": "الداردار الأوروبي",
+        "name_en": "European Mistletoe",
+        "scientific": "Viscum album",
+        "image_file": "european_mistletoe.png",
+        "uses_ar": "تُستخدم لتخفيف الصداع وتحسين بعض الاضطرابات العصبية.",
+        "uses_en": "Used to relieve headaches and improve certain neurological conditions.",
+        "dose_ar": "تُستخدم تحت إشراف طبي بسبب السمية المحتملة للنبات.",
+        "dose_en": "Used under medical supervision due to potential toxicity of the plant.",
+        "warnings_ar": "النبات سام عند تناول جرعات كبيرة، ويجب عدم استخدامه بدون متابعة طبية.",
+        "warnings_en": "The plant is toxic in high doses and should not be used without medical supervision."
+      }
+    ]
+  },
+  {
+    "name_ar": "الإكزيما",
+    "name_en": "Eczema",
+    "description_ar": "حالة جلدية مزمنة تسبب حكة، احمرار، وجفاف الجلد، وأحيانًا تهيج الجلد.",
+    "description_en": "A chronic skin condition causing itching, redness, dry skin, and sometimes irritation.",
+    "herbs": [
+      {
+        "name_ar": "زهرة الربيع المسائية",
+        "name_en": "Evening Primrose",
+        "scientific": "Oenothera",
+        "image_file": "evening_primrose.png",
+        "uses_ar": "يُستخدم زيت النبات لتقليل الالتهابات وتحسين أعراض الإكزيما والجفاف.",
+        "uses_en": "The plant’s oil is used to reduce inflammation and improve symptoms of eczema and dryness.",
+        "dose_ar": "يمكن تناول كبسولات زيت زهرة الربيع المسائية مرة إلى مرتين يوميًا أو تطبيق الزيت موضعيًا حسب الحاجة.",
+        "dose_en": "Evening primrose oil capsules can be taken once or twice daily, or applied topically as needed.",
+        "warnings_ar": "يُستخدم بحذر مع مرضى الصرع أو الذين يتناولون أدوية مضادة للتخثر.",
+        "warnings_en": "Use with caution in patients with epilepsy or those taking blood-thinning medications."
+      }
+    ]
+  },
+  {
+    "name_ar": "الإمساك",
+    "name_en": "Constipation",
+    "description_ar": "حالة تتميز بصعوبة في التبرز أو قلة مرات التبرز، مع شعور بعدم الراحة في البطن.",
+    "description_en": "A condition characterized by difficulty in passing stools or infrequent bowel movements, often causing abdominal discomfort.",
+    "herbs": [
+      {
+        "name_ar": "الهندباء الكاذبة",
+        "name_en": "False Sowthistle",
+        "scientific": "Reichardia tingitana",
+        "image_file": "false_sowthistle.png",
+        "uses_ar": "تُستخدم لتسهيل حركة الأمعاء وتخفيف المغص والالتهابات الطفيفة في الجهاز الهضمي.",
+        "uses_en": "Used to facilitate bowel movements and relieve colic and mild gastrointestinal inflammation.",
+        "dose_ar": "يمكن تناول مغلي الأوراق مرة إلى مرتين يوميًا حسب الحاجة.",
+        "dose_en": "Leaf decoction can be taken once or twice daily as needed.",
+        "warnings_ar": "يُستخدم بحذر في حالات الحساسية للنباتات العشبية ويجب عدم الإفراط في الجرعة.",
+        "warnings_en": "Use with caution in individuals allergic to herbs; avoid excessive dosage."
+      }
+    ]
+  },
+  {
+    "name_ar": "داء السكري من النوع 2",
+    "name_en": "Type 2 Diabetes",
+    "description_ar": "حالة مزمنة تتميز بارتفاع مستويات السكر في الدم نتيجة لمقاومة الجسم للإنسولين أو نقص إفرازه.",
+    "description_en": "A chronic condition characterized by elevated blood sugar levels due to insulin resistance or insufficient insulin production.",
+    "herbs": [
+      {
+        "name_ar": "الحلبة",
+        "name_en": "Fenugreek",
+        "scientific": "Trigonella foenum-graecum",
+        "image_file": "fenugreek.png",
+        "uses_ar": "تُستخدم لدعم التحكم في مستويات السكر في الدم، وتحسين الشهية وعملية الهضم.",
+        "uses_en": "Used to help control blood sugar levels, improve appetite, and aid digestion.",
+        "dose_ar": "يمكن تناول ملعقة صغيرة من البذور المطحونة مع الماء مرة إلى مرتين يوميًا، أو استخدام مغلي البذور.",
+        "dose_en": "One teaspoon of ground seeds with water once or twice daily, or use seed decoction.",
+        "warnings_ar": "يُستخدم بحذر مع مرضى انخفاض ضغط الدم أو قبل العمليات الجراحية، ويجب مراقبة السكر أثناء الاستخدام.",
+        "warnings_en": "Use with caution in patients with low blood pressure or before surgery; monitor blood sugar levels during use."
+      }
+    ]
+  },
+
+  {
+    "name_ar": "الصداع النصفي",
+    "name_en": "Migraine",
+    "description_ar": "نوع من الصداع المتكرر، غالبًا ما يكون نابضًا ومصحوبًا بحساسية للضوء والصوت وغثيان.",
+    "description_en": "A type of recurring headache, often pulsating, accompanied by sensitivity to light and sound, and nausea.",
+    "herbs": [
+      {
+        "name_ar": "الفيفر فو",
+        "name_en": "Feverfew",
+        "scientific": "Tanacetum parthenium",
+        "image_file": "feverfew.png",
+        "uses_ar": "تُستخدم لتخفيف الصداع النصفي والحمى وآلام المعدة وبعض الالتهابات الطفيفة.",
+        "uses_en": "Used to relieve migraine headaches, fever, stomach aches, and some minor inflammations.",
+        "dose_ar": "يمكن تناول كبسولات أو مغلي الأوراق مرة إلى مرتين يوميًا حسب الحاجة.",
+        "dose_en": "Feverfew capsules or leaf decoction can be taken once or twice daily as needed.",
+        "warnings_ar": "يُستخدم بحذر عند النساء الحوامل، ويجب التوقف قبل العمليات الجراحية.",
+        "warnings_en": "Use with caution in pregnant women; discontinue before surgery."
+      }
+    ]
+  },
+  {
+    "name_ar": "التهابات الجلد والجروح الطفيفة",
+    "name_en": "Skin Infections and Minor Wounds",
+    "description_ar": "حالات جلدية تشمل الجروح الصغيرة، الحروق الطفيفة، والكدمات، مع التهاب أو تهيج محدود.",
+    "description_en": "Skin conditions including minor cuts, mild burns, and bruises, with limited inflammation or irritation.",
+    "herbs": [
+      {
+        "name_ar": "الفيلد سكابيوس",
+        "name_en": "Field Scabious",
+        "scientific": "Knautia arvensis",
+        "image_file": "field_scabious.png",
+        "uses_ar": "تُستخدم كمطهّر للدم عند تناولها داخليًا، ولعلاج الجروح والكدمات عند تطبيقها خارجيًا.",
+        "uses_en": "Used as a blood purifier when taken internally, and applied externally to treat wounds and bruises.",
+        "dose_ar": "يمكن تناول مغلي النبات مرة إلى مرتين يوميًا، أو وضعه موضعيًا على الجروح والكدمات حسب الحاجة.",
+        "dose_en": "Plant infusion can be taken once or twice daily, or applied topically to wounds and bruises as needed.",
+        "warnings_ar": "يُستخدم بحذر في حالة الحساسية للنباتات العشبية، وتجنب الاستخدام على جروح عميقة أو ملتهبة بشدة.",
+        "warnings_en": "Use with caution in individuals allergic to herbs; avoid use on deep or severely infected wounds."
+      }
+    ]
+  },
+  {
+    "name_ar": "الإمساك المزمن",
+    "name_en": "Chronic Constipation",
+    "description_ar": "حالة تتميز بصعوبة مستمرة في التبرز، مع شعور بعدم الراحة في البطن وانتفاخ.",
+    "description_en": "A condition characterized by persistent difficulty in passing stools, often causing abdominal discomfort and bloating.",
+    "herbs": [
+      {
+        "name_ar": "بذور الكتان",
+        "name_en": "Flaxseed",
+        "scientific": "Linum usitatissimum",
+        "image_file": "flaxseed.png",
+        "uses_ar": "تُستخدم لتسهيل حركة الأمعاء وتخفيف الإمساك، كما قد تساعد زيت بذور الكتان في دعم صحة المفاصل.",
+        "uses_en": "Used to facilitate bowel movements and relieve constipation; flaxseed oil may also support joint health.",
+        "dose_ar": "يمكن تناول ملعقة إلى ملعقتين من بذور الكتان المطحونة مع الماء يوميًا، أو استخدام زيت بذور الكتان حسب الحاجة.",
+        "dose_en": "One to two tablespoons of ground flaxseeds with water daily, or use flaxseed oil as needed.",
+        "warnings_ar": "يُستخدم بحذر عند مرضى انسداد الأمعاء، ويجب تناول كمية كافية من الماء مع البذور.",
+        "warnings_en": "Use with caution in patients with intestinal obstruction; drink plenty of water with seeds."
+      }
+    ]
+  },
+  {
+    "name_ar": "التهابات الجلد الطفيفة",
+    "name_en": "Mild Skin Disorders",
+    "description_ar": "حالات جلدية تشمل البقع الجلدية الطفيفة، التهيج، وبعض الالتهابات السطحية.",
+    "description_en": "Skin conditions including minor blemishes, irritation, and some superficial inflammations.",
+    "herbs": [
+      {
+        "name_ar": "الفوميتوري",
+        "name_en": "Fumitory",
+        "scientific": "Fumaria officinalis",
+        "image_file": "fumitory.png",
+        "uses_ar": "تُستخدم لعلاج مشاكل الجلد الطفيفة والتهابات الملتحمة وتنقية الكلى، مع مراعاة أنها نبات سام ويجب استخدامه تحت إشراف مختص.",
+        "uses_en": "Used to treat mild skin problems, conjunctivitis, and cleanse the kidneys; it is toxic and should be used under professional supervision.",
+        "dose_ar": "يُستخدم تحت إشراف مختص أعشاب، ويؤخذ عادةً مغلي الأوراق بجرعات محددة حسب الإرشاد الطبي.",
+        "dose_en": "Used under the guidance of a medical herbalist, usually as a leaf decoction in specific doses per professional instruction.",
+        "warnings_ar": "النبات سام ويجب عدم استخدامه بدون إشراف مختص. يُمنع للأطفال والحوامل.",
+        "warnings_en": "The plant is toxic and should not be used without supervision; contraindicated in children and pregnant women."
+      }
+    ]
+  },
+  {
+    "name_ar": "نزلات البرد والإنفلونزا",
+    "name_en": "Common Cold and Influenza",
+    "description_ar": "عدوى فيروسية تصيب الجهاز التنفسي العلوي مسببة سعال، رشح، حمى، وأعراض مشابهة للإنفلونزا.",
+    "description_en": "A viral infection of the upper respiratory tract causing cough, runny nose, fever, and flu-like symptoms.",
+    "herbs": [
+      {
+        "name_ar": "الأنجيليكا",
+        "name_en": "Garden Angelica",
+        "scientific": "Angelica archangelica",
+        "image_file": "garden_angelica.png",
+        "uses_ar": "تُستخدم لعلاج اضطرابات الجهاز الهضمي والجهاز التنفسي، والحمى، والإنفلونزا عن طريق مغلي الجذور أو الصبغات.",
+        "uses_en": "Used to treat gastrointestinal and respiratory disorders, fever, and influenza through root decoction or tinctures.",
+        "dose_ar": "يمكن شرب مغلي الجذور مرة إلى مرتين يوميًا، أو استخدام الصبغة حسب إرشادات المختص.",
+        "dose_en": "Root decoction can be taken once or twice daily, or tincture used according to professional guidance.",
+        "warnings_ar": "يجب استخدامه بحذر عند الحمل أو الرضاعة، وتجنب الإفراط في الجرعات.",
+        "warnings_en": "Use with caution during pregnancy or breastfeeding; avoid excessive doses."
+      }
+    ]
+  },
+  {
+    "name_ar": "ارتفاع ضغط الدم وأمراض القلب",
+    "name_en": "Hypertension and Cardiovascular Disorders",
+    "description_ar": "حالات تتعلق بارتفاع ضغط الدم أو ضعف وظائف القلب والأوعية الدموية، مما قد يؤدي إلى مضاعفات صحية.",
+    "description_en": "Conditions related to high blood pressure or impaired heart and vascular function, potentially leading to health complications.",
+    "herbs": [
+      {
+        "name_ar": "الثوم",
+        "name_en": "Garlic",
+        "scientific": "Allium sativum",
+        "image_file": "garlic.png",
+        "uses_ar": "يُستخدم كمضاد للبكتيريا، ويدعم صحة القلب والأوعية الدموية، وقد يساعد أيضًا كمضاد للاكتئاب أو القلق.",
+        "uses_en": "Used as an antibiotic, supports heart and vascular health, and may also help as an antidepressant or anxiolytic.",
+        "dose_ar": "يمكن تناول فص ثوم واحد إلى اثنين يوميًا، أو استخدام مكملات الثوم حسب إرشادات المختص.",
+        "dose_en": "One to two cloves of garlic daily, or garlic supplements as directed by a professional.",
+        "warnings_ar": "قد يسبب اضطرابات في المعدة أو تفاعل مع أدوية سيولة الدم. يُستخدم بحذر عند المرضى الذين يتناولون أدوية مميعة للدم.",
+        "warnings_en": "May cause stomach upset or interact with blood-thinning medications. Use with caution in patients on anticoagulants."
+      }
+    ]
+  },
+  {
+    "name_ar": "الغثيان والدوار",
+    "name_en": "Nausea and Motion Sickness",
+    "description_ar": "حالة شعور بالرغبة في القيء، قد تنتج عن الحمل، الحركة، أو اضطرابات الجهاز الهضمي.",
+    "description_en": "A condition characterized by the urge to vomit, which may result from pregnancy, motion, or digestive disorders.",
+    "herbs": [
+      {
+        "name_ar": "الزنجبيل",
+        "name_en": "Ginger",
+        "scientific": "Zingiber officinale",
+        "image_file": "ginger.png",
+        "uses_ar": "يُستخدم لتخفيف الغثيان والدوار، سواء الناتج عن الحركة أو اضطرابات المعدة الأخرى.",
+        "uses_en": "Used to relieve nausea and motion sickness, including digestive-related nausea.",
+        "dose_ar": "يمكن شرب شاي الزنجبيل مرتين إلى ثلاث مرات يوميًا، أو تناول الزنجبيل الطازج حسب الحاجة.",
+        "dose_en": "Ginger tea can be taken two to three times daily, or fresh ginger used as needed.",
+        "warnings_ar": "قد يسبب حرقة في المعدة أو تهيج للمعدة عند الإفراط في الاستخدام. يُستخدم بحذر مع مرضى اضطرابات النزيف.",
+        "warnings_en": "May cause heartburn or stomach irritation if overused. Use with caution in patients with bleeding disorders."
+      }
+    ]
+  },
+  {
+    "name_ar": "ضعف الذاكرة وتدهور الإدراك",
+    "name_en": "Memory Impairment and Cognitive Decline",
+    "description_ar": "حالات تتضمن فقدان تدريجي للذاكرة أو صعوبة في التركيز والتفكير، قد ترتبط بالتقدم في العمر أو أمراض عصبية.",
+    "description_en": "Conditions involving gradual memory loss or difficulty concentrating and thinking, possibly related to aging or neurological disorders.",
+    "herbs": [
+      {
+        "name_ar": "الجنكو",
+        "name_en": "Ginkgo",
+        "scientific": "Ginkgo biloba",
+        "image_file": "ginkgo.png",
+        "uses_ar": "يُستخدم لتحسين الدورة الدموية ودعم الذاكرة وتقليل التعب، وقد يساعد في حالات الزهايمر والطنين.",
+        "uses_en": "Used to improve circulation, support memory, reduce fatigue, and may help in Alzheimer's and tinnitus.",
+        "dose_ar": "يؤخذ عادةً مستخلص الأوراق بجرعات محددة حسب إرشادات المختص، غالبًا مرة أو مرتين يوميًا.",
+        "dose_en": "Leaf extract is usually taken in specific doses as directed by a professional, often once or twice daily.",
+        "warnings_ar": "قد يزيد خطر النزيف عند المرضى الذين يتناولون أدوية مميعة للدم، ويُستخدم بحذر مع المرضى ذوي مشاكل تخثر الدم.",
+        "warnings_en": "May increase bleeding risk in patients on anticoagulants; use with caution in those with clotting disorders."
+      }
+    ]
+  },
+  {
+    "name_ar": "التعب المزمن وضعف الطاقة",
+    "name_en": "Chronic Fatigue and Low Energy",
+    "description_ar": "حالة تتسم بالإرهاق المستمر، ضعف النشاط البدني والعقلي، وعدم القدرة على أداء المهام اليومية بكفاءة.",
+    "description_en": "A condition characterized by persistent fatigue, reduced physical and mental performance, and difficulty performing daily activities.",
+    "herbs": [
+      {
+        "name_ar": "الجنسنج",
+        "name_en": "Ginseng",
+        "scientific": "Panax spec.",
+        "image_file": "ginseng.png",
+        "uses_ar": "يُستخدم لزيادة الطاقة، مقاومة التعب، وتعزيز مناعة الجسم، بالإضافة إلى دعم القدرة العقلية والجسدية.",
+        "uses_en": "Used to increase energy, combat fatigue, boost immunity, and support mental and physical performance.",
+        "dose_ar": "يؤخذ عادةً مستخلص الجذور أو الشاي اليومي وفق إرشادات المختص، غالبًا مرة إلى مرتين يوميًا.",
+        "dose_en": "Root extract or daily tea is usually taken according to professional guidance, often once or twice daily.",
+        "warnings_ar": "قد يسبب الأرق أو ارتفاع ضغط الدم عند الإفراط في الاستخدام، ويجب الحذر لدى مرضى السكري أو أمراض القلب.",
+        "warnings_en": "May cause insomnia or elevated blood pressure if overused; caution in patients with diabetes or heart conditions."
+      }
+    ]
+  },
+  {
+    "name_ar": "التهابات الجهاز التنفسي والعدوى البكتيرية الخفيفة",
+    "name_en": "Respiratory Infections and Mild Bacterial Infections",
+    "description_ar": "حالات تشمل التهابات في الجهاز التنفسي العلوي أو التهابات بكتيرية خفيفة، مثل التهاب الحلق أو الجيوب الأنفية.",
+    "description_en": "Conditions involving upper respiratory infections or mild bacterial infections, such as sore throat or sinusitis.",
+    "herbs": [
+      {
+        "name_ar": "جولدن سيل",
+        "name_en": "Goldenseal",
+        "scientific": "Hydrastis canadensis",
+        "image_file": "goldenseal.png",
+        "uses_ar": "يُستخدم لدعم الجهاز التنفسي ومكافحة العدوى، كما قد يساعد في التئام التقرحات الجلدية والتهابات أخرى.",
+        "uses_en": "Used to support the respiratory system and fight infections; may also help with skin ulcers and other infections.",
+        "dose_ar": "يؤخذ عادةً مستخلص الجذور أو الشاي وفق إرشادات المختص، غالبًا مرة إلى مرتين يوميًا.",
+        "dose_en": "Root extract or tea is usually taken according to professional guidance, often once or twice daily.",
+        "warnings_ar": "قد يكون سامًا إذا أُفرط في الاستخدام. يُستخدم بحذر لدى الحوامل والمرضعات، ولا يُنصح بالاستخدام لفترات طويلة.",
+        "warnings_en": "May be toxic if overused. Use with caution in pregnant or breastfeeding women, and not recommended for long-term use."
+      }
+    ]
+  },
+  {
+    "name_ar": "ضعف الدورة الدموية ومشاكل الأوعية الدموية",
+    "name_en": "Circulatory Disorders and Poor Circulation",
+    "description_ar": "حالات تتضمن ضعف تدفق الدم، تورم الأطراف، أو مشاكل في الأوعية الدموية الصغيرة والكبيرة، مما قد يسبب التعب أو الشعور بالبرودة في الأطراف.",
+    "description_en": "Conditions involving poor blood flow, swelling of extremities, or issues with small and large blood vessels, which may cause fatigue or cold extremities.",
+    "herbs": [
+      {
+        "name_ar": "العنب",
+        "name_en": "Grape",
+        "scientific": "Vitis vinifera",
+        "image_file": "grape.png",
+        "uses_ar": "يُستخدم لدعم صحة القلب والأوعية الدموية، تحسين الدورة الدموية، وتقليل مشاكل التورم والاحتقان.",
+        "uses_en": "Used to support cardiovascular and vascular health, improve circulation, and reduce swelling and congestion.",
+        "dose_ar": "يمكن تناول عصير العنب الطبيعي، أو مستخلص الأوراق والفواكه حسب إرشادات المختص، مرة إلى مرتين يوميًا.",
+        "dose_en": "Natural grape juice or leaf/fruit extract can be taken according to professional guidance, once or twice daily.",
+        "warnings_ar": "قد يحتوي عصير العنب على سكر طبيعي، لذا يُستخدم بحذر لدى مرضى السكري أو من لديهم حساسية للفركتوز.",
+        "warnings_en": "May contain natural sugars, so use with caution in patients with diabetes or fructose sensitivity."
+      }
+    ]
+  },
+  {
+    "name_ar": "التهاب الشعب الهوائية والسعال المزمن",
+    "name_en": "Bronchitis and Chronic Cough",
+    "description_ar": "حالات تشمل التهاب الشعب الهوائية أو السعال المستمر، مع إفراز مخاطي واحتقان في الجهاز التنفسي.",
+    "description_en": "Conditions involving bronchial inflammation or persistent cough, with mucus production and respiratory congestion.",
+    "herbs": [
+      {
+        "name_ar": "Ground-ivy",
+        "name_en": "Ground-ivy",
+        "scientific": "Glechoma hederacea",
+        "image_file": "ground_ivy.png",
+        "uses_ar": "يُستخدم كمقشع وطارد للبلغم، ويساعد في تخفيف الاحتقان ودعم صحة الجهاز التنفسي.",
+        "uses_en": "Used as an expectorant to relieve mucus, reduce congestion, and support respiratory health.",
+        "dose_ar": "يؤخذ عادةً مغلي الأوراق أو الزيت العطري حسب إرشادات المختص، مرة إلى مرتين يوميًا.",
+        "dose_en": "Leaf infusion or essential oil is usually taken according to professional guidance, once or twice daily.",
+        "warnings_ar": "يُستخدم بحذر في حالة الحمل أو الرضاعة، ويجب تجنبه عند وجود حساسية تجاه الأعشاب المشتقة من الفصيلة الشفوية.",
+        "warnings_en": "Use with caution during pregnancy or breastfeeding, and avoid if allergic to Lamiaceae family herbs."
+      }
+    ]
+  },
+  {
+    "name_ar": "الإسهال واضطرابات الجهاز الهضمي",
+    "name_en": "Diarrhea and Digestive Disorders",
+    "description_ar": "حالات تتضمن زيادة تكرار البراز مع سيولته، وانتفاخ البطن، ومغص، نتيجة اضطراب الجهاز الهضمي.",
+    "description_en": "Conditions involving increased frequency of loose stools, bloating, and abdominal cramps, due to digestive system disturbances.",
+    "herbs": [
+      {
+        "name_ar": "الجوافة",
+        "name_en": "Guava",
+        "scientific": "Psidium guajava",
+        "image_file": "guava.png",
+        "uses_ar": "يُستخدم لعلاج الإسهال ودعم صحة الجهاز الهضمي، كما قد يساعد على تهدئة التقلصات البطنية.",
+        "uses_en": "Used to treat diarrhea and support digestive health; may also help soothe abdominal cramps.",
+        "dose_ar": "يؤخذ عادةً مغلي الأوراق أو عصير الفاكهة حسب إرشادات المختص، مرة إلى مرتين يوميًا.",
+        "dose_en": "Leaf infusion or fruit juice is usually taken according to professional guidance, once or twice daily.",
+        "warnings_ar": "الاستخدام المفرط قد يسبب إمساكًا، ويجب تجنب استخدام مستخلص الأوراق المركز للأطفال دون استشارة طبية.",
+        "warnings_en": "Excessive use may cause constipation; concentrated leaf extracts should be avoided in children without medical advice."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل الجهاز الهضمي والإمساك",
+    "name_en": "Digestive Disorders and Constipation",
+    "description_ar": "حالات تتضمن بطء حركة الأمعاء، صعوبة في الإخراج، واضطرابات هضمية خفيفة إلى متوسطة.",
+    "description_en": "Conditions involving slow bowel movements, difficulty in defecation, and mild to moderate digestive disturbances.",
+    "herbs": [
+      {
+        "name_ar": "صمغ الأكاسيا",
+        "name_en": "Gum Arabic",
+        "scientific": "Acacia senegal",
+        "image_file": "gum_arabic.png",
+        "uses_ar": "يُستخدم كملين طبيعي لتحسين حركة الأمعاء، كما يدعم صحة الأمعاء ويعمل كخليط غذائي للألياف.",
+        "uses_en": "Used as a natural laxative to improve bowel movements; also supports gut health and acts as a dietary fiber supplement.",
+        "dose_ar": "يؤخذ عادةً مطحونًا مذابًا في الماء أو العصير مرة إلى مرتين يوميًا حسب إرشادات المختص.",
+        "dose_en": "Usually taken as a powder dissolved in water or juice once or twice daily according to professional guidance.",
+        "warnings_ar": "الاستخدام المفرط قد يسبب غازات أو انتفاخ، ويجب استشارة الطبيب قبل الاستخدام في حالات حساسية الألياف أو مشاكل الجهاز الهضمي المزمنة.",
+        "warnings_en": "Excessive use may cause gas or bloating; consult a physician before use in cases of fiber sensitivity or chronic digestive disorders."
+      }
+    ]
+  },
+  {
+    "name_ar": "أمراض القلب وضعف الدورة الدموية",
+    "name_en": "Heart Disease and Circulatory Weakness",
+    "description_ar": "حالات تشمل ضعف عضلة القلب، اضطراب تدفق الدم، أو قصور الدورة الدموية مما قد يؤدي إلى التعب وضيق التنفس.",
+    "description_en": "Conditions involving weak heart muscle, impaired blood flow, or circulatory insufficiency, potentially causing fatigue and shortness of breath.",
+    "herbs": [
+      {
+        "name_ar": "الزعرور",
+        "name_en": "Hawthorn",
+        "scientific": "Crataegus monogyna & Crataegus laevigata",
+        "image_file": "hawthorn.png",
+        "uses_ar": "يُستخدم لدعم صحة القلب والأوعية الدموية، تحسين تدفق الدم، وتقليل التعب المرتبط بمشاكل الدورة الدموية.",
+        "uses_en": "Used to support cardiovascular health, improve blood flow, and reduce fatigue associated with circulatory problems.",
+        "dose_ar": "يؤخذ عادةً مستخلص الثمار أو العصير حسب إرشادات المختص، مرة إلى مرتين يوميًا.",
+        "dose_en": "Fruit extract or juice is usually taken according to professional guidance, once or twice daily.",
+        "warnings_ar": "قد يتفاعل مع أدوية القلب أو ضغط الدم، ويجب استشارة الطبيب قبل الاستخدام في هذه الحالات.",
+        "warnings_en": "May interact with heart or blood pressure medications; consult a physician before use in such cases."
+      }
+    ]
+  },
+  {
+    "name_ar": "الالتهابات الجلدية البكتيرية والالتهابات الطفيفة",
+    "name_en": "Bacterial Skin Infections and Mild Inflammations",
+    "description_ar": "حالات تشمل التهابات الجلد السطحية الناتجة عن البكتيريا أو التهيج، مع احمرار، حكة، وألم خفيف.",
+    "description_en": "Conditions involving superficial skin infections caused by bacteria or irritation, with redness, itching, and mild pain.",
+    "herbs": [
+      {
+        "name_ar": "الحناء",
+        "name_en": "Henna",
+        "scientific": "Lawsonia inermis",
+        "image_file": "henna.png",
+        "uses_ar": "تُستخدم خصيصًا لتخفيف الالتهابات الجلدية، مكافحة البكتيريا، وتقليل الألم والاحمرار.",
+        "uses_en": "Used to relieve skin inflammations, combat bacteria, and reduce pain and redness.",
+        "dose_ar": "يُستخدم عادةً معجون الأوراق أو مستخلص الجذور موضعيًا على الجلد حسب إرشادات المختص.",
+        "dose_en": "Leaf paste or root extract is usually applied topically according to professional guidance.",
+        "warnings_ar": "يجب اختبار حساسية الجلد قبل الاستخدام، وتجنب الاستخدام على الجروح العميقة أو الجلد المتضرر بشدة.",
+        "warnings_en": "Skin sensitivity should be tested before use; avoid application on deep wounds or severely damaged skin."
+      }
+    ]
+  },
+  {
+    "name_ar": "فقدان الشهية",
+    "name_en": "Loss of Appetite",
+    "description_ar": "حالة تتميز بانخفاض الرغبة في تناول الطعام، وقد يستخدم Hoodia لتخفيف هذه الحالة تقليديًا.",
+    "description_en": "A condition characterized by reduced desire to eat; Hoodia has been traditionally used to alleviate this.",
+    "herbs": [
+      {
+        "name_ar": "هوديا",
+        "name_en": "Hoodia",
+        "scientific": "Hoodia gordonii",
+        "image_file": "hoodia_gordonii.png",
+        "uses_ar": "يُستخدم لتقليل الشهية والمساعدة في التحكم بالوزن.",
+        "uses_en": "Used to suppress appetite and help with weight management.",
+        "dose_ar": "تُستخدم المستخلصات وفق تعليمات الشركات المصنعة أو بعد استشارة مختص بالأعشاب.",
+        "dose_en": "Extracts are used according to manufacturer instructions or under herbalist guidance.",
+        "warnings_ar": "يجب استشارة الطبيب قبل الاستخدام، خصوصًا للأشخاص الذين يعانون من أمراض القلب أو ارتفاع ضغط الدم.",
+        "warnings_en": "Consult a doctor before use, especially for people with heart conditions or high blood pressure."
+      }
+    ]
+  },
+  {
+    "name_ar": "82ضعف الدورة الدموية الوريدية",
+    "name_en": "Venous Circulatory Weakness",
+    "description_ar": "حالة تتميز بضعف تدفق الدم الوريدي، غالبًا في الساقين، مما يسبب تورمًا وثقلًا وأحيانًا دوالي.",
+    "description_en": "A condition characterized by weakened venous blood flow, often in the legs, causing swelling, heaviness, and sometimes varicose veins.",
+    "herbs": [
+      {
+        "name_ar": "كستناء الحصان",
+        "name_en": "Horse chestnut",
+        "scientific": "Aesculus hippocastanum",
+        "image_file": "horse_chestnut.png",
+        "uses_ar": "تُستخدم البذور والأوراق واللحاء والأزهار بعد المعالجة لدعم الدورة الدموية الوريدية وتقليل التورم والدوالي.",
+        "uses_en": "Processed seeds, leaves, bark, and flowers are used to support venous circulation and reduce swelling and varicose veins.",
+        "dose_ar": "تُستخدم مستخلصات البذور المعالجة وفق تعليمات الطبيب أو مختص الأعشاب، حيث أن المواد الخام سامة.",
+        "dose_en": "Processed seed extracts are used according to doctor or herbalist guidance; raw materials are toxic.",
+        "warnings_ar": "تجنب استخدام المواد الخام بسبب السمية، واستشر الطبيب قبل الاستخدام خاصة عند أمراض الكبد أو الكلى.",
+        "warnings_en": "Avoid raw plant materials due to toxicity; consult a doctor before use, especially with liver or kidney conditions."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل الكلى الخفيفة83",
+    "name_en": "Mild Kidney Issues",
+    "description_ar": "مشكلات بسيطة في وظائف الكلى مثل احتباس السوائل أو التهابات خفيفة، وقد تُدار غالبًا بالأعشاب أو التغييرات الغذائية.",
+    "description_en": "Mild kidney function issues such as fluid retention or minor inflammation, often managed with herbs or dietary adjustments.",
+    "herbs": [
+      {
+        "name_ar": "ذيل الحصان",
+        "name_en": "Horsetail",
+        "scientific": "Equisetum arvense",
+        "image_file": "horsetail.png",
+        "uses_ar": "استخدم في الطب الروماني واليوناني القديم لوقف النزيف، شفاء الجروح والقرح، وعلاج التهابات الكلى ومشاكل المسالك البولية. يُعتقد أنه يساعد في إدرار البول وتقليل احتباس السوائل.",
+        "uses_en": "Traditionally used since ancient Roman and Greek medicine to stop bleeding, heal ulcers and wounds, and treat tuberculosis and kidney-related issues. Believed to support diuresis and reduce fluid retention.",
+        "dose_ar": "الجرعة الشائعة: نقع 2–3 غرام من العشبة المجففة في كوب ماء ساخن لمدة 10 دقائق، ويُشرب 1–2 مرة يوميًا.",
+        "dose_en": "Typical dose: Infuse 2–3 grams of dried herb in hot water for 10 minutes, taken once or twice daily.",
+        "warnings_ar": "يجب عدم استخدامه لفترات طويلة بسبب احتمال خفض مستويات الثيامين (فيتامين B1). غير مناسب لمرضى الكلى المزمنة أو الحوامل. قد يتفاعل مع مدرات البول والأدوية المضادة للالتهاب.",
+        "warnings_en": "Should not be used long-term due to possible reduction of thiamine (Vitamin B1). Not suitable for chronic kidney disease patients or pregnant women. May interact with diuretics and anti-inflammatory medications."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل الجهاز التنفسي الخفيفة",
+    "name_en": "Mild Respiratory Issues",
+    "description_ar": "حالات خفيفة مثل السعال والبرد والاحتقان والتهابات الجهاز التنفسي التي يمكن التخفيف منها بطرق طبيعية أو أعشاب تقليدية.",
+    "description_en": "Mild conditions such as cough, cold, congestion, and minor respiratory infections that can be supported with natural or traditional herbal remedies.",
+    "herbs": [
+      {
+        "name_ar": "الزوفا",
+        "name_en": "Hyssop",
+        "scientific": "Hyssopus officinalis",
+        "image_file": "hyssop.png",
+        "uses_ar": "تُستخدم لعلاج مشكلات الهضم والأمعاء مثل اضطرابات الكبد والمرارة، آلام الأمعاء، الغازات، والمغص. كما تُستخدم لمشاكل الجهاز التنفسي مثل السعال، نزلات البرد، التهابات الجهاز التنفسي، التهاب الحلق، والربو.",
+        "uses_en": "Used for digestive and intestinal issues including liver and gallbladder conditions, intestinal pain, gas, colic, and loss of appetite. Also used for respiratory problems such as coughs, common cold, respiratory infections, sore throat, and asthma.",
+        "dose_ar": "الجرعة الشائعة: يُنقع 1–2 غرام من الأوراق المجففة في ماء ساخن لمدة 10 دقائق ويُشرب مرتين يوميًا.",
+        "dose_en": "Typical dose: Infuse 1–2 grams of dried leaves in hot water for 10 minutes, taken twice daily.",
+        "warnings_ar": "قد يسبب نوبات لدى مرضى الصرع بسبب محتواه من مادة بينوكامفون. غير مناسب للحامل والأطفال. يجب تجنبه لمن يعانون من أمراض الجهاز العصبي.",
+        "warnings_en": "May trigger seizures in people with epilepsy due to its pinocamphone content. Not recommended for pregnant women or children. Should be avoided by individuals with neurological conditions."
+      }
+    ]
+  },
+  {
+    "name_ar": "الالتهابات البسيطة والتهدئة العامة",
+    "name_en": "Mild Inflammation and General Calming",
+    "description_ar": "حالات بسيطة تتعلق بالالتهابات الخفيفة أو الحاجة لتهدئة الجسم، وغالبًا تُدار بطرق طبيعية أو مشروبات عشبية تقليدية.",
+    "description_en": "Mild inflammatory conditions or general body calming, often managed with natural methods or traditional herbal beverages.",
+    "herbs": [
+      {
+        "name_ar": "إنشبلانت",
+        "name_en": "Inchplant",
+        "scientific": "Tradescantia zebrina",
+        "image_file": "inchplant.png",
+        "uses_ar": "تُستخدم في جنوب شرق المكسيك وخاصة في منطقة تاباسكو كمشروب عشبي بارد يسمى ماتالي (Matali). يُستخدم بشكل تقليدي للانتعاش وتهدئة الجسم.",
+        "uses_en": "Used in southeast Mexico, particularly in Tabasco, as a cold herbal tea known as Matali. Traditionally consumed for refreshment and general calming.",
+        "dose_ar": "الجرعة الشائعة: تُنقع الأوراق في ماء بارد أو فاتر لعدة ساعات، ويُشرب المشروب مرة أو مرتين يوميًا.",
+        "dose_en": "Typical dose: Leaves are steeped in cold or warm water for several hours and consumed once or twice daily.",
+        "warnings_ar": "قد يسبب تهيجًا للجلد عند ملامسة العصارة الشفافة خاصة عند التعامل المتكرر مع النبات. يُرجى ارتداء قفازات عند لمس الأوراق بشكل مباشر.",
+        "warnings_en": "May cause skin irritation due to the clear, watery sap, especially with repeated or prolonged handling. Gloves are recommended when touching the plant directly."
+      }
+    ]
+  },
+  {
+    "name_ar": "الالتهابات المتعددة والدعم العام للجسم",
+    "name_en": "General Body Support and Multi-Inflammatory Relief",
+    "description_ar": "مجموعة من الحالات المتعلقة بالالتهابات الخفيفة والمتوسطة في الجهاز التنفسي أو البولي أو الجلدي، إضافة إلى الضعف العام، ويمكن دعمها ببعض الأعشاب التقليدية.",
+    "description_en": "A collection of mild to moderate inflammatory conditions affecting the respiratory, urinary, or skin systems, along with general body weakness, which may be supported with traditional herbal remedies.",
+    "herbs": [
+      {
+        "name_ar": "الصندل الهندي",
+        "name_en": "Indian Sandalwood",
+        "scientific": "Santalum album",
+        "image_file": "indian_sandalwood.png",
+        "uses_ar": "يُستخدم زيت الصندل في الطب الشعبي لعلاج نزلات البرد، التهاب الشعب الهوائية، مشكلات الجلد، أمراض القلب، الضعف العام، الحمى، التهابات المسالك البولية، التهابات الفم والبلعوم، ومشكلات الكبد والمرارة.",
+        "uses_en": "Sandalwood oil is widely used in folk medicine for treating common colds, bronchitis, skin disorders, heart ailments, general weakness, fever, urinary tract infections, inflammation of the mouth and pharynx, liver and gallbladder complaints, and various other conditions.",
+        "dose_ar": "الاستخدام التقليدي: يُخفف زيت الصندل بنسبة 1–2% في زيت ناقل ويُستخدم موضعيًا، أو يُشرب شاي لحاء الصندل مرة يوميًا في بعض الثقافات.",
+        "dose_en": "Traditional use: Diluted sandalwood oil (1–2%) applied topically in a carrier oil, or a mild bark infusion consumed once daily in certain traditions.",
+        "warnings_ar": "الاستخدام الموضعي دون تخفيف قد يسبب تهيجًا جلديًا. لا يُنصح بتناوله بجرعات عالية. يجب تجنبه لدى من يعانون من مشكلات كلوية. لا يُستخدم للحوامل.",
+        "warnings_en": "Undiluted topical use may cause skin irritation. Not recommended in high oral doses. Should be avoided by people with kidney issues. Not recommended during pregnancy."
+      }
+    ]
+  },
+  {
+    "name_ar": "الأرق والقلق",
+    "name_en": "Insomnia and Anxiety",
+    "description_ar": "حالة تتعلق بمشاكل النوم والقلق النفسي، يمكن دعمها أحيانًا باستخدام الأعشاب التقليدية بحذر شديد.",
+    "description_en": "A condition related to sleep disturbances and psychological anxiety, which may sometimes be supported with traditional herbal remedies under caution.",
+    "herbs": [
+      {
+        "name_ar": "جامايكا دوغوود",
+        "name_en": "Jamaica Dogwood",
+        "scientific": "Piscidia erythrina / Piscidia piscipula",
+        "image_file": "jamaica_dogwood.png",
+        "uses_ar": "يُستخدم النبات تقليديًا لتخفيف الأرق والقلق.",
+        "uses_en": "Traditionally used to relieve insomnia and anxiety.",
+        "dose_ar": "لا توجد جرعات محددة موثوقة؛ الاستخدام يجب أن يكون بحذر شديد.",
+        "dose_en": "No reliable dosage; use with extreme caution.",
+        "warnings_ar": "قد يكون سامًا بجرعات عالية ويجب تجنبه خلال الحمل. استشر مختص قبل الاستخدام.",
+        "warnings_en": "May be toxic in high doses and should be avoided during pregnancy. Consult a specialist before use."
+      }
+    ]
+  },
+  {
+    "name_ar": "السعال والحمى ومشاكل الجلد",
+    "name_en": "Cough, Fever, and Skin Conditions",
+    "description_ar": "حالة تتعلق بالسعال، الحمى، وخراجات الجلد، وقد تُستخدم الأعشاب التقليدية لدعم العلاج.",
+    "description_en": "A condition involving cough, fever, and skin boils, where traditional herbal remedies may be used to support treatment.",
+    "herbs": [
+      {
+        "name_ar": "النجا الياباني",
+        "name_en": "Japanese Hawkweed",
+        "scientific": "Youngia japonica",
+        "image_file": "japanese_hawkweed.png",
+        "uses_ar": "يُستخدم النبات كمضاد للسعال وخافض للحرارة، كما يُستعمل في علاج الخراجات ولدغات الأفاعي.",
+        "uses_en": "The plant is antitussive and febrifuge. It is also used in the treatment of boils and snakebites.",
+        "dose_ar": "لا توجد جرعات دقيقة محددة؛ يُستخدم حسب التقليد المحلي بحذر.",
+        "dose_en": "No precise dosage; used according to local traditional practice with caution.",
+        "warnings_ar": "يجب استشارة مختص قبل الاستخدام لتجنب أي مخاطر محتملة.",
+        "warnings_en": "Consult a specialist before use to avoid potential risks."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل الجلد والالتهابات",
+    "name_en": "Skin Problems and Inflammation",
+    "description_ar": "حالة تتعلق بالجلد تشمل الالتهابات والعدوى البكتيرية، وقد تُستخدم الأعشاب التقليدية لدعم العلاج.",
+    "description_en": "A condition involving skin problems including inflammation and bacterial infections, where traditional herbal remedies may be used to support treatment.",
+    "herbs": [
+      {
+        "name_ar": "الياسمين",
+        "name_en": "Jasmine",
+        "scientific": "Jasminum officinale",
+        "image_file": "jasmine.png",
+        "uses_ar": "يُستخدم في طب الجلد كعامل مطهر أو مضاد للالتهابات.",
+        "uses_en": "It is used in dermatology as either an antiseptic or anti-inflammatory agent.",
+        "dose_ar": "الاستخدام التقليدي يعتمد على الزيت أو مستخلص النبات موضعيًا حسب الحاجة.",
+        "dose_en": "Traditional use involves topical application of the oil or plant extract as needed.",
+        "warnings_ar": "قد يسبب تهيج الجلد عند الاستخدام المركز. استشر مختص قبل الاستخدام.",
+        "warnings_en": "May cause skin irritation if used in concentrated form. Consult a specialist before use."
+      }
+    ]
+  },
+  {
+    "name_ar": "الاكتئاب والمزاج المنخفض",
+    "name_en": "Depression and Low Mood",
+    "description_ar": "حالة تتعلق بالحالة المزاجية والاكتئاب، ويمكن دعمها ببعض الأعشاب التقليدية التي قد تساعد في تحسين المزاج.",
+    "description_en": "A condition related to mood and depression, where traditional herbal remedies may be used to help improve mood.",
+    "herbs": [
+      {
+        "name_ar": "كانا",
+        "name_en": "Kanna",
+        "scientific": "Sceletium tortuosum",
+        "image_file": "kanna.png",
+        "uses_ar": "تُستخدم في الطب الأفريقي التقليدي لعلاج الاكتئاب، ويُعتقد أنها تعمل بطريقة مشابهة لمثبطات امتصاص السيروتونين الانتقائية (SSRI)، على الرغم من أن آلية تأثيرها غير معروفة بدقة.",
+        "uses_en": "Used in traditional African medicine for depression. Suggested to act like an SSRI or have similar effects, but the exact mechanism is unknown.",
+        "dose_ar": "الجرعات التقليدية تختلف حسب التحضير المحلي؛ غالبًا تؤخذ أوراق أو مستخلص النبات بمقادير صغيرة.",
+        "dose_en": "Traditional doses vary according to local preparation; usually small amounts of leaves or plant extract are consumed.",
+        "warnings_ar": "قد تتفاعل مع أدوية الاكتئاب أو الأدوية النفسية الأخرى. يجب استشارة طبيب قبل الاستخدام.",
+        "warnings_en": "May interact with antidepressants or other psychiatric medications. Consult a physician before use."
+      }
+    ]
+  },
+  {
+    "name_ar": "الالتهابات ومشاكل المفاصل",
+    "name_en": "Inflammation and Joint Issues",
+    "description_ar": "حالات تتعلق بالالتهابات المختلفة ومشاكل المفاصل، يمكن دعمها ببعض الأعشاب التقليدية ذات الخصائص المضادة للالتهاب والبكتيريا والروماتيزم.",
+    "description_en": "Conditions related to various inflammations and joint problems, which may be supported with traditional herbs having anti-inflammatory, antimicrobial, and anti-rheumatic properties.",
+    "herbs": [
+      {
+        "name_ar": "ستروبيلانثيس كولوسوس",
+        "name_en": "Strobilanthes callosus",
+        "scientific": "Strobilanthes callosus",
+        "image_file": "strobilanthes_callosus.png",
+        "uses_ar": "تُستخدم العشبة في الطب التقليدي لتخفيف الالتهابات، مكافحة العدوى البكتيرية، ودعم حالات الروماتيزم.",
+        "uses_en": "Used in traditional medicine to reduce inflammation, fight bacterial infections, and support rheumatic conditions.",
+        "dose_ar": "الجرعات التقليدية تعتمد على التحضير المحلي؛ عادة يتم تحضيرها كشاي أو مستخلص للنقع.",
+        "dose_en": "Traditional doses depend on local preparation; usually prepared as a tea or decoction.",
+        "warnings_ar": "يجب استشارة مختص قبل الاستخدام، خاصة لمن لديهم حساسية أو مشاكل صحية مزمنة.",
+        "warnings_en": "Consult a specialist before use, especially for individuals with allergies or chronic health conditions."
+      }
+    ]
+  },
+  {
+    "name_ar": "الأرق ومشاكل الجهاز التنفسي والمسالك البولية",
+    "name_en": "Insomnia, Respiratory and Urinary Tract Issues",
+    "description_ar": "حالات الأرق واضطرابات النوم، وبعض مشاكل الجهاز التنفسي مثل الربو، ومشاكل المسالك البولية، يمكن دعمها ببعض الأعشاب التقليدية المهدئة والمساعدة على النوم.",
+    "description_en": "Conditions related to insomnia, sleep disorders, some respiratory issues such as asthma, and urinary tract problems, which may be supported with traditional sedative and soporific herbs.",
+    "herbs": [
+      {
+        "name_ar": "كافا",
+        "name_en": "Kava",
+        "scientific": "Piper methysticum",
+        "image_file": "kava.png",
+        "uses_ar": "تُستخدم العشبة في تحضير مشروب تقليدي مهدئ، كمساعد على النوم، وللمساهمة في علاج الربو والتهابات المسالك البولية.",
+        "uses_en": "The plant is used to prepare a traditional sedative drink, as a sleep aid, and to help manage asthma and urinary tract infections.",
+        "dose_ar": "الاستخدام التقليدي: تحضير مشروب من جذر الكافا حسب التقاليد المحلية، مرة يوميًا أو حسب الحاجة.",
+        "dose_en": "Traditional use: Prepare a drink from the kava root according to local customs, once daily or as needed.",
+        "warnings_ar": "قد يسبب النعاس الشديد وتفاعلات مع الكبد والكحول؛ يجب استشارة مختص قبل الاستخدام.",
+        "warnings_en": "May cause strong drowsiness and interact with liver function and alcohol; consult a specialist before use."
+      }
+    ]
+  },
+  {
+    "name_ar": "التحفيز الخفيف واليقظة",
+    "name_en": "Mild Stimulation and Alertness",
+    "description_ar": "حالة تتعلق بزيادة الانتباه والنشاط العصبي بشكل مؤقت، يمكن دعمها تقليديًا باستخدام بعض الأعشاب المنشطة، مع الانتباه للمخاطر القانونية والصحية.",
+    "description_en": "Condition related to temporary increased alertness and nervous system stimulation, traditionally supported by some stimulant herbs, with attention to legal and health risks.",
+    "herbs": [
+      {
+        "name_ar": "القات",
+        "name_en": "Khat",
+        "scientific": "Catha edulis",
+        "image_file": "khat.png",
+        "uses_ar": "تُستخدم الأوراق لمفعول منبّه خفيف وتحفيز اليقظة، ويُمارس تقليديًا في بعض المجتمعات مثل اليمن.",
+        "uses_en": "The leaves are used as a mild stimulant to enhance alertness, traditionally practiced in some communities such as Yemen.",
+        "dose_ar": "الاستخدام التقليدي: مضغ الأوراق الطازجة باعتدال، مع مراعاة القيود القانونية المحلية.",
+        "dose_en": "Traditional use: Chew fresh leaves in moderation, respecting local legal restrictions.",
+        "warnings_ar": "قد يسبب الإدمان، زيادة معدل ضربات القلب، ارتفاع ضغط الدم، وتأثيرات قانونية في العديد من البلدان.",
+        "warnings_en": "May cause addiction, increased heart rate, high blood pressure, and legal issues in many countries."
+      }
+    ]
+  },
+  {
+    "name_ar": "السمنة، الإمساك، ارتفاع الكوليسترول",
+    "name_en": "Obesity, Constipation, High Cholesterol",
+    "description_ar": "حالات متعلقة بالسمنة أو مشاكل الجهاز الهضمي مثل الإمساك، وأيضًا ارتفاع الكوليسترول، ويمكن دعمها ببعض الأعشاب الغنية بالألياف مثل الكنجاك.",
+    "description_en": "Conditions related to obesity or digestive issues such as constipation, as well as high cholesterol, which may be supported by fiber-rich herbs like Konjac.",
+    "herbs": [
+      {
+        "name_ar": "الكنجاك",
+        "name_en": "Konjac",
+        "scientific": "Amorphophallus konjac",
+        "image_file": "konjac.png",
+        "uses_ar": "يُستخدم كمصدر غني بالألياف (غلوكومانان) للمساعدة في علاج السمنة، الإمساك، وخفض الكوليسترول.",
+        "uses_en": "Used as a rich fiber source (glucomannan) to help treat obesity, constipation, and reduce cholesterol.",
+        "dose_ar": "الجرعة التقليدية: 3–4 غرامات من مسحوق الغلوكومانان يوميًا قبل الوجبات، مع كمية كافية من الماء.",
+        "dose_en": "Traditional dose: 3–4 grams of glucomannan powder daily before meals, with sufficient water.",
+        "warnings_ar": "قد يسبب انسداد الأمعاء إذا لم يُؤخذ مع كمية كافية من الماء. يُمنع لمرضى صعوبة البلع.",
+        "warnings_en": "May cause intestinal blockage if not taken with enough water. Not recommended for people with swallowing difficulties."
+      }
+    ]
+  },
+  {
+    "name_ar": "الإدمان على الأفيونات وأعراض الانسحاب",
+    "name_en": "Opioid Addiction and Withdrawal Symptoms",
+    "description_ar": "حالة الاعتماد على الأفيونات، حيث يُستخدم الكراتوم للوقاية أو التخفيف من أعراض الانسحاب وتقليل الرغبة في التعاطي.",
+    "description_en": "A condition of opioid dependence, where Kratom is used to prevent or mitigate withdrawal symptoms and reduce cravings.",
+    "herbs": [
+      {
+        "name_ar": "الكراتوم",
+        "name_en": "Kratom",
+        "scientific": "Mitragyna speciosa",
+        "image_file": "kratom.png",
+        "uses_ar": "يُستخدم تقليديًا في ماليزيا، تايلاند، وإندونيسيا لتخفيف أعراض الانسحاب من الأفيونات، ويمكن استخدامه لأغراض طبية أخرى.",
+        "uses_en": "Traditionally used in Malaysia, Thailand, and Indonesia to alleviate opioid withdrawal symptoms, and may be used for other medicinal purposes.",
+        "dose_ar": "الجرعات تختلف حسب التقليد والمنطقة، ويُستخدم عادة تحت إشراف مختص لتجنب الاعتماد الزائد أو الأعراض الجانبية.",
+        "dose_en": "Doses vary by tradition and region; usually used under supervision to avoid excessive dependence or side effects.",
+        "warnings_ar": "قد يسبب الاعتماد النفسي والجسدي. يُمنع الاستخدام للأطفال والحوامل، وقد يتفاعل مع أدوية أخرى.",
+        "warnings_en": "May cause psychological and physical dependence. Not recommended for children or pregnant women, and may interact with other medications."
+      }
+    ]
+  },
+  {
+    "name_ar": "الحمّى والإمساك والاكتئاب",
+    "name_en": "Fever, Constipation, and Depression",
+    "description_ar": "حالة تشمل الحمى، الإمساك، وبعض مظاهر الاكتئاب، ويمكن دعمها بالعلاج بالأعشاب التقليدية مثل Laurustinus.",
+    "description_en": "A condition involving fever, constipation, and some depressive symptoms, which may be supported with traditional herbal remedies such as Laurustinus.",
+    "herbs": [
+      {
+        "name_ar": "لورستينوس",
+        "name_en": "Laurustinus",
+        "scientific": "Viburnum tinus",
+        "image_file": "laurustinus.png",
+        "uses_ar": "تحتوي الأوراق على خصائص خافضة للحرارة، والفواكه استُخدمت كملين ضد الإمساك، والصبغة استخدمت مؤخرًا لعلاج الاكتئاب. تحتوي على فيبورنين والتانينات والغلوسيدات الإيريدوية.",
+        "uses_en": "Leaves have antipyretic properties, fruits have been used as purgatives against constipation, and the tincture has recently been used for depression. Contains viburnin, tannins, and iridoid glucosides.",
+        "dose_ar": "الاستخدام التقليدي: يُحضّر منقوع الأوراق أو صبغة الفواكه وفق التقاليد المحلية، ويُستخدم بحذر لتجنب اضطرابات المعدة.",
+        "dose_en": "Traditional use: Leaf infusion or fruit tincture prepared according to local tradition, used cautiously to avoid stomach upset.",
+        "warnings_ar": "التانينات قد تسبب اضطراب المعدة. يُمنع الاستخدام المفرط أو للأطفال والحوامل دون إشراف مختص.",
+        "warnings_en": "Tannins may cause stomach upset. Excessive use or use in children and pregnant women is not recommended without professional supervision."
+      }
+    ]
+  },
+  {
+    "name_ar": "دعم الصحة العقلية ومضاد للعدوى",
+    "name_en": "Mental Health Support and Antiseptic",
+    "description_ar": "يُستخدم في الطب التقليدي كمطهر ولغرض دعم الصحة العقلية، رغم وجود أدلة علمية محدودة على فعاليته لمعظم الاستخدامات النفسية.",
+    "description_en": "Traditionally used as an antiseptic and for mental health support, although there is limited scientific evidence for most mental health uses.",
+    "herbs": [
+      {
+        "name_ar": "الخزامى",
+        "name_en": "Lavender",
+        "scientific": "Lavandula angustifolia",
+        "image_file": "lavender.png",
+        "uses_ar": "استُخدمت تقليديًا كمضاد للعدوى ولدعم الصحة النفسية، وكان لها دور في مصر القديمة لتحنيط الجثث.",
+        "uses_en": "Traditionally used as an antiseptic and for mental health support, also used in ancient Egypt for mummification.",
+        "dose_ar": "الاستخدام التقليدي: يُحضّر شاي الأعشاب أو زيت أساسي مخفف للرش أو التدليك.",
+        "dose_en": "Traditional use: Prepared as an herbal tea or diluted essential oil for topical use or massage.",
+        "warnings_ar": "الاستخدام المفرط للزيت قد يسبب تهيج الجلد. يجب تجنبه عند الأطفال والحوامل دون إشراف مختص.",
+        "warnings_en": "Excessive use of the oil may cause skin irritation. Should be avoided in children and during pregnancy without professional guidance."
+      }
+    ]
+  },
+  {
+    "name_ar": "دعم الجهاز التنفسي وتخفيف التهاب الحلق",
+    "name_en": "Respiratory Support and Sore Throat Relief",
+    "description_ar": "يُستخدم في الطب التقليدي الصيني والهندي، ويُستعمل عصير الليمون مع العسل لعلاج السعال والتهاب الحلق.",
+    "description_en": "Used in traditional Chinese and Indian medicine, commonly combined with honey to treat coughs and sore throat.",
+    "herbs": [
+      {
+        "name_ar": "الليمون",
+        "name_en": "Lemon",
+        "scientific": "Citrus limon",
+        "image_file": "lemon.png",
+        "uses_ar": "يُستخدم لعلاج السعال والتهاب الحلق، ويدعم صحة الجهاز التنفسي.",
+        "uses_en": "Used to treat coughs and sore throat, supports respiratory health.",
+        "dose_ar": "الاستخدام التقليدي: شاي الليمون مع العسل مرة أو مرتين يوميًا.",
+        "dose_en": "Traditional use: Lemon tea with honey, taken once or twice daily.",
+        "warnings_ar": "قد يسبب حساسية الجلد أو تهيج المعدة عند بعض الأشخاص.",
+        "warnings_en": "May cause skin sensitivity or stomach irritation in some individuals."
+      }
+    ]
+  },
+  {
+    "name_ar": "الدعم الهضمي وتحسين النوم",
+    "name_en": "Digestive Support and Sleep Aid",
+    "description_ar": "يُستخدم كمعزز للهضم ومساعد على النوم، ويُستعمل في الطب التقليدي لتهدئة الجسم والعقل.",
+    "description_en": "Used as a digestive aid and sleep-promoting herb, traditionally used to calm the body and mind.",
+    "herbs": [
+      {
+        "name_ar": "بلسم الليمون",
+        "name_en": "Lemon balm",
+        "scientific": "Melissa officinalis",
+        "image_file": "lemon_balm.png",
+        "uses_ar": "يُستخدم لتحسين الهضم والمساعدة على النوم والهدوء النفسي.",
+        "uses_en": "Used to support digestion, promote sleep, and provide calming effects.",
+        "dose_ar": "الاستخدام التقليدي: شاي الأوراق الجافة 1–2 ملاعق صغيرة تُنقع في كوب ماء ساخن، مرة أو مرتين يوميًا.",
+        "dose_en": "Traditional use: 1–2 teaspoons of dried leaves infused in hot water, taken once or twice daily.",
+        "warnings_ar": "عادة آمن، لكن قد يسبب النعاس الزائد عند بعض الأشخاص.",
+        "warnings_en": "Generally safe, but may cause excessive drowsiness in some individuals."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل المعدة والجهاز التنفسي",
+    "name_en": "Stomach and Respiratory Support",
+    "description_ar": "يُستخدم لعلاج قرحة المعدة، التهاب الشعب الهوائية، التهاب الحلق، وبعض الالتهابات الفيروسية مثل التهاب الكبد.",
+    "description_en": "Used for treating stomach ulcers, bronchitis, sore throat, and certain viral infections such as hepatitis.",
+    "herbs": [
+      {
+        "name_ar": "جذر العرقسوس",
+        "name_en": "Licorice root",
+        "scientific": "Glycyrrhiza glabra",
+        "image_file": "licorice_root.png",
+        "uses_ar": "يعالج مشاكل المعدة والجهاز التنفسي، ويُستخدم ضد بعض الالتهابات الفيروسية.",
+        "uses_en": "Supports stomach and respiratory health, and is used against certain viral infections.",
+        "dose_ar": "الاستخدام التقليدي: شاي 1–2 غرام من جذر العرقسوس المجفف في كوب ماء ساخن، مرة أو مرتين يوميًا.",
+        "dose_en": "Traditional use: 1–2 grams of dried licorice root infused in hot water, taken once or twice daily.",
+        "warnings_ar": "يجب الحذر من الاستخدام الطويل أو بجرعات عالية لأنه قد يرفع ضغط الدم ويؤثر على مستويات البوتاسيوم.",
+        "warnings_en": "Long-term or high-dose use may raise blood pressure and affect potassium levels; caution is advised."
+      }
+    ]
+  },
+  {
+    "name_ar": "الدعم العام والصحة الكبدية والمناعة",
+    "name_en": "General Support, Liver Health, and Immunity",
+    "description_ar": "يُستخدم في الدراسات المخبرية والحيوانية لدراسة تأثيراته المضادة للأكسدة، والحماية الكبدية، وتنظيم المناعة، ومضادات العدوى، وتقليل الدهون في الدم، وتأثيراته النفسية، رغم نقص التجارب السريرية.",
+    "description_en": "Studied in vitro and in animal models for its antioxidant, hepatoprotective, immunomodulatory, anti-infective, lipid-lowering, and psychopharmacologic effects, although clinical trials are lacking.",
+    "herbs": [
+      {
+        "name_ar": "زهرة اللوتس",
+        "name_en": "Lotus",
+        "scientific": "Nelumbo nucifera",
+        "image_file": "lotus.png",
+        "uses_ar": "يُستخدم لدعم الصحة العامة، الكبد، المناعة، وله تأثيرات مضادة للأكسدة ومضادة للعدوى في الدراسات المخبرية.",
+        "uses_en": "Used to support general health, liver, and immunity, with antioxidant and anti-infective effects observed in lab studies.",
+        "dose_ar": "الاستخدام التقليدي: يمكن شرب شاي البذور أو الأوراق المجففة مرة أو مرتين يوميًا، حسب التقاليد المحلية.",
+        "dose_en": "Traditional use: Dried seeds or leaves infusion consumed once or twice daily according to local practices.",
+        "warnings_ar": "لا توجد تحذيرات محددة معروفة، لكن يفضل استشارة مختص قبل الاستخدام المنتظم، خصوصاً للحوامل أو مرضى الكبد.",
+        "warnings_en": "No specific known warnings, but consult a specialist before regular use, especially for pregnant women or individuals with liver issues."
+      }
+    ]
+  },
+  {
+    "name_ar": "الدعم المضاد للأكسدة والالتهابات والأورام",
+    "name_en": "Antioxidant, Anti-inflammatory, and Antitumor Support",
+    "description_ar": "تحتوي لحاء الماغنوليا على مركبات بوليفينولية مثل الماغنولول والهونوكيول، وقد أظهرت الدراسات قبل السريرية خصائص مضادة للأكسدة والالتهابات والأورام، بالإضافة إلى خصائص مضادة للميكروبات.",
+    "description_en": "Magnolia bark contains polyphenolic compounds such as magnolol and honokiol. Preclinical studies have evaluated their antioxidant, anti-inflammatory, antitumor, and antimicrobial properties.",
+    "herbs": [
+      {
+        "name_ar": "لحاء الماغنوليا",
+        "name_en": "Magnolia-bark",
+        "scientific": "Magnolia officinalis",
+        "image_file": "magnolia_bark.png",
+        "uses_ar": "يُستخدم لدعم الجسم بمضادات الأكسدة، تقليل الالتهابات، دعم مقاومة الأورام، والخصائص المضادة للميكروبات في الدراسات المخبرية.",
+        "uses_en": "Used for antioxidant support, reducing inflammation, antitumor support, and antimicrobial properties observed in preclinical studies.",
+        "dose_ar": "الاستخدام التقليدي: عادة يُحضّر منقوع أو مستخلص من لحاء الماغنوليا وفق التقاليد، ويُستهلك بجرعات منخفضة لمرة أو مرتين يوميًا.",
+        "dose_en": "Traditional use: Infusion or extract of Magnolia bark consumed in low doses once or twice daily according to traditional practices.",
+        "warnings_ar": "لا يُنصح بالاستهلاك بكميات كبيرة. استشر مختصًا قبل الاستخدام، خصوصاً للأشخاص المصابين بأمراض مزمنة أو الحوامل.",
+        "warnings_en": "Not recommended in high doses. Consult a specialist before use, especially for individuals with chronic conditions or pregnant women."
+      }
+    ]
+  },
+  {
+    "name_ar": "تهدئة الجهاز الهضمي والدعم الخارجي للبشرة",
+    "name_en": "Digestive Soothing and External Skin Support",
+    "description_ar": "تُستخدم بذور الملوخية داخليًا كمنقوع أو شاي عشبي لتهدئة الجهاز الهضمي ولخصائص مدرّة للبول، بينما تُستخدم الأوراق موضعيًا على شكل كمادات لترطيب الجلد وتليينه.",
+    "description_en": "Mallow seeds are used internally as a decoction or herbal tea for soothing the digestive system and as a diuretic, while the leaves are applied externally as poultices to soften and moisturize the skin.",
+    "herbs": [
+      {
+        "name_ar": "الملوخية",
+        "name_en": "Mallow",
+        "scientific": "Malva sylvestris",
+        "image_file": "mallow.png",
+        "uses_ar": "البذور تُستخدم داخليًا لتهدئة الجهاز الهضمي وزيادة إدرار البول، والأوراق تُستخدم موضعيًا لتليين وترطيب الجلد.",
+        "uses_en": "Seeds are used internally for digestive soothing and diuretic effects, while leaves are applied externally to soften and moisturize the skin.",
+        "dose_ar": "الجرعة التقليدية: 2–5 غرام من البذور المنقوعة في ماء ساخن أو شاي عشبي، مرة أو مرتين يوميًا؛ الأوراق تستخدم حسب الحاجة للكمادات الخارجية.",
+        "dose_en": "Traditional dose: 2–5 grams of seeds infused in hot water or herbal tea once or twice daily; leaves applied as poultices externally as needed.",
+        "warnings_ar": "قد تسبب تهيجًا خفيفًا في الجهاز الهضمي عند الإفراط في الاستخدام. استشر مختصًا قبل الاستخدام في حالات الحمل أو الأطفال.",
+        "warnings_en": "May cause mild digestive irritation if overused. Consult a specialist before use during pregnancy or for children."
+      }
+    ]
+  },
+  {
+    "name_ar": "علاج الجروح وتهدئة البشرة",
+    "name_en": "Wound Healing and Skin Soothing",
+    "description_ar": "تُستخدم أزهار القطيفة (الماريغولد) في الطب التقليدي لعلاج الجروح وترطيب وتهدئة البشرة، مع تاريخ طويل من الاستخدام العشبي.",
+    "description_en": "Marigold flowers (Calendula) are traditionally used for wound healing and to soothe and moisturize the skin, with a long history of herbal use.",
+    "herbs": [
+      {
+        "name_ar": "الماريغولد / القطيفة",
+        "name_en": "Marigold / Calendula",
+        "scientific": "Calendula officinalis",
+        "image_file": "marigold.png",
+        "uses_ar": "تُستخدم الأزهار في تحضير مراهم وكريمات لعلاج الجروح وتهدئة الجلد المتهيّج.",
+        "uses_en": "Flowers are used to prepare ointments and creams for wound healing and soothing irritated skin.",
+        "dose_ar": "الاستخدام التقليدي: كمادات أو مراهم موضعية على الجروح أو الجلد المتهيّج حسب الحاجة.",
+        "dose_en": "Traditional use: Poultices or topical ointments applied to wounds or irritated skin as needed.",
+        "warnings_ar": "قد يسبب حساسية جلدية بسيطة عند بعض الأشخاص. استشر مختصًا قبل الاستخدام للأطفال أو الحوامل.",
+        "warnings_en": "May cause mild skin allergy in some individuals. Consult a specialist before use in children or during pregnancy."
+      }
+    ]
+  },
+  {
+    "name_ar": "علاج الجهاز التنفسي وتهدئة الالتهابات",
+    "name_en": "Respiratory Relief and Inflammation Soothing",
+    "description_ar": "تُستخدم جذور وأوراق المارش-مالو في الطب التقليدي لأكثر من 2000 عام، لدعم الجهاز التنفسي وتهدئة الالتهابات الداخلية، كما تُستخدم أحيانًا كغذاء.",
+    "description_en": "The roots and leaves of Marsh-mallow (Althaea officinalis) have been used for over 2,000 years in traditional medicine to support respiratory health and soothe internal inflammations, and are also used as food.",
+    "herbs": [
+      {
+        "name_ar": "مارش-مالو",
+        "name_en": "Marsh-mallow",
+        "scientific": "Althaea officinalis",
+        "image_file": "marsh_mallow.png",
+        "uses_ar": "تُستخدم جذور وأوراق النبات لصنع مشروبات عشبية أو مستحضرات لدعم صحة الجهاز التنفسي وتهدئة الالتهابات.",
+        "uses_en": "The roots and leaves are used to make herbal teas or preparations to support respiratory health and soothe inflammations.",
+        "dose_ar": "الاستخدام التقليدي: شاي مستخلص من الجذور أو الأوراق، يُشرب مرتين يوميًا حسب الحاجة.",
+        "dose_en": "Traditional use: Tea made from roots or leaves, consumed twice daily as needed.",
+        "warnings_ar": "قد يسبب تهيجًا بسيطًا في المعدة عند بعض الأشخاص. استشر مختصًا قبل الاستخدام للأطفال أو الحوامل.",
+        "warnings_en": "May cause mild stomach irritation in some individuals. Consult a specialist before use in children or during pregnancy."
+      }
+    ]
+  },
+  {
+    "name_ar": "دعم الكبد وحماية الجهاز الهضمي",
+    "name_en": "Liver Support and Digestive Protection",
+    "description_ar": "تُستخدم عشبة شوك الحليب منذ آلاف السنين لدعم صحة الكبد وعلاج مشكلات الجهاز الهضمي، وتعتبر من الأعشاب التقليدية المهمة في الطب الشعبي.",
+    "description_en": "Milk thistle has been used for thousands of years to support liver health and treat digestive problems, and is considered an important traditional herbal remedy.",
+    "herbs": [
+      {
+        "name_ar": "شوك الحليب",
+        "name_en": "Milk Thistle",
+        "scientific": "Silybum marianum",
+        "image_file": "milk_thistle.png",
+        "uses_ar": "تُستخدم بذور وشاي مستخلص النبات لدعم وظائف الكبد وحماية خلاياه من التلف.",
+        "uses_en": "Seeds and extracts of the plant are used to support liver function and protect liver cells from damage.",
+        "dose_ar": "الاستخدام التقليدي: 200–400 ملغ من مستخلص البذور مرتين يوميًا، أو شاي الأوراق حسب التوجيهات.",
+        "dose_en": "Traditional use: 200–400 mg of seed extract twice daily, or leaf tea as directed.",
+        "warnings_ar": "قد يسبب اضطرابات هضمية بسيطة. يجب استشارة الطبيب قبل الاستخدام مع أدوية الكبد أو أثناء الحمل.",
+        "warnings_en": "May cause mild digestive upset. Consult a doctor before use with liver medications or during pregnancy."
+      }
+    ]
+  },
+  {
+    "name_ar": "الدعم العام للصحة وخفض الحمى",
+    "name_en": "General Health Support and Fever Relief",
+    "description_ar": "تُستخدم جذور Minnieroot التقليدية في الطب الشعبي والآيروفيدي كمدر للبول وخافض للسكر والحمى ومسكن للآلام، وللدعم العام للجهاز الهضمي وضغط الدم.",
+    "description_en": "Minnieroot roots are traditionally used in folk and Ayurvedic medicine as a diuretic, anti-diabetic, antipyretic, analgesic, gastroprotective, and antihypertensive remedy, supporting overall health.",
+    "herbs": [
+      {
+        "name_ar": "جذر Minnieroot",
+        "name_en": "Minnieroot / Fever Root / Snapdragon Root",
+        "scientific": "Ruellia tuberosa",
+        "image_file": "minnieroot.png",
+        "uses_ar": "تُستخدم الجذور لعلاج الحمى، دعم وظائف الكلى، تنظيم ضغط الدم، وحماية المعدة، إضافةً إلى دعم الصحة العامة.",
+        "uses_en": "Roots are used to treat fever, support kidney function, regulate blood pressure, protect the stomach, and support general health.",
+        "dose_ar": "الاستخدام التقليدي: يُغلى 5–10 غرام من الجذور المجففة في كوب ماء ويُشرب مرة أو مرتين يوميًا.",
+        "dose_en": "Traditional use: 5–10 grams of dried roots boiled in a cup of water, taken once or twice daily.",
+        "warnings_ar": "قد يسبب بعض اضطرابات المعدة إذا تم استخدامه بكميات كبيرة. استشارة الطبيب ضرورية للحوامل أو مرضى السكر.",
+        "warnings_en": "May cause mild stomach upset if taken in large amounts. Consult a doctor for use during pregnancy or in diabetic patients."
+      }
+    ]
+  },
+  {
+    "name_ar": "ضعف الأداء الجنسي",
+    "name_en": "Sexual Dysfunction",
+    "description_ar": "عشب يستخدم تقليديًا لعلاج مشكلات ضعف الأداء الجنسي وتحسين القدرة الجنسية، رغم أن الأدلة العلمية محدودة.",
+    "description_en": "A lichen traditionally used to address sexual dysfunction and improve sexual performance, although scientific evidence is limited.",
+    "herbs": [
+      {
+        "name_ar": "زانثوبارميليا سكابروزا",
+        "name_en": "Xanthoparmelia scabrosa",
+        "scientific": "Xanthoparmelia scabrosa",
+        "image_file": "xanthoparmelia_scabrosa.png",
+        "uses_ar": "تُستخدم لعلاج ضعف الانتصاب وتحسين الأداء الجنسي وفقًا للاستخدامات التقليدية.",
+        "uses_en": "Traditionally used to treat erectile dysfunction and enhance sexual performance.",
+        "dose_ar": "الاستخدام التقليدي: يفضل استشارة مختص قبل الاستخدام، حيث تختلف الجرعات بحسب التحضير.",
+        "dose_en": "Traditional use: consult a specialist before use, as doses vary depending on preparation.",
+        "warnings_ar": "الاستخدام الذاتي قد يكون خطيرًا، وقد يتفاعل مع أدوية القلب أو الضغط. لا يُنصح به للحوامل أو المرضعات.",
+        "warnings_en": "Self-administration may be unsafe; may interact with heart or blood pressure medications. Not recommended for pregnant or breastfeeding women."
+      }
+    ]
+  },
+  {
+    "name_ar": "الوقاية والعلاج التقليدي المتعدد",
+    "name_en": "Traditional Multi-Purpose Remedy",
+    "description_ar": "عشب يُستخدم تقليديًا في الهند لعلاج الديدان، الملاريا، الروماتيزم، التهابات الجلد والعديد من الحالات الأخرى، ويُعرف باسم 'صيدلية القرية'.",
+    "description_en": "A plant traditionally used in India to treat worms, malaria, rheumatism, skin infections, and many other conditions; often referred to as 'the village dispensary'.",
+    "herbs": [
+      {
+        "name_ar": "نيم",
+        "name_en": "Neem",
+        "scientific": "Azadirachta indica",
+        "image_file": "neem.png",
+        "uses_ar": "يُستخدم لعلاج الديدان، الملاريا، الروماتيزم، التهابات الجلد، ودعم الصحة العامة وفقًا للطب الشعبي الهندي.",
+        "uses_en": "Used traditionally for worms, malaria, rheumatism, skin infections, and general health support in Indian folk medicine.",
+        "dose_ar": "الاستخدام التقليدي: تحضير شاي من أوراق النيم أو مسحوقها، حسب الإرشادات التقليدية. استشارة مختص قبل الاستخدام.",
+        "dose_en": "Traditional use: prepare tea from neem leaves or powder as per traditional guidelines. Consult a specialist before use.",
+        "warnings_ar": "قد يسبب اضطرابات هضمية عند بعض الأشخاص، ويجب تجنبه أثناء الحمل والرضاعة، وقد يتفاعل مع أدوية معينة.",
+        "warnings_en": "May cause digestive upset in some individuals. Avoid during pregnancy and breastfeeding; may interact with certain medications."
+      }
+    ]
+  },
+  {
+    "name_ar": "دعم الصحة القلبية وضغط الدم",
+    "name_en": "Cardiovascular Support and Blood Pressure Aid",
+    "description_ar": "يُستخدم لعلاج عدة حالات صحية باستخدام الزيت المستخرج من البذور والمركبات الطيارة، وله تأثير قصير المدى على خفض ضغط الدم وفق بعض الدراسات.",
+    "description_en": "Used for various health purposes primarily via seed oil extract, volatile oil, and thymoquinone; shown in some clinical studies to have short-term benefits on lowering blood pressure.",
+    "herbs": [
+      {
+        "name_ar": "حبة البركة",
+        "name_en": "Nigella / Black Cumin",
+        "scientific": "Nigella sativa",
+        "image_file": "nigella.png",
+        "uses_ar": "يُستخدم الزيت المستخرج من البذور والمركبات الطيارة لتقوية الصحة العامة، دعم القلب، وخفض ضغط الدم بشكل مؤقت.",
+        "uses_en": "Seed oil and volatile compounds are used to support general health, cardiovascular function, and short-term blood pressure reduction.",
+        "dose_ar": "الاستخدام التقليدي: تناول 1–3 غرام من بذور حبة البركة يوميًا، أو استخدام زيت البذور حسب التعليمات التقليدية.",
+        "dose_en": "Traditional use: consume 1–3 grams of seeds daily, or use seed oil according to traditional guidelines.",
+        "warnings_ar": "قد يسبب اضطرابات معدية عند بعض الأشخاص. يُنصح بالحذر عند استخدامه مع أدوية خافضة للضغط أو مضادات التخثر.",
+        "warnings_en": "May cause digestive upset in some individuals. Use caution with blood pressure or anticoagulant medications."
+      }
+    ]
+  },
+  {
+    "name_ar": "آلام المفاصل ومشاكل الجلد",
+    "name_en": "Joint Pain and Skin Support",
+    "description_ar": "تُستخدم عشبة النوني تقليديًا لتخفيف آلام المفاصل ودعم صحة الجلد.",
+    "description_en": "Traditionally used to relieve joint pain and support skin health.",
+    "herbs": [
+      {
+        "name_ar": "نوني",
+        "name_en": "Noni",
+        "scientific": "Morinda citrifolia",
+        "image_file": "noni.png",
+        "uses_ar": "يُستخدم لتخفيف آلام المفاصل ودعم علاج بعض مشكلات الجلد.",
+        "uses_en": "Used to relieve joint pain and assist in the management of certain skin conditions.",
+        "dose_ar": "الاستخدام التقليدي: شرب عصير النوني أو تناول مستخلصاته حسب التوصيات التقليدية، عادة مرة أو مرتين يوميًا.",
+        "dose_en": "Traditional use: consume Noni juice or extracts according to traditional guidelines, typically once or twice daily.",
+        "warnings_ar": "قد يسبب اضطرابات معدية عند بعض الأشخاص. يُنصح بعدم الإفراط في الاستخدام.",
+        "warnings_en": "May cause digestive upset in some individuals. Avoid excessive use."
+      }
+    ]
+  },
+  {
+    "name_ar": "تسكين الألم",
+    "name_en": "Pain Relief",
+    "description_ar": "تُستخدم خشخاش الأفيون كمصدر للمورفين لتسكين الألم، خاصة في حالات المرضى المزمنين أو النهائيين.",
+    "description_en": "Opium poppy is used as a source of morphine for pain relief, particularly in terminally ill patients.",
+    "herbs": [
+      {
+        "name_ar": "خشخاش الأفيون",
+        "name_en": "Opium poppy",
+        "scientific": "Papaver somniferum",
+        "image_file": "opium_poppy.png",
+        "uses_ar": "المورفين المستخلص من النبات يُستخدم للتحكم في الألم الشديد أو المزمن.",
+        "uses_en": "Morphine extracted from the plant is used to manage severe or chronic pain.",
+        "dose_ar": "الاستخدام الطبي: يتم تحديد الجرعة حسب الحالة الطبية وتحت إشراف طبي متخصص.",
+        "dose_en": "Medical use: dosage is determined by medical condition and under specialist supervision.",
+        "warnings_ar": "يُعد المخدر مشتقًا من النبات، وقد يسبب الإدمان. الاستخدام دون إشراف طبي خطير جدًا.",
+        "warnings_en": "Opioid derivative; may cause addiction. Use without medical supervision is extremely dangerous."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل الجهاز الهضمي والجهاز التنفسي",
+    "name_en": "Digestive and Respiratory Support",
+    "description_ar": "يُستخدم الأوريجانو تقليديًا لعلاج مشاكل المعدة والجهاز التنفسي، وكان يُستعمل أيضًا كمطهر في الطب الشعبي، رغم نقص الأدلة العلمية الحديثة.",
+    "description_en": "Oregano has been traditionally used for stomach and respiratory issues, and as an antiseptic in folk medicine, though modern scientific evidence is limited.",
+    "herbs": [
+      {
+        "name_ar": "الأوريجانو",
+        "name_en": "Oregano",
+        "scientific": "Origanum vulgare",
+        "image_file": "oregano.png",
+        "uses_ar": "يُستخدم تقليديًا كمطهر ولعلاج مشاكل المعدة والتنفس. في بعض المناطق، استُعمل كوسيلة لإنهاء الحمل، لكن لا توجد أدلة علمية حديثة على ذلك.",
+        "uses_en": "Traditionally used as an antiseptic and for stomach and respiratory issues. In some areas, it was used as an abortifacient, though no modern evidence supports this use.",
+        "dose_ar": "الاستخدام التقليدي: تُضاف الأوراق إلى الطعام أو تُنقع لتحضير شاي عشبي.",
+        "dose_en": "Traditional use: leaves added to food or infused as an herbal tea.",
+        "warnings_ar": "استخدامها كوسيلة لإنهاء الحمل خطير وغير مدعوم علميًا. يجب استشارة الطبيب قبل الاستخدام في حالات الحمل أو المرض.",
+        "warnings_en": "Using as an abortifacient is dangerous and not scientifically supported. Consult a doctor before use during pregnancy or illness."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل المعدة والتئام الجروح",
+    "name_en": "Stomach Troubles and Wound Healing",
+    "description_ar": "يُستخدم البابايا تقليديًا لعلاج مشاكل المعدة والمساعدة في التئام الجروح.",
+    "description_en": "Papaya has been traditionally used for treating stomach issues and aiding wound healing.",
+    "herbs": [
+      {
+        "name_ar": "البابايا",
+        "name_en": "Papaya",
+        "scientific": "Carica papaya",
+        "image_file": "papaya.png",
+        "uses_ar": "تُستخدم الأوراق والفاكهة في الطب الشعبي لعلاج مشاكل المعدة والمساعدة في التئام الجروح.",
+        "uses_en": "Leaves and fruit are used in folk medicine for stomach troubles and wound healing.",
+        "dose_ar": "الاستخدام التقليدي: تناول الفاكهة الطازجة أو شاي الأوراق حسب الحاجة.",
+        "dose_en": "Traditional use: eat fresh fruit or drink leaf tea as needed.",
+        "warnings_ar": "الاستخدام المفرط قد يسبب اضطرابات هضمية. يجب استشارة الطبيب في حالات الحمل أو الحساسية.",
+        "warnings_en": "Excessive use may cause digestive upset. Consult a doctor during pregnancy or in case of allergies."
+      }
+    ]
+  },
+  {
+    "name_ar": "الدعم النفسي والنوم",
+    "name_en": "Sleep Aid and Mood Support",
+    "description_ar": "تُستخدم زهرة العاطفة تقليديًا لمساعدة النوم وتخفيف الاكتئاب، مع خصائص يعتقد أنها مضادة للاكتئاب.",
+    "description_en": "Passion Flower has been traditionally used to aid sleep and alleviate depression, with purported antidepressant properties.",
+    "herbs": [
+      {
+        "name_ar": "زهرة العاطفة",
+        "name_en": "Passion Flower",
+        "scientific": "Passiflora",
+        "image_file": "passion_flower.png",
+        "uses_ar": "تُستخدم في الطب التقليدي لمساعدة النوم وتحسين المزاج، وتخفيف أعراض الاكتئاب.",
+        "uses_en": "Used in traditional medicine to aid sleep, support mood, and relieve symptoms of depression.",
+        "dose_ar": "الاستخدام التقليدي: شاي من الأوراق أو المستخلص حسب الحاجة قبل النوم.",
+        "dose_en": "Traditional use: tea from leaves or extract as needed before bedtime.",
+        "warnings_ar": "قد يسبب النعاس؛ يجب تجنب القيادة أو تشغيل الآلات الثقيلة بعد الاستخدام. استشر الطبيب عند الحمل أو الرضاعة.",
+        "warnings_en": "May cause drowsiness; avoid driving or operating heavy machinery after use. Consult a doctor during pregnancy or breastfeeding."
+      }
+    ]
+  },
+  {
+    "name_ar": "علاج الهضم والغثيان",
+    "name_en": "Digestive Aid and Nausea Relief",
+    "description_ar": "يُستخدم زيت النعناع لعلاج الغثيان، عسر الهضم، وأعراض نزلات البرد، ويُستخرج من هجين بين النعناع المائي والنعناع العطري.",
+    "description_en": "Peppermint oil, derived from a cross between water mint and spearmint, has a history of use for nausea, indigestion, and common cold symptoms.",
+    "herbs": [
+      {
+        "name_ar": "النعناع",
+        "name_en": "Peppermint",
+        "scientific": "Mentha x piperita",
+        "image_file": "peppermint.png",
+        "uses_ar": "يُستخدم الزيت لعلاج الغثيان، عسر الهضم، وآلام المعدة، كما يُستخدم لتخفيف أعراض نزلات البرد.",
+        "uses_en": "The oil is used for nausea, indigestion, stomach discomfort, and relief of common cold symptoms.",
+        "dose_ar": "الاستخدام التقليدي: 1–2 قطرات من الزيت مخفف في ماء أو زيت ناقل، أو شاي الأوراق عدة مرات يوميًا.",
+        "dose_en": "Traditional use: 1–2 drops of oil diluted in water or carrier oil, or herbal tea from leaves several times daily.",
+        "warnings_ar": "قد يسبب حرقة المعدة أو حساسية الجلد عند الاستخدام الموضعي المركز. استشر الطبيب عند الحمل أو الرضاعة.",
+        "warnings_en": "May cause heartburn or skin irritation if applied undiluted. Consult a doctor during pregnancy or breastfeeding."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل الجهاز التنفسي والعناية الجلدية",
+    "name_en": "Respiratory and Skin Support",
+    "description_ar": "تُستخدم أوراق عشبة بلانتاجو في الشاي والعلاجات العشبية الأخرى لعلاج السعال ومشاكل الجهاز التنفسي، وأيضًا لعلاج التهابات الجلد ولدغات الحشرات.",
+    "description_en": "Plantago lanceolata leaves are frequently used in teas and herbal remedies for coughs, respiratory disorders, skin conditions, insect bites, and infections.",
+    "herbs": [
+      {
+        "name_ar": "بلانتاجو",
+        "name_en": "Plantain",
+        "scientific": "Plantago lanceolata",
+        "image_file": "plantain.png",
+        "uses_ar": "يُستخدم شاي الأوراق لعلاج السعال، ويمكن استخدام الأوراق طازجة أو كمستخلص لعلاج مشاكل الجهاز التنفسي، الجلد ولدغات الحشرات.",
+        "uses_en": "Leaf tea is used as an effective cough remedy, and fresh or processed leaves treat respiratory issues, skin problems, and insect bites.",
+        "dose_ar": "الاستخدام التقليدي: كوب من شاي الأوراق 1–3 مرات يوميًا، أو تطبيق الأوراق الطازجة على الجلد عند الحاجة.",
+        "dose_en": "Traditional use: 1 cup of leaf tea 1–3 times daily, or apply fresh leaves topically as needed.",
+        "warnings_ar": "عادة آمنة، لكن قد تسبب تحسس جلدي نادرًا عند الاستخدام الموضعي.",
+        "warnings_en": "Generally safe, but topical use may rarely cause skin irritation."
+      }
+    ]
+  },
+  {
+    "name_ar": "دعم الصحة العصبية والمناعة والالتهابات",
+    "name_en": "Neuroprotective, Immune, and Anti-Inflammatory Support",
+    "description_ar": "تُستخلص جذور عشبة البلون فلوور أو البلاتيكدون وتحتوي على مركبات ساپونين قد تُظهر خصائص حماية للأعصاب، مضادة للميكروبات، مضادة للالتهابات، مضادة للسرطان والحساسية، وتحسين مقاومة الإنسولين وخفض الكوليسترول.",
+    "description_en": "Extracts and purified platycoside compounds (saponins) from Platycodon grandiflorus roots may exhibit neuroprotective, antimicrobial, anti-inflammatory, anti-cancer, anti-allergy, improved insulin resistance, and cholesterol-lowering effects.",
+    "herbs": [
+      {
+        "name_ar": "بلاتيكدون / زهرة البالون",
+        "name_en": "Platycodon / Balloon Flower",
+        "scientific": "Platycodon grandiflorus",
+        "image_file": "platycodon.png",
+        "uses_ar": "تُستخدم جذور النبات ومستخلصاتها لدعم صحة الجهاز العصبي والمناعة، وللخصائص المضادة للالتهابات والميكروبات، وأيضًا لتحسين مقاومة الإنسولين وخفض الكوليسترول.",
+        "uses_en": "Root extracts are used to support neurological health, immunity, antimicrobial and anti-inflammatory effects, as well as improving insulin resistance and lowering cholesterol.",
+        "dose_ar": "الاستخدام التقليدي: 2–4 غرام من جذور مسحوقة أو مستخلص جاف يوميًا في الشاي أو كبسولات حسب التوجيهات.",
+        "dose_en": "Traditional use: 2–4 grams of powdered root or dry extract daily in tea or capsules as directed.",
+        "warnings_ar": "قد تسبب اضطرابات هضمية عند الجرعات العالية، والحمل والرضاعة يجب استشارة الطبيب قبل الاستخدام.",
+        "warnings_en": "May cause digestive upset at high doses; consult a doctor during pregnancy or breastfeeding."
+      }
+    ]
+  },
+  {
+    "name_ar": "تعزيز المناعة وعلاج نزلات البرد والإنفلونزا",
+    "name_en": "Immune Support and Cold/Flu Relief",
+    "description_ar": "استخدمت عشبة الإشيناسيا وأنواعها الأخرى لأكثر من 400 عام من قبل الأمريكيين الأصليين لعلاج العدوى والجروح، وتعتبر علاجًا عامًا للعديد من الأمراض. تُستخدم حاليًا لتخفيف أعراض البرد والإنفلونزا.",
+    "description_en": "This plant and other Echinacea species have been used for at least 400 years by Native Americans to treat infections and wounds, and as a general 'cure-all'. It is currently used for symptoms associated with cold and flu.",
+    "herbs": [
+      {
+        "name_ar": "إشيناسيا / زهرة المخروط البنفسجية",
+        "name_en": "Echinacea / Purple Coneflower",
+        "scientific": "Echinacea purpurea",
+        "image_file": "echinacea_purpurea.png",
+        "uses_ar": "تُستخدم لدعم الجهاز المناعي، وتقليل شدة وأعراض نزلات البرد والإنفلونزا، ولتسريع التئام الجروح والعدوى البسيطة.",
+        "uses_en": "Used to support the immune system, reduce the severity and symptoms of colds and flu, and promote healing of minor infections and wounds.",
+        "dose_ar": "الاستخدام التقليدي: 300–500 ملغ من مستخلص جذور أو أوراق الإشيناسيا يوميًا، أو شاي من 1–2 غرام من النبات المجفف.",
+        "dose_en": "Traditional use: 300–500 mg of root or leaf extract daily, or tea from 1–2 grams of dried plant.",
+        "warnings_ar": "قد تسبب حساسية لدى بعض الأشخاص، وتجنب استخدامها في حال وجود أمراض مناعية أو استخدام أدوية مثبطة للمناعة.",
+        "warnings_en": "May cause allergic reactions in some individuals; avoid if you have autoimmune disorders or are taking immunosuppressive drugs."
+      }
+    ]
+  },
+  {
+    "name_ar": "لا يوجد فوائد مثبتة صحية",
+    "name_en": "No Proven Health Benefits",
+    "description_ar": "تُستخدم نباتات البرسيم الأحمر أحيانًا في وصفات شاي Essiac، ولكن الأبحاث لم تثبت أي فوائد صحية للبشر.",
+    "description_en": "Red clover is sometimes included in Essiac tea recipes, but research has found no benefit for any human health conditions.",
+    "herbs": [
+      {
+        "name_ar": "البرسيم الأحمر",
+        "name_en": "Red Clover",
+        "scientific": "Trifolium pratense",
+        "image_file": "red_clover.png",
+        "uses_ar": "يُستخدم تقليديًا كمكوّن في شاي Essiac، لكن لا توجد فوائد مثبتة.",
+        "uses_en": "Traditionally used as an ingredient in Essiac tea, but no proven benefits.",
+        "dose_ar": "الاستخدام تقليدي فقط كمكون في شاي الأعشاب، لا توجد جرعة علاجية مثبتة.",
+        "dose_en": "Traditional use only as a component of herbal tea; no established therapeutic dose.",
+        "warnings_ar": "لا توجد تحذيرات محددة، لكن يُنصح بعدم الاعتماد عليه لعلاج أي حالة صحية.",
+        "warnings_en": "No specific warnings, but should not be relied on for treating any health condition."
+      }
+    ]
+  },
+  {
+    "name_ar": "آلام الأسنان ونزيف الأنف والجرح",
+    "name_en": "Toothache, Nosebleeds, and Wound Healing",
+    "description_ar": "في الطب التقليدي بالأعشاب، استُخدم نبات الجيرانيوم روبرت لعلاج آلام الأسنان، نزيف الأنف، ولتسريع شفاء الجروح.",
+    "description_en": "In traditional herbalism, Geranium robertianum was used to relieve toothache, nosebleeds, and as a vulnerary for wound healing.",
+    "herbs": [
+      {
+        "name_ar": "جيرانيوم روبرت",
+        "name_en": "Robert Geranium",
+        "scientific": "Geranium robertianum",
+        "image_file": "robert_geranium.png",
+        "uses_ar": "استُخدم تقليديًا لعلاج آلام الأسنان، نزيف الأنف، وتسريع شفاء الجروح.",
+        "uses_en": "Traditionally used for toothache, nosebleeds, and wound healing.",
+        "dose_ar": "الاستخدام التقليدي: يوضع كمستحضر موضعي أو يغلي جزء من النبات لصنع شاي يُستخدم خارجيًا.",
+        "dose_en": "Traditional use: applied topically or made into an infusion for external use.",
+        "warnings_ar": "لا توجد تحذيرات محددة، لكن يُنصح بعدم استخدامه بكميات كبيرة دون استشارة مختص.",
+        "warnings_en": "No specific warnings, but avoid large quantities without professional advice."
+      }
+    ]
+  },
+  {
+    "name_ar": "الاستخدامات الطبية التقليدية",
+    "name_en": "Traditional Medicinal Uses",
+    "description_ar": "استُخدم نبات إكليل الجبل (الروزماري) في الطب الشعبي منذ العصور القديمة لمجموعة متنوعة من الأغراض العلاجية.",
+    "description_en": "Rosmarinus officinalis (Rosemary) has been used medicinally since ancient times for various purposes.",
+    "herbs": [
+      {
+        "name_ar": "إكليل الجبل",
+        "name_en": "Rosemary",
+        "scientific": "Rosmarinus officinalis",
+        "image_file": "rosemary.png",
+        "uses_ar": "استُخدم تقليديًا لتحسين الهضم، دعم الدورة الدموية، وتنشيط الذهن.",
+        "uses_en": "Traditionally used to improve digestion, support circulation, and enhance mental alertness.",
+        "dose_ar": "يمكن غلي الأوراق لصنع شاي عشبي، أو استخدام الزيت العطري مخففًا موضعيًا.",
+        "dose_en": "Leaves can be brewed as an herbal tea, or essential oil used topically in diluted form.",
+        "warnings_ar": "يجب تجنب الاستخدام المفرط للزيت العطري، وقد لا يُنصح به للحوامل أو مرضى الصرع.",
+        "warnings_en": "Excessive use of essential oil should be avoided; not recommended for pregnant women or epilepsy patients."
+      }
+    ]
+  },
+  {
+    "name_ar": "تعزيز وظائف المخ",
+    "name_en": "Cognitive Function Support",
+    "description_ar": "أظهرت بعض الدراسات أن نبات الميرمية (Sage) قد يحسن الوظائف الإدراكية لدى مرضى الزهايمر الخفيف إلى المتوسط.",
+    "description_en": "Salvia officinalis (Sage) has been shown to improve cognitive function in patients with mild to moderate Alzheimer's disease.",
+    "herbs": [
+      {
+        "name_ar": "الميرمية",
+        "name_en": "Sage",
+        "scientific": "Salvia officinalis",
+        "image_file": "sage.png",
+        "uses_ar": "يُستخدم لتحسين الذاكرة والانتباه، ودعم الوظائف الإدراكية لدى مرضى الزهايمر.",
+        "uses_en": "Used to enhance memory and attention, and support cognitive function in Alzheimer's patients.",
+        "dose_ar": "يمكن شرب شاي الميرمية مرتين يوميًا، أو استخدام مكملات مستخلصة وفق تعليمات الطبيب.",
+        "dose_en": "Sage tea can be consumed twice daily, or standardized extracts used according to medical guidance.",
+        "warnings_ar": "لا يُنصح بالاستخدام المفرط أو طويل الأمد. يجب استشارة الطبيب قبل الاستخدام مع أدوية أخرى.",
+        "warnings_en": "Excessive or long-term use is not recommended. Consult a physician if using with other medications."
+      }
+    ]
+  },
+  {
+    "name_ar": "الاستخدامات الطبية العامة",
+    "name_en": "General Medicinal Use",
+    "description_ar": "نبات Broussonetia kurzii المعروف باسم Salae في تايلاند، يُقدَّر هناك كعشب طبي تقليدي لاستخدامات متنوعة.",
+    "description_en": "Broussonetia kurzii, known as Salae in Thailand, is valued as a medicinal plant for various traditional uses.",
+    "herbs": [
+      {
+        "name_ar": "سالا",
+        "name_en": "Salae",
+        "scientific": "Broussonetia kurzii",
+        "image_file": "salae.png",
+        "uses_ar": "يُستخدم تقليديًا في تايلاند لعلاج حالات طبية مختلفة وفق الطب الشعبي المحلي.",
+        "uses_en": "Traditionally used in Thailand for various medicinal purposes in local folk medicine.",
+        "dose_ar": "يتم استخدام النبات وفق التقاليد المحلية، عادةً كمستخلص عشبي أو شاي.",
+        "dose_en": "Used traditionally as an herbal extract or tea according to local customs.",
+        "warnings_ar": "يُنصح بالحذر عند الاستخدام، ويجب استشارة مختص قبل الاستخدام العلاجي المكثف.",
+        "warnings_en": "Caution is advised; consult a specialist before intensive medicinal use."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل الجهاز الهضمي والمسالك البولية",
+    "name_en": "Digestive and Urinary Support",
+    "description_ar": "نبات Cayaponia espelina المعروف باسم Sao Caetano melon، يُستخدم تقليديًا كمدر للبول ويساعد في علاج الإسهال وبعض الأمراض المعدية مثل الزهري.",
+    "description_en": "Cayaponia espelina, known as Sao Caetano melon, is traditionally used as a diuretic and to aid in treating diarrhea and certain infectious diseases such as syphilis.",
+    "herbs": [
+      {
+        "name_ar": "شمام ساو كايتانو",
+        "name_en": "Sao Caetano melon",
+        "scientific": "Cayaponia espelina",
+        "image_file": "sao_caetano_melon.png",
+        "uses_ar": "يُستخدم النبات كمدر للبول ومساعد في علاج الإسهال وبعض الأمراض المعدية وفق الطب الشعبي.",
+        "uses_en": "Used as a diuretic and to aid in treating diarrhea and certain infectious diseases in traditional medicine.",
+        "dose_ar": "يتم تناول النبات عادةً كمستخلص عشبي أو شاي حسب التقاليد المحلية.",
+        "dose_en": "Typically consumed as an herbal extract or tea according to traditional practices.",
+        "warnings_ar": "يُنصح بالحذر وعدم استخدامه دون استشارة مختص، خاصةً في حالات الحمل أو الأمراض المزمنة.",
+        "warnings_en": "Use with caution; consult a specialist before use, especially during pregnancy or in chronic illnesses."
+      }
+    ]
+  },
+  {
+    "name_ar": "الدعم العام للجهاز الهضمي والجلدي والتنفسي",
+    "name_en": "General Digestive, Skin, and Respiratory Support",
+    "description_ar": "نبات Hippophae rhamnoides المعروف باسم Sea buckthorn، يُستخدم تقليديًا لتخفيف السعال والحمى، الآلام، واضطرابات الجهاز الهضمي، وكذلك لعلاج مشاكل الجلد والجروح المزمنة.",
+    "description_en": "Hippophae rhamnoides, known as Sea buckthorn, is traditionally used to alleviate cough and fever, pain, gastrointestinal disorders, and to treat dermatological issues and chronic wounds. Fruit juice and oils are also used for liver and digestive support.",
+    "herbs": [
+      {
+        "name_ar": "عنب البحر",
+        "name_en": "Sea buckthorn",
+        "scientific": "Hippophae rhamnoides",
+        "image_file": "sea_buckthorn.png",
+        "uses_ar": "تُستخدم الأوراق لعلاج السعال، الحمى، آلام الجسم واضطرابات الجهاز الهضمي. عصير الثمار والزيوت مفيد لدعم الكبد وعلاج مشاكل الجلد والجروح المزمنة.",
+        "uses_en": "Leaves are used to alleviate cough, fever, pain, and gastrointestinal disorders. Fruit juice and oils are used for liver support and to treat dermatological disorders and chronic wounds.",
+        "dose_ar": "يتم تناول الأوراق على شكل شاي عشبي، والزيوت أو العصير حسب الاستخدام التقليدي.",
+        "dose_en": "Leaves are typically consumed as herbal tea; fruit juice or oils are used according to traditional practices.",
+        "warnings_ar": "قد يسبب الحساسية في بعض الأشخاص، ويُنصح بعدم الإفراط في الاستخدام دون استشارة مختص.",
+        "warnings_en": "May cause allergic reactions in some individuals; avoid excessive use without consulting a specialist."
+      }
+    ]
+  },
+  {
+    "name_ar": "الدعم المضاد للبكتيريا والفطريات",
+    "name_en": "Antibacterial and Antifungal Support",
+    "description_ar": "نبات Sesuvium portulacastrum المعروف باسم Shoreline purslane، يُستخدم تقليديًا لاستخدام مستخلصاته في النشاط المضاد للبكتيريا والفطريات، مع تأثير معتدل ضد بعض الفطريات.",
+    "description_en": "Sesuvium portulacastrum, known as Shoreline purslane, has extracts that show antibacterial and anticandidal activity, with moderate antifungal effects.",
+    "herbs": [
+      {
+        "name_ar": "Shoreline purslane",
+        "name_en": "Shoreline purslane",
+        "scientific": "Sesuvium portulacastrum",
+        "image_file": "shoreline_purslane.png",
+        "uses_ar": "يُستخدم مستخلص النبات لنشاطه المضاد للبكتيريا والفطريات، بما في ذلك الكانديدا، وله تأثير معتدل على الفطريات الأخرى.",
+        "uses_en": "Plant extracts are used for their antibacterial and antifungal activity, including anticandidal effects, with moderate action against other fungi.",
+        "dose_ar": "يُستخدم المستخلص وفقًا للاستخدامات التقليدية، عادة في شكل مستحضرات موضعية أو شاي مخفف.",
+        "dose_en": "The extract is used according to traditional practices, usually as topical applications or mild infusions.",
+        "warnings_ar": "يُنصح بالتحقق من الحساسية قبل الاستخدام، ويجب عدم الإفراط في الاستخدام دون استشارة مختص.",
+        "warnings_en": "Check for potential allergic reactions before use; avoid excessive use without consulting a specialist."
+      }
+    ]
+  },
+  {
+    "name_ar": "التهدئة ودعم الجهاز العصبي",
+    "name_en": "Calming and Nervous System Support",
+    "description_ar": "زهور شجرة Tilia cordata المعروفة باسم Small-leaved linden تُستخدم تقليديًا في أوروبا الوسطى والجنوبية والغربية لصنع شاي عشبي يسمى tisane، ويُعتقد أن له تأثير مهدئ وداعم للجهاز العصبي.",
+    "description_en": "Flowers of Tilia cordata, known as Small-leaved linden, are traditionally used in Central, Southern, and Western Europe to make an herbal tea called tisane, believed to have calming and nervous system supportive effects.",
+    "herbs": [
+      {
+        "name_ar": "Small-leaved linden",
+        "name_en": "Small-leaved linden",
+        "scientific": "Tilia cordata",
+        "image_file": "small_leaved_linden.png",
+        "uses_ar": "تُستخدم الزهور لصنع شاي مهدئ يساعد على الاسترخاء ودعم صحة الجهاز العصبي، وقد يُستخدم لتخفيف القلق والأرق.",
+        "uses_en": "The flowers are used to make a calming tea that supports relaxation and nervous system health, and may help reduce anxiety and insomnia.",
+        "dose_ar": "عادة يتم تحضير شاي الزهور عن طريق نقع 1–2 ملاعق صغيرة من الزهور المجففة في كوب ماء ساخن لمدة 5–10 دقائق، وشربه مرة أو مرتين يوميًا.",
+        "dose_en": "Typically, 1–2 teaspoons of dried flowers are infused in a cup of hot water for 5–10 minutes and consumed once or twice daily.",
+        "warnings_ar": "قد يسبب الحساسية عند بعض الأشخاص. يُنصح بتجنب الاستخدام المكثف أثناء الحمل.",
+        "warnings_en": "May cause allergic reactions in some individuals. Avoid heavy use during pregnancy."
+      }
+    ]
+  },
+  {
+    "name_ar": "دعم الذاكرة وعلاج ألزهايمر",
+    "name_en": "Memory Support and Alzheimer's Aid",
+    "description_ar": "زهور Snowdrop المعروفة علميًا باسم Galanthus تحتوي على مادة فعالة تُدعى Galantamine، وهي مثبط لإنزيم أسيتيل كولين استراز، وتُستخدم لدعم الذاكرة وعلاج أعراض مرض ألزهايمر، لكنها ليست علاجًا شافيًا.",
+    "description_en": "Snowdrop flowers, scientifically known as Galanthus, contain an active substance called Galantamine, an acetylcholinesterase inhibitor. It is used to support memory and treat symptoms of Alzheimer's disease, though it is not a cure.",
+    "herbs": [
+      {
+        "name_ar": "Snowdrop",
+        "name_en": "Snowdrop",
+        "scientific": "Galanthus",
+        "image_file": "snowdrop.png",
+        "uses_ar": "تُستخدم لعلاج أعراض مرض ألزهايمر ودعم الذاكرة نتيجة تأثير Galantamine على إنزيم أسيتيل كولين استراز.",
+        "uses_en": "Used to treat symptoms of Alzheimer's disease and support memory due to Galantamine's effect on acetylcholinesterase.",
+        "dose_ar": "الاستخدام الطبي يتطلب جرعات محددة من مستخلص Galantamine وفقًا لتعليمات الطبيب المختص.",
+        "dose_en": "Medical use requires specific doses of Galantamine extract according to a physician's guidance.",
+        "warnings_ar": "قد يسبب آثار جانبية مثل الغثيان أو الدوخة. يجب استشارة الطبيب قبل الاستخدام، خاصة للمرضى الذين يتناولون أدوية أخرى.",
+        "warnings_en": "May cause side effects such as nausea or dizziness. Consult a doctor before use, especially for patients on other medications."
+      }
+    ]
+  },
+  {
+    "name_ar": "الاكتئاب والدعم النفسي",
+    "name_en": "Depression and Mood Support",
+    "description_ar": "يُستخدم نبات St. John's wort المعروف علميًا باسم Hypericum perforatum على نطاق واسع في الطب العشبي لعلاج الاكتئاب، وقد تم تقييمه كعلاج مضاد للاكتئاب، لكن النتائج غير واضحة تمامًا.",
+    "description_en": "St. John's wort, scientifically known as Hypericum perforatum, is widely used in herbal medicine for depression. It has been evaluated as an antidepressant, but with ambiguous results.",
+    "herbs": [
+      {
+        "name_ar": "نبات العرن المثقوب",
+        "name_en": "St. John's wort",
+        "scientific": "Hypericum perforatum",
+        "image_file": "st_johns_wort.png",
+        "uses_ar": "يُستخدم لدعم المزاج وتقليل أعراض الاكتئاب الخفيف إلى المتوسط.",
+        "uses_en": "Used to support mood and reduce symptoms of mild to moderate depression.",
+        "dose_ar": "عادةً يُؤخذ مستخلص النبات وفق توصية الطبيب أو جرعة 300 ملغ ثلاث مرات يوميًا من مستخلص موحد.",
+        "dose_en": "Typically taken as an extract per physician guidance, or 300 mg three times daily of standardized extract.",
+        "warnings_ar": "قد يتفاعل مع أدوية أخرى مثل مضادات الاكتئاب، مميعات الدم، وحبوب منع الحمل. يجب استشارة الطبيب قبل الاستخدام.",
+        "warnings_en": "May interact with other medications such as antidepressants, blood thinners, and contraceptives. Consult a doctor before use."
+      }
+    ]
+  },
+  {
+    "name_ar": "الوقاية من الإنفلونزا ودعم الجهاز التنفسي",
+    "name_en": "Influenza Prevention and Respiratory Support",
+    "description_ar": "يُستخدم نبات Star anise المعروف علميًا باسم Illicium verum كمصدر رئيسي لمركب الشيكيميك أسيد، وهو متحكم أساسي في تصنيع دواء مضاد للإنفلونزا (Oseltamivir - Tamiflu).",
+    "description_en": "Star anise, scientifically known as Illicium verum, is a major source of the chemical compound shikimic acid, a primary precursor in the pharmaceutical synthesis of the anti-influenza drug oseltamivir (Tamiflu).",
+    "herbs": [
+      {
+        "name_ar": "يانسون النجمي",
+        "name_en": "Star anise",
+        "scientific": "Illicium verum",
+        "image_file": "star_anise.png",
+        "uses_ar": "يُستخدم لدعم صحة الجهاز التنفسي وقد يُستخدم كمصدر لمركبات مضادة للفيروسات.",
+        "uses_en": "Used to support respiratory health and as a source of antiviral compounds.",
+        "dose_ar": "عادةً يُستخدم على شكل شاي أو مستخلص تجاري وفق تعليمات الشركة المنتجة، أو بكمية صغيرة كتوابل في الطعام.",
+        "dose_en": "Typically used as tea or commercial extract per manufacturer instructions, or in small amounts as a culinary spice.",
+        "warnings_ar": "تناول كميات كبيرة قد يكون سامًا. يجب تجنب الأنيسون النجمي الصيني المزيف (Illicium anisatum) الذي يحتوي على مركبات سامة.",
+        "warnings_en": "Large doses may be toxic. Avoid Chinese star anise (Illicium anisatum), which contains toxic compounds."
+      }
+    ]
+  },
+  {
+    "name_ar": "دعم صحة الجهاز الهضمي ومضاد للميكروبات",
+    "name_en": "Digestive Health and Antimicrobial Support",
+    "description_ar": "يُستخدم نبات Summer savory المعروف علميًا باسم Satureja hortensis لاختصاصاته المضادة للبكتيريا والفطريات، بما في ذلك بعض السلالات المقاومة للمضادات الحيوية.",
+    "description_en": "Summer savory, scientifically known as Satureja hortensis, exhibits antibacterial and antifungal effects, including against some antibiotic-resistant strains.",
+    "herbs": [
+      {
+        "name_ar": "الميرمية الصيفية",
+        "name_en": "Summer savory",
+        "scientific": "Satureja hortensis",
+        "image_file": "summer_savory.png",
+        "uses_ar": "يُستخدم لدعم صحة الجهاز الهضمي وكمضاد للبكتيريا والفطريات.",
+        "uses_en": "Used to support digestive health and as an antibacterial and antifungal agent.",
+        "dose_ar": "عادةً يُستخدم على شكل شاي من الأوراق أو كتوابل في الطعام.",
+        "dose_en": "Typically used as an herbal tea from leaves or as a culinary spice.",
+        "warnings_ar": "الاستخدام المفرط قد يسبب اضطرابات هضمية خفيفة. تجنب الاستخدام عند وجود حساسية معروفة للنباتات من نفس الفصيلة.",
+        "warnings_en": "Excessive use may cause mild digestive upset. Avoid if allergic to plants from the same family."
+      }
+    ]
+  },
+  {
+    "name_ar": "دعم الذاكرة وعلاج مرض الزهايمر",
+    "name_en": "Memory Support and Alzheimer's Treatment",
+    "description_ar": "نبات Summer snowflake المعروف علميًا باسم Leucojum aestivum يحتوي على مادة Galantamine ويُستخدم لعلاج حالات ضعف الذاكرة الخفيفة إلى المتوسطة، خاصة تلك ذات الأصل الوعائي، بالإضافة إلى مرض الزهايمر.",
+    "description_en": "Summer snowflake, scientifically known as Leucojum aestivum, contains Galantamine and is used for the treatment of mild to moderate Alzheimer's disease and various memory impairments, particularly of vascular origin.",
+    "herbs": [
+      {
+        "name_ar": "زهرة الثلج الصيفية",
+        "name_en": "Summer snowflake",
+        "scientific": "Leucojum aestivum",
+        "image_file": "summer_snowflake.png",
+        "uses_ar": "تُستخدم لعلاج مرض الزهايمر وضعف الذاكرة الخفيف إلى المتوسط.",
+        "uses_en": "Used for Alzheimer's disease and mild to moderate memory impairments.",
+        "dose_ar": "يتم استخدام المستخلصات الدوائية التي تحتوي على Galantamine حسب وصفة الطبيب المختص.",
+        "dose_en": "Pharmaceutical Galantamine extracts are used according to a physician's prescription.",
+        "warnings_ar": "لا يُنصح بالاستخدام الذاتي، ويجب الالتزام بالجرعات الطبية. قد يسبب آثارًا جانبية مثل الغثيان والدوار.",
+        "warnings_en": "Not recommended for self-use; follow medical dosage. May cause side effects like nausea and dizziness."
+      }
+    ]
+  },
+  {
+    "name_ar": "الاكتئاب والدعم النفسي",
+    "name_en": "Depression and Mental Support",
+    "description_ar": "نبات Syrian Rue المعروف علميًا باسم Peganum harmala يستخدم تقليديًا كمضاد للاكتئاب وفي الطقوس الشامانية، ولكنه يحمل مخاطر كبيرة عند الاستخدام.",
+    "description_en": "Syrian Rue, scientifically known as Peganum harmala, has been used as an antidepressant and in shamanistic rites, but carries significant risks.",
+    "herbs": [
+      {
+        "name_ar": "حرمل سوري",
+        "name_en": "Syrian Rue",
+        "scientific": "Peganum harmala",
+        "image_file": "syrian_rue.png",
+        "uses_ar": "يُستخدم كمضاد للاكتئاب تقليديًا، وأحيانًا في الطقوس الشامانية، وله نفس القلويدات الفعالة الموجودة في Ayahuasca.",
+        "uses_en": "Traditionally used as an antidepressant and sometimes in shamanistic rites; contains similar active alkaloids as Ayahuasca.",
+        "dose_ar": "الاستخدام يجب أن يكون تحت إشراف طبي، والجرعات التقليدية محدودة جدًا بسبب المخاطر.",
+        "dose_en": "Use should be under medical supervision; traditional doses are very limited due to significant risks.",
+        "warnings_ar": "يحمل خطرًا عاليًا للتسمم، ويجب تجنبه في الحمل أو عند مشاكل القلب أو الكبد. لا يُنصح بالاستخدام الذاتي.",
+        "warnings_en": "High risk of toxicity; avoid during pregnancy or with heart or liver issues. Not recommended for self-use."
+      }
+    ]
+  },
+  {
+    "name_ar": "البكتيريا والفطريات الجلدية",
+    "name_en": "Bacterial and Fungal Skin Infections",
+    "description_ar": "زيت شجرة الشاي يستخدم تقليديًا لعلاج العدوى البكتيرية والفطرية، وله استخدامات طبية منذ قرون لدى السكان الأصليين في أستراليا.",
+    "description_en": "Tea tree oil has been used medicinally for centuries by Australian aboriginal people. Modern usage is primarily as an antibacterial or antifungal agent.",
+    "herbs": [
+      {
+        "name_ar": "زيت شجرة الشاي",
+        "name_en": "Tea Tree Oil",
+        "scientific": "Melaleuca alternifolia",
+        "image_file": "tea_tree_oil.png",
+        "uses_ar": "يُستخدم لعلاج العدوى الجلدية البكتيرية والفطرية، والحكة، وحب الشباب، وبعض التهابات الفم.",
+        "uses_en": "Used for bacterial and fungal skin infections, itching, acne, and some oral infections.",
+        "dose_ar": "الاستخدام الموضعي: يُخفف عادة بنسبة 5–10% في زيت ناقل قبل وضعه على الجلد.",
+        "dose_en": "Topical use: Usually diluted 5–10% in a carrier oil before applying to the skin.",
+        "warnings_ar": "الاستخدام غير المخفف قد يسبب تهيج الجلد. يُمنع بلع الزيت، ويجب تجنبه عند الأطفال الصغار.",
+        "warnings_en": "Undiluted use may cause skin irritation. Do not ingest the oil, and avoid use in young children."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل الجهاز التنفسي والسعال",
+    "name_en": "Respiratory Issues and Cough",
+    "description_ar": "يُستخدم الزعتر لعلاج التهاب الشعب الهوائية والسعال، ويعمل كمضاد للتشنج وملطف للمخاط. له استخدامات طبية أخرى في الطب الآسيوي والأيورفيدي، لكن فعاليتها لم تُثبت في هذه المجالات غير التنفسية.",
+    "description_en": "Thyme is used to treat bronchitis and cough. It serves as an antispasmodic and expectorant. It has other medicinal uses in Asian and Ayurvedic medicine, although efficacy outside respiratory roles has not been demonstrated.",
+    "herbs": [
+      {
+        "name_ar": "الزعتر",
+        "name_en": "Thyme",
+        "scientific": "Thymus vulgaris",
+        "image_file": "thyme.png",
+        "uses_ar": "يُستخدم لعلاج التهاب الشعب الهوائية والسعال، ويخفف التشنجات ويُساعد على طرد المخاط.",
+        "uses_en": "Used for bronchitis and cough, relieves spasms, and helps expectoration.",
+        "dose_ar": "الاستخدام التقليدي: يُحضَّر شاي من 2–3 غرام من أوراق الزعتر المجففة في كوب ماء ساخن، 1–3 مرات يوميًا.",
+        "dose_en": "Traditional use: Prepare a tea with 2–3 grams of dried thyme leaves in a cup of hot water, 1–3 times daily.",
+        "warnings_ar": "قد يسبب حساسية عند بعض الأشخاص. لا يُنصح باستخدامه بجرعات عالية لفترات طويلة.",
+        "warnings_en": "May cause allergic reactions in some individuals. Not recommended in high doses for prolonged periods."
+      }
+    ]
+  },
+  {
+    "name_ar": "الالتهابات التحسسية",
+    "name_en": "Allergic Inflammation",
+    "description_ar": "تُستخدم ثمار البرتقال الثلاثي الأوراق في الطب الشرقي لعلاج الالتهابات الناتجة عن التحسس والحساسية.",
+    "description_en": "Fruits of Citrus trifoliata are widely used in Oriental medicine as a treatment for allergic inflammation.",
+    "herbs": [
+      {
+        "name_ar": "البرتقال الثلاثي الأوراق",
+        "name_en": "Trifoliate Orange",
+        "scientific": "Citrus trifoliata",
+        "image_file": "trifoliate_orange.png",
+        "uses_ar": "تُستخدم لعلاج الالتهابات التحسسية ومشكلات الحساسية.",
+        "uses_en": "Used to treat allergic inflammation and related allergy issues.",
+        "dose_ar": "الاستخدام التقليدي: يُحضَّر مستخلص أو شاي من الثمار المجففة ويُشرب مرة إلى مرتين يوميًا وفق الممارسة التقليدية.",
+        "dose_en": "Traditional use: Prepare an extract or tea from dried fruits and consume once or twice daily according to traditional practice.",
+        "warnings_ar": "يجب الحذر عند وجود حساسية تجاه الحمضيات. لا يُستخدم للأطفال دون استشارة مختص.",
+        "warnings_en": "Use caution in individuals allergic to citrus. Not recommended for children without professional guidance."
+      }
+    ]
+  },
+  {
+    "name_ar": "الدعم العام والصحة التقليدية",
+    "name_en": "General Support and Traditional Health",
+    "description_ar": "يُستخدم الريحان الهندي (تولسي) لأغراض متعددة في الطب التقليدي، بما في ذلك دعم الصحة العامة وتعزيز المناعة.",
+    "description_en": "Tulsi (Holy Basil) is used for a variety of purposes in traditional medicine, including general health support and immunity enhancement.",
+    "herbs": [
+      {
+        "name_ar": "تولسي / الريحان الهندي",
+        "name_en": "Tulsi / Holy Basil",
+        "scientific": "Ocimum tenuiflorum",
+        "image_file": "tulsi.png",
+        "uses_ar": "يُستخدم كشاي أعشاب، مسحوق مجفف، أوراق طازجة أو مدموج مع السمن. زيت التولسي المستخرج من Karpoora tulasi يُستخدم للأغراض الطبية ومستحضرات التجميل العشبية.",
+        "uses_en": "Taken as herbal tea, dried powder, fresh leaves, or mixed with ghee. Essential oil from Karpoora tulasi is mostly used for medicinal purposes and in herbal cosmetics.",
+        "dose_ar": "الاستخدام التقليدي: شاي الأوراق الطازجة أو المجففة مرة إلى مرتين يوميًا، أو استخدام الزيت حسب التعليمات التقليدية.",
+        "dose_en": "Traditional use: Fresh or dried leaf tea once or twice daily, or use essential oil according to traditional guidelines.",
+        "warnings_ar": "يجب استشارة مختص قبل الاستخدام في حالات الحمل أو الرضاعة، أو في حال وجود تحسس تجاه الأعشاب.",
+        "warnings_en": "Consult a healthcare professional before use during pregnancy or breastfeeding, or if allergic to herbs."
+      }
+    ]
+  },
+  {
+    "name_ar": "الدعم الهضمي والمفصلي",
+    "name_en": "Digestive and Joint Support",
+    "description_ar": "الكركم يُستخدم في الطب التقليدي الهندي والصيني لمساعدة الهضم ووظائف الكبد، تخفيف آلام المفاصل، وتنظيم الدورة الشهرية.",
+    "description_en": "Turmeric is used in Ayurvedic and traditional Chinese medicine to aid digestion and liver function, relieve arthritis pain, and regulate menstruation.",
+    "herbs": [
+      {
+        "name_ar": "الكركم",
+        "name_en": "Turmeric",
+        "scientific": "Curcuma longa",
+        "image_file": "turmeric.png",
+        "uses_ar": "يُستخدم كمكمل غذائي أو توابل لإضافة اللون الأصفر للطعام، ويساعد في الهضم، وظائف الكبد، تخفيف آلام المفاصل، وتنظيم الدورة الشهرية.",
+        "uses_en": "Used as a dietary supplement or spice to add yellow color to food; helps digestion, liver function, relieves arthritis pain, and regulates menstruation.",
+        "dose_ar": "الاستخدام التقليدي: 1–3 غرام من مسحوق الكركم يوميًا، أو حسب وصفة الأعشاب التقليدية.",
+        "dose_en": "Traditional use: 1–3 grams of turmeric powder daily, or according to traditional herbal guidelines.",
+        "warnings_ar": "قد يسبب اضطرابات هضمية عند بعض الأشخاص. استشر الطبيب في حال وجود حصى في المرارة أو استخدام أدوية تخثر الدم.",
+        "warnings_en": "May cause digestive upset in some people. Consult a doctor if you have gallstones or are taking blood-thinning medications."
+      }
+    ]
+  },
+  {
+    "name_ar": "الدعم العام للجسم",
+    "name_en": "General Body Support",
+    "description_ar": "يُستخدم نبات Velvetleaf لعلاج مجموعة متنوعة من الحالات الصحية في الطب التقليدي.",
+    "description_en": "Velvetleaf is used for a wide variety of conditions in traditional medicine.",
+    "herbs": [
+      {
+        "name_ar": "Velvetleaf",
+        "name_en": "Velvetleaf",
+        "scientific": "Cissampelos pareira",
+        "image_file": "velvetleaf.png",
+        "uses_ar": "يُستخدم النبات لدعم الصحة العامة ومجموعة متنوعة من الحالات حسب الطب التقليدي.",
+        "uses_en": "The plant is used to support general health and for a variety of conditions in traditional medicine.",
+        "dose_ar": "الاستخدام التقليدي: يعتمد على وصفات الأعشاب المحلية؛ عادةً يُحضَّر شاي أو مغلي من النبات.",
+        "dose_en": "Traditional use: Depends on local herbal preparations; usually consumed as a tea or decoction.",
+        "warnings_ar": "لا توجد تحذيرات محددة، لكن استشر أخصائي الأعشاب أو الطبيب قبل الاستخدام في حالات الحمل أو الأمراض المزمنة.",
+        "warnings_en": "No specific warnings, but consult an herbalist or physician before use during pregnancy or chronic conditions."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل الحلق والجهاز التنفسي",
+    "name_en": "Sore Throat and Respiratory Support",
+    "description_ar": "يُستخدم نبات Verbena لعلاج التهاب الحلق وأمراض الجهاز التنفسي في الطب التقليدي.",
+    "description_en": "Verbena is used for sore throats and respiratory tract diseases in traditional medicine.",
+    "herbs": [
+      {
+        "name_ar": "الفيربينا",
+        "name_en": "Verbena",
+        "scientific": "Verbena officinalis",
+        "image_file": "verbena.png",
+        "uses_ar": "يُستخدم النبات لعلاج التهاب الحلق وأمراض الجهاز التنفسي وفق الطب التقليدي.",
+        "uses_en": "The plant is used to treat sore throats and respiratory tract diseases according to traditional medicine.",
+        "dose_ar": "الاستخدام التقليدي: يُحضَّر شاي من أوراق النبات ويُشرب عدة مرات يوميًا.",
+        "dose_en": "Traditional use: Prepare a tea from the leaves and drink several times daily.",
+        "warnings_ar": "قد يسبب الحساسية لدى بعض الأشخاص، ويجب استشارة الطبيب قبل الاستخدام في حالات الحمل أو الأمراض المزمنة.",
+        "warnings_en": "May cause allergic reactions in some people; consult a physician before use during pregnancy or chronic illnesses."
+      }
+    ]
+  },
+  {
+    "name_ar": "التهابات الجيوب الأنفية والأذن",
+    "name_en": "Sinus and Ear Infections",
+    "description_ar": "يُستخدم نبات Veronica لعلاج التهابات الجيوب الأنفية والأذن في الطب التقليدي.",
+    "description_en": "Veronica is used for sinus and ear infections in traditional medicine.",
+    "herbs": [
+      {
+        "name_ar": "فيرونيكا",
+        "name_en": "Veronica",
+        "scientific": "Veronica officinalis",
+        "image_file": "veronica.png",
+        "uses_ar": "يُستخدم النبات لعلاج التهابات الجيوب الأنفية والأذن وفق الطب التقليدي.",
+        "uses_en": "The plant is used to treat sinus and ear infections according to traditional medicine.",
+        "dose_ar": "الاستخدام التقليدي: يُحضَّر شاي من أوراق النبات ويُشرب مرتين إلى ثلاث مرات يوميًا.",
+        "dose_en": "Traditional use: Prepare a tea from the leaves and drink two to three times daily.",
+        "warnings_ar": "قد يسبب الحساسية لدى بعض الأشخاص. استشر الطبيب قبل الاستخدام أثناء الحمل أو وجود أمراض مزمنة.",
+        "warnings_en": "May cause allergic reactions in some people. Consult a physician before use during pregnancy or chronic illnesses."
+      }
+    ]
+  },
+  {
+    "name_ar": "العناية بالبشرة",
+    "name_en": "Skin Care",
+    "description_ar": "يُستخدم نبات Vetiver للعناية بالبشرة في الطب التقليدي.",
+    "description_en": "Vetiver is used for skin care in traditional medicine.",
+    "herbs": [
+      {
+        "name_ar": "فيتيفر",
+        "name_en": "Vetiver",
+        "scientific": "Chrysopogon zizanioides",
+        "image_file": "vetiver.png",
+        "uses_ar": "يُستخدم النبات في تحضير منتجات العناية بالبشرة لما له من خصائص مهدئة ومرطبة.",
+        "uses_en": "The plant is used in skin care products due to its soothing and moisturizing properties.",
+        "dose_ar": "الاستخدام التقليدي: يمكن استخدام زيت النبات مخففًا موضعيًا على البشرة حسب الحاجة.",
+        "dose_en": "Traditional use: The plant oil can be applied topically, diluted as needed on the skin.",
+        "warnings_ar": "قد يسبب حساسية جلدية عند بعض الأشخاص. يُنصح بتجربة كمية صغيرة أولاً.",
+        "warnings_en": "May cause skin irritation in some individuals. It is recommended to test a small amount first."
+      }
+    ]
+  },
+  {
+    "name_ar": "الجهاز الهضمي",
+    "name_en": "Digestive Support",
+    "description_ar": "يُستخدم نبات Wafer Ash (جذر اللحاء) لدعم صحة الجهاز الهضمي.",
+    "description_en": "Wafer Ash (root bark) is used to support the digestive system.",
+    "herbs": [
+      {
+        "name_ar": "وافر آش",
+        "name_en": "Wafer Ash",
+        "scientific": "Ptelea trifoliata",
+        "image_file": "wafer_ash.png",
+        "uses_ar": "يُستخدم جذر اللحاء تقليديًا لمشكلات الجهاز الهضمي، ويعرف أيضًا باسم Hoptree.",
+        "uses_en": "The root bark is traditionally used for digestive issues. Also known as hoptree.",
+        "dose_ar": "الاستخدام التقليدي: يُحضَّر مستخلص جذر اللحاء كمشروب أو يُستخدم مسحوقه حسب الحاجة.",
+        "dose_en": "Traditional use: The root bark extract can be prepared as a drink or the powder used as needed.",
+        "warnings_ar": "قد يسبب اضطرابات هضمية عند استخدامه بجرعات عالية. يُنصح بالبدء بجرعات منخفضة.",
+        "warnings_en": "May cause digestive upset if used in high doses. It is recommended to start with small amounts."
+      }
+    ]
+  },
+  {
+    "name_ar": "مشاكل القلب وطرد السموم",
+    "name_en": "Heart Support and Purging",
+    "description_ar": "يُستخدم نبات Wahoo تقليديًا كملين وقد يؤثر على صحة القلب، لذلك يجب الحذر في الاستخدام.",
+    "description_en": "Wahoo is traditionally used as a purgative and may affect heart function, so caution is advised.",
+    "herbs": [
+      {
+        "name_ar": "واهو",
+        "name_en": "Wahoo",
+        "scientific": "Euonymus atropurpureus",
+        "image_file": "wahoo.png",
+        "uses_ar": "يُستخدم تقليديًا كملين، مع تأثير محتمل على القلب. يُستعمل بحذر شديد.",
+        "uses_en": "Traditionally used as a purgative, with potential effects on the heart. Should be used with caution.",
+        "dose_ar": "الاستخدام التقليدي: يُحضَّر المستخلص أو الشاي بجرعات منخفضة جدًا وتحت إشراف مختص.",
+        "dose_en": "Traditional use: The extract or tea is prepared in very small doses under professional guidance.",
+        "warnings_ar": "قد يكون سامًا بجرعات عالية ويؤثر على القلب. لا يُستخدم دون إشراف طبي.",
+        "warnings_en": "May be toxic in high doses and affect heart function. Not to be used without medical supervision."
+      }
+    ]
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
